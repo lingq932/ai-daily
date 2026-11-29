@@ -1,0 +1,337 @@
+{
+  "date": "2026-11-29",
+  "timeRange": "2026-11-28 09:00 ~ 2026-11-29 09:00",
+  "sections": [
+    {
+      "id": "products",
+      "name": "新产品发布",
+      "items": [
+        {
+          "source": "HN Show",
+          "title": "Show HN: I made Horizontal News, a column-based Hacker News reader",
+          "summary": "Article URL: https://hzn.jero.zone Comments URL: https://news.ycombinator.com/item?id=50683627 Points: 5 # Comments: 3",
+          "url": "https://hzn.jero.zone",
+          "time": "08:18",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: CircuitMill – web-based tool for PCB milling",
+          "summary": "I make my own PCBs at home on a tiny hobby-grade CNC 3020.My usual process starts with a KiCAD design, moves to FlatCAM and ends up with Universal GCode Sender. This process includes a number of intermediate steps and FlatCAM, which crashes often. UGS also has its own set of issues with bed leveling etc.Eventually I decided to take a stab at this workflow and make it more convenient for myself and maybe for others.I wanted to have a unified workflow where I can upload a KiCad board and get it mi...",
+          "url": "https://circuitmill.com/en/",
+          "time": "07:57",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Agent HR Report – your coding agents file a complaint about you",
+          "summary": "Article URL: https://github.com/loayabdalslam/HR-AGENT Comments URL: https://news.ycombinator.com/item?id=50683444 Points: 1 # Comments: 0",
+          "url": "https://github.com/loayabdalslam/HR-AGENT",
+          "time": "07:53",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: GameFound – a catalogue of 375k games on Blazor Server and one VPS",
+          "summary": "Hi HN. I built this on my own. [One or two sentences on why: what you were missing on other sites.]Stack: .NET 10, a Blazor Web App with interactive server rendering, PostgreSQL 17 and nginx, all on one VPS. The catalogue comes from IGDB and prices from IsThereAnyDeal. Background jobs keep prices, Steam player counts and Twitch viewers fresh.Two things were harder than I expected:- Caching server-rendered Blazor. nginx keeps HTML for 2 minutes, but a prerendered page carries component descriptor...",
+          "url": "https://game-found.com/",
+          "time": "07:44",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Receiving End Game that tries to simulate what singularity feels like",
+          "summary": "Article URL: https://reg.dendroids.com Comments URL: https://news.ycombinator.com/item?id=50683285 Points: 2 # Comments: 0",
+          "url": "https://reg.dendroids.com",
+          "time": "07:28",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: I built a live prediction market for sushi sumo",
+          "summary": "Hi everyoneYesterday on ShowHn there was a live prediction market pachinko demo which was ace. I’ve been working on something similar. My one has two AI-controlled sushi wrestlers. I have no idea why.Fights are live and determined by seed server side. You start with free play credits and can buy or sell shares just like in Polymarket ( but its like fake money) in either wrestler as the odds move.There are also replays so you can see how the odds moved during a comeback or just for fun. Please le...",
+          "url": "https://moai.studio/SUMOMARKET/",
+          "time": "07:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Lanes, computer-use agents that find your first users",
+          "summary": "Hi HN, I'm Saam. Every hour I spent on outreach was an hour I wasn't building. I figured that if a person can do GTM on a computer, a lot of computer-use agents can do it faster. So I built Lanes.You type who to reach and how many, like \"email 300 people who run small Shopify stores.\" Lanes' agents find people who fit, research each one, and email them from your Gmail in your style.- Every email is based on real research. If Lanes finds nothing real to say about someone, it skips them.- It A/B t...",
+          "url": "https://trylanes.com",
+          "time": "06:42",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+          "summary": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 72 # Comments: 13",
+          "url": "https://github.com/Zabaca/peat",
+          "time": "06:39",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "github_trending",
+      "name": "GitHub 热榜",
+      "items": [
+        {
+          "source": "GitHub Trending",
+          "title": "elementalsouls/Claude-BugHunter",
+          "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "time": "1,367 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "obra/superpowers",
+          "summary": "An agentic skills framework & software development methodology that works.",
+          "url": "https://github.com/obra/superpowers",
+          "time": "819 stars today",
+          "language": "Shell",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "HKUDS/CLI-Anything",
+          "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "time": "561 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "jingyaogong/minimind",
+          "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+          "url": "https://github.com/jingyaogong/minimind",
+          "time": "395 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "cursor/plugins",
+          "summary": "Cursor plugin specification and official plugins",
+          "url": "https://github.com/cursor/plugins",
+          "time": "215 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "firecrawl/firecrawl",
+          "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "time": "717 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "nginx/nginx",
+          "summary": "The official NGINX Open Source repository.",
+          "url": "https://github.com/nginx/nginx",
+          "time": "135 stars today",
+          "language": "C",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "openvinotoolkit/openvino",
+          "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "time": "113 stars today",
+          "language": "C++",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "cathrynlavery/diagram-design",
+          "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "time": "495 stars today",
+          "language": "HTML",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "mvanhorn/last30days-skill",
+          "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "time": "513 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "google-labs-code/stitch-skills",
+          "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "time": "293 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "mjmirza/app-store-compliance",
+          "summary": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+          "url": "https://github.com/mjmirza/app-store-compliance",
+          "time": "908 stars today",
+          "language": "Shell",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "Tracer-Cloud/opensre",
+          "summary": "The open-source agent for CI/CD reliability.",
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "time": "272 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "toeverything/AFFiNE",
+          "summary": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "time": "498 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "XiaoYouChR/Ghost-Downloader-3",
+          "summary": "The only downloader you need. 下载器的集大成者。",
+          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+          "time": "654 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "zhouxiaoka/autoclip",
+          "summary": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "time": "513 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "twitter",
+      "name": "Twitter/X 动态",
+      "items": [
+        {
+          "title": "@demishassabis",
+          "url": "https://twitter.com/demishassabis",
+          "summary": "· <p>Wow! Gemini Neon is much better at complex programming than Claude models... faster too.</p>\n\n· <p>Yes, as we discussed, I think a 'hall monitor'-type AI would be very useful in the mix to help keep track of an AI/SI swarm and to ensure it stays within bounds.</p>\n<hr />\n<blockquote>\n<b>Elon Musk (@elonmusk)</b>\n<p>\n<p>Someone should make “KarenBench” for AI/SI. How much of a Karen is any given super intelligence? Something we should probably measure.</p>\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.thepixora.com/elonmusk/status/2126787897961648383#m\">http://shitter.thepixora.com/elonmusk/status/2126787897961648383#m</a>\n</footer>\n</blockquote>\n\n· <p>To be clearer, I was more responding to this related post: the idea being a 'prefect' AI would help to monitor and keep the other AI/SI agents in a swarm (not the user) safely on track.</p>\n<hr />\n<blockquote>\n<b>Elon Musk (@elonmusk)</b>\n<p>\n<p>The idea you told me about of having a “Karen” AI that tells on any AI/SI doing naughty things makes a lot of sense</p>\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.thepixora.com/elonmusk/status/2126776926606131382#m\">http://shitter.thepixora.com/elonmusk/status/2126776926606131382#m</a>\n</footer>\n</blockquote>",
+          "source": "Twitter @demishassabis"
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "科技媒体",
+      "items": [
+        {
+          "source": "The Verge AI",
+          "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+          "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move [&#8230;]",
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "time": "02:54",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "time": "04:45",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "time": "01:46",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+          "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+          "time": "22:00",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "investment",
+      "name": "投资视角",
+      "items": [
+        {
+          "source": "CB Insights - AI",
+          "title": "Fintech 100",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/top-fintech-startups-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Fintech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/fintech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Insurtech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/insurtech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    }
+  ]
+}
