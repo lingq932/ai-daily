@@ -1,0 +1,607 @@
+{
+  "date": "2026-12-01",
+  "timeRange": "2026-11-30 09:00 ~ 2026-12-01 09:00",
+  "sections": [
+    {
+      "id": "products",
+      "name": "新产品发布",
+      "items": [
+        {
+          "source": "Product Hunt",
+          "title": "Mistral Clipstral",
+          "summary": "Mistral's 1.2B open model for multimodal retrieval Discussion | Link",
+          "url": "https://www.producthunt.com/products/mistral-7b",
+          "time": "22:13",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Wrap",
+          "summary": "The Mac recorder that knows what you did Discussion | Link",
+          "url": "https://www.producthunt.com/products/wrap-for-mac",
+          "time": "21:27",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Rho Incorporation",
+          "summary": "Incorporate your LLC or Delaware C-corp today Discussion | Link",
+          "url": "https://www.producthunt.com/products/rho",
+          "time": "03:07",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Inba",
+          "summary": "A group chat where your AI agents share context Discussion | Link",
+          "url": "https://www.producthunt.com/products/inba",
+          "time": "06:58",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Raybeam",
+          "summary": "Share Part of Your Screen on macOS Discussion | Link",
+          "url": "https://www.producthunt.com/products/raybeam",
+          "time": "00:40",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Reckon",
+          "summary": "a natural-language calculator Discussion | Link",
+          "url": "https://www.producthunt.com/products/reckon-2",
+          "time": "22:30",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Upgaze",
+          "summary": "A teleprompter in your MacBook's notch, right by the camera Discussion | Link",
+          "url": "https://www.producthunt.com/products/upgaze",
+          "time": "03:54",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Tally",
+          "summary": "Your expenses, tracked by AI Discussion | Link",
+          "url": "https://www.producthunt.com/products/tally-15",
+          "time": "04:58",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Xiaomi-Lens-0",
+          "summary": "A 4B open model that points to objects at pixel level Discussion | Link",
+          "url": "https://www.producthunt.com/products/xiaomi-lens-0",
+          "time": "21:23",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Bare Page",
+          "summary": "One page for whatever you need to write down right now Discussion | Link",
+          "url": "https://www.producthunt.com/products/bare-page",
+          "time": "05:45",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Browser Layer",
+          "summary": "A terminal browser for AI agents Discussion | Link",
+          "url": "https://www.producthunt.com/products/browser-layer",
+          "time": "01:02",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Tably",
+          "summary": "A new way to type: autocomplete that knows your work Discussion | Link",
+          "url": "https://www.producthunt.com/products/tably-5",
+          "time": "03:38",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "ViNote",
+          "summary": "Auto Note Taker for Google Meet, Zoom and Teams Discussion | Link",
+          "url": "https://www.producthunt.com/products/vinote",
+          "time": "08:17",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "github_trending",
+      "name": "GitHub 热榜",
+      "items": [
+        {
+          "source": "GitHub Trending",
+          "title": "elementalsouls/Claude-BugHunter",
+          "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "time": "1,590 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "obra/superpowers",
+          "summary": "An agentic skills framework & software development methodology that works.",
+          "url": "https://github.com/obra/superpowers",
+          "time": "1,020 stars today",
+          "language": "Shell",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "HKUDS/CLI-Anything",
+          "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "time": "617 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "jingyaogong/minimind",
+          "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+          "url": "https://github.com/jingyaogong/minimind",
+          "time": "696 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "cursor/plugins",
+          "summary": "Cursor plugin specification and official plugins",
+          "url": "https://github.com/cursor/plugins",
+          "time": "231 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "firecrawl/firecrawl",
+          "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "time": "814 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "nginx/nginx",
+          "summary": "The official NGINX Open Source repository.",
+          "url": "https://github.com/nginx/nginx",
+          "time": "145 stars today",
+          "language": "C",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "openvinotoolkit/openvino",
+          "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "time": "165 stars today",
+          "language": "C++",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "cathrynlavery/diagram-design",
+          "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "time": "893 stars today",
+          "language": "HTML",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "mvanhorn/last30days-skill",
+          "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "time": "754 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "google-labs-code/stitch-skills",
+          "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "time": "468 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "mjmirza/app-store-compliance",
+          "summary": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+          "url": "https://github.com/mjmirza/app-store-compliance",
+          "time": "569 stars today",
+          "language": "Shell",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "Tracer-Cloud/opensre",
+          "summary": "The open-source agent for CI/CD reliability.",
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "time": "316 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "toeverything/AFFiNE",
+          "summary": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "time": "489 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "XiaoYouChR/Ghost-Downloader-3",
+          "summary": "The only downloader you need. 下载器的集大成者。",
+          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+          "time": "826 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "zhouxiaoka/autoclip",
+          "summary": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "time": "796 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "twitter",
+      "name": "Twitter/X 动态",
+      "items": [
+        {
+          "title": "@karpathy",
+          "url": "https://twitter.com/karpathy",
+          "summary": "<p>In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development.<br />\n<br />\nI also describe some of the steps Anthropic has taken on its own, in the hope that they’ll be useful to others. For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment.<br />\n<br />\n<a href=\"https://darioamodei.com/post/we-must-pace-the-frontier-part-2\">darioamodei.com/post/we-must…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://darioamodei.com/post/we-must-pace-the-frontier-part-2\">\n<img src=\"https://pbs.twimg.com/card_img/2127397091785785344/vGWPIJnp?format=png&amp;name=800x419\" />\n<br />\n<b>Dario Amodei — We Must Pace the Frontier, Part 2</b>\n</a>\n<p>Dario Amodei is the CEO of Anthropic, a public benefit corporation dedicated to building AI systems that are steerable, interpretable and safe.</p>\n<small><a href=\"https://darioamodei.com/post/we-must-pace-the-frontier-part-2\">darioamodei.com</a></small>",
+          "source": "Twitter @karpathy"
+        },
+        {
+          "title": "@demishassabis",
+          "url": "https://twitter.com/demishassabis",
+          "summary": "· <p>Important statement from the PM. As AI progress accelerates, human oversight and dynamic safety &amp; security standards are critical to manage potential risks while unlocking AI’s incredible potential. Looking forward to working with governments to get this balance right.</p>\n<hr />\n<blockquote>\n<b>Andy Burnham (@andyburnham)</b>\n<p>\n<p>AI has enormous potential to change our country for the better.<br />\n<br />\nIt can help us transform healthcare, make scientific breakthroughs, create good jobs and drive economic growth.<br />\n<br />\nBut the technology is advancing at an extraordinary pace. And alongside the opportunities, we have to confront the risks honestly.<br />\n<br />\nWe could be approaching a tipping point where increasingly powerful AI systems are able to improve themselves with little or no human direction.<br />\n<br />\nThat is a line we cannot simply allow technology to cross unchecked. Humans must always remain in control of AI.<br />\n<br />\nThat means being able to understand when AI is going wrong and step in. It means developers being transparent about the risks they are seeing. It means independent experts being able to test the most powerful models. And it means ensuring this technology is developed for the benefit of the public, while keeping its most dangerous capabilities out of the hands of bad actors.<br />\n<br />\nNo country can do this alone.<br />\n<br />\nNext year Britain takes on the G20 Presidency. We will put AI at the top of the agenda and work towards clear guardrails for the safe development of AI.<br />\n<br />\nI have also asked our AI Security Institute to work with industry to develop new international standards and offered its world-leading expertise to other countries. And I'm establishing a dedicated Cabinet Committee on AI, which I will chair, so that government is focused both on unlocking the enormous opportunities of this technology and managing its risks.<br />\n<br />\nThis is not an argument for turning our backs on AI. In fact, the opposite is true.<br />\n<br />\nI want Britain to embrace AI and the extraordinary possibilities it offers. But technological progress cannot mean surrendering human control.<br />\n<br />\nThat is the line we must draw in the sand.</p>\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.thepixora.com/andyburnham/status/2127495269231247585#m\">http://shitter.thepixora.com/andyburnham/status/2127495269231247585#m</a>\n</footer>\n</blockquote>\n\n· <p>Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026.<br />\n<br />\nGoogle was also the top model maker by total spend across the platform.<br />\n<br />\nIf you'd like to try Gemini 4 Neon, you can get started here: <a href=\"https://openrouter.ai/google/gemini-4-neon\">openrouter.ai/google/gemini-…</a></p>\n<img src=\"https://pbs.twimg.com/media/HYYxFAeaoAAqqzK.png\" />\n\n· <p>Thank you for raising this. Confirming it was automated account security signals, not Antigravity usage, that caused this temporary account lockdown. Glad it’s resolved.<br />\n<br />\nBut we are already looking at the whole area to see how we can improve and handle this type of issue.  We know how important it is to get all this right. Starting tomorrow, we’re expanding the usage of SMS verification in situations like this, so more people can address issues like this in seconds, without waiting on us. We’ll have more improvements, stay tuned, team is on it.<br />\n<br />\nSee more here <a href=\"https://shitter.thepixora.com/NewsFromGoogle/status/2127222026578563134\">shitter.thepixora.com/NewsFromGoogle/status/…</a></p>\n<hr />\n<blockquote>\n<b>Noah (@itsnoahd)</b>\n<p>\n<p>Update on this:<br />\n<br />\nThis account has since been unbanned and I am back in action. <br />\n<br />\nI did not expect so many people to see this. And as such context is required. <br />\n<br />\nOver the past few weeks I've been in contact with folks at deepmind about different model and product related things. They have genuinely been extremely receptive about feedback. As such, I greatly respect <a href=\"http://shitter.thepixora.com/OfficialLoganK\" title=\"Logan Kilpatrick\">@OfficialLoganK</a> and the team as a whole. They've all been extremely helpful.<br />\n<br />\nI also think the narrative of this needs to be set a bit more straight. <br />\n<br />\nGoogle is well aware that much of our livelihoods depend on them. They do not take that lightly and I know this type of experience is not at all what they desire. <br />\n<br />\nThe root issue behind this seemed to be a combo of a few things.<br />\nI didn't use the account for a while. <br />\nOn top of that, I activated a gift which was a trial period. <br />\nThe combination of these two things tripped a few fraud signals and understandably disabled the account. <br />\n<br />\nTo be clear, this was not directly related to my usage of the Antigravity products. Using antigravity with your google account is perfectly safe. <br />\n<br />\nThank you <a href=\"http://shitter.thepixora.com/_mohansolo\" title=\"Varun Mohan\">@_mohansolo</a> for the help here! <br />\n<br />\nI also know that large steps are being made towards product experience across the board. <br />\n<br />\nI hold no ill intents or feelings towards the deepmind or agy teams, i have a great deal of respect for all of them, and I am excited to continue using these models. <br />\n<br />\nI also hope my raising of this issue can solve the problem for other folks who might not have been as fortunate to have a prior connection.</p>\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.thepixora.com/itsnoahd/status/2127063986550034473#m\">http://shitter.thepixora.com/itsnoahd/status/2127063986550034473#m</a>\n</footer>\n</blockquote>",
+          "source": "Twitter @demishassabis"
+        }
+      ]
+    },
+    {
+      "id": "newsletter",
+      "name": "Newsletter 精选",
+      "items": [
+        {
+          "source": "The Rundown AI",
+          "title": "Encryption may be AI's next math target",
+          "summary": "PLUS: Let Claude check and fix your code before it ships",
+          "url": "https://therundownai.beehiiv.com/p/encryption-may-be-ai-next-math-target",
+          "time": "19:00",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "科技媒体",
+      "items": [
+        {
+          "source": "The Verge AI",
+          "title": "Anthropic says its AI hasn’t broken current encryption standards",
+          "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+          "time": "07:06",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "The College Board says SAT test taker data was breached with help from AI",
+          "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+          "time": "04:32",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+          "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+          "time": "03:14",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+          "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that [&#8230;]",
+          "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+          "time": "23:15",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+          "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+          "time": "23:10",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+          "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+          "time": "23:03",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+          "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, [&#8230;]",
+          "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+          "time": "21:14",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "MIT Technology Review - AI",
+          "title": "AI has helped crack the No. 1 problem in math. What now?",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;",
+          "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+          "time": "02:19",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "MIT Technology Review - AI",
+          "title": "Here’s what you need to know about AI’s potential threat to encryption",
+          "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have&#8230;",
+          "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+          "time": "00:40",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "MIT Technology Review - AI",
+          "title": "Greater Zurich: A frontier lab for physical AI",
+          "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without&#8230;",
+          "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+          "time": "21:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "MIT Technology Review - AI",
+          "title": "AI learns from us. How can we learn from AI?",
+          "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores&#8230;",
+          "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+          "time": "18:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+          "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+          "time": "05:17",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+          "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+          "time": "04:09",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+          "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "time": "01:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Google backtracks on controversial AI training policy",
+          "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+          "time": "00:44",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+          "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+          "time": "00:15",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+          "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "time": "23:59",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+          "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+          "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+          "time": "23:45",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+          "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+          "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+          "time": "23:05",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "This startup uses AI to predict building and bridge collapses from space",
+          "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+          "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+          "time": "22:23",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+          "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+          "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+          "time": "22:11",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+          "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+          "time": "21:47",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "investment",
+      "name": "投资视角",
+      "items": [
+        {
+          "source": "CB Insights - AI",
+          "title": "Fintech 100",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/top-fintech-startups-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Fintech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/fintech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Insurtech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/insurtech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "name": "社区论坛",
+      "items": [
+        {
+          "source": "Hugging Face",
+          "title": "State of Open Source on Hugging Face: Fall 2026",
+          "summary": "",
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "time": "06:15",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Hugging Face",
+          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "summary": "",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "time": "23:10",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Hugging Face",
+          "title": "AutoFA: Towards Targeted AI Improvement",
+          "summary": "",
+          "url": "https://huggingface.co/blog/nvidia/autofa",
+          "time": "21:56",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Hugging Face",
+          "title": "Edge AI in wonderland",
+          "summary": "",
+          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+          "time": "19:16",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    }
+  ]
+}
