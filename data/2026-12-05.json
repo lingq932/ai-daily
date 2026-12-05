@@ -1,0 +1,389 @@
+{
+  "date": "2026-12-05",
+  "timeRange": "2026-12-04 09:00 ~ 2026-12-05 09:00",
+  "sections": [
+    {
+      "id": "products",
+      "name": "新产品发布",
+      "items": [
+        {
+          "source": "Product Hunt",
+          "title": "Quantum Guard for Mac",
+          "summary": "Find and fix the post-quantum gaps on your Mac Discussion | Link",
+          "url": "https://www.producthunt.com/products/quantum-guard-for-mac",
+          "time": "23:41",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Molmo 3",
+          "summary": "Open 4B/8B vision-language models with 3D grounding Discussion | Link",
+          "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
+          "time": "14:31",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Naksa",
+          "summary": "Free self-hostable PDF signing, whiteboard & diagram studio Discussion | Link",
+          "url": "https://www.producthunt.com/products/naksa",
+          "time": "00:08",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Personae",
+          "summary": "Run multiple Claude accounts at once Discussion | Link",
+          "url": "https://www.producthunt.com/products/personae-4",
+          "time": "15:59",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "AsoX",
+          "summary": "ASO with Apple Ads data for indie iOS & Android developers Discussion | Link",
+          "url": "https://www.producthunt.com/products/asox",
+          "time": "18:20",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Writer Mode",
+          "summary": "A calm, accessible workspace for writing, research & AI Discussion | Link",
+          "url": "https://www.producthunt.com/products/writer-mode",
+          "time": "10:05",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Lineage",
+          "summary": "git log --graph for research papers Discussion | Link",
+          "url": "https://www.producthunt.com/products/lineage-4",
+          "time": "22:42",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Doodle 1.0 for Windows",
+          "summary": "Talk into any app, get meeting notes, grow new skills Discussion | Link",
+          "url": "https://www.producthunt.com/products/doodle-5",
+          "time": "14:58",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: I built the world's strongest classical chess engine",
+          "summary": "I used AI agents to look inside Stockfish 19's neural net (weight decompositions, ablations, single-position traces), found structures the old hand-written evaluation lacks, and wrote them back into Stockfish 16's classical engine as ~6,900 table values. No net at play time. +40 Elo vs Stockfish 16 classical over 4,000 games, independently replicated. Plain refitting of the old tables gives ~0, so the gain comes from the new structures. Code and every game: github.com/JackYBT/whitebox. Happy to ...",
+          "url": "https://twitter.com/jackyuan35/status/2128994871952462199",
+          "time": "08:56",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Learn Git in the Browser",
+          "summary": "I feel like AI has enabled a ton of non-coders to start coding, and as a full-time software engineer I've found myself teaching a bunch of people some basic concepts. I've taught both coworkers professionally and friends non-professionally how to use git.I built this website to help non-coders and absolute beginners understand how git works.When teaching people, they were always scared of either A: \"breaking something\" on their computer, or B: installing git (which I understand: if you're a begi...",
+          "url": "https://learn-git.jrsjackson26.workers.dev/",
+          "time": "08:35",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "github_trending",
+      "name": "GitHub 热榜",
+      "items": [
+        {
+          "source": "GitHub Trending",
+          "title": "mattpocock/skills",
+          "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+          "url": "https://github.com/mattpocock/skills",
+          "time": "694 stars today",
+          "language": "Shell",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "bitcoin/bitcoin",
+          "summary": "Bitcoin Core integration/staging tree",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "time": "49 stars today",
+          "language": "C++",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "thesysdev/openui",
+          "summary": "The Open Standard for Generative UI",
+          "url": "https://github.com/thesysdev/openui",
+          "time": "231 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "andrewyng/openworker",
+          "summary": "",
+          "url": "https://github.com/andrewyng/openworker",
+          "time": "297 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "Universidade-Livre/ciencia-da-computacao",
+          "summary": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+          "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+          "time": "59 stars today",
+          "language": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "ravindu644/Droidspaces-OSS",
+          "summary": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+          "url": "https://github.com/ravindu644/Droidspaces-OSS",
+          "time": "135 stars today",
+          "language": "Kotlin",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "BitterSecurity/Decepticon",
+          "summary": "Autonomous Hacking Agent for Red Team",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "time": "28 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "Infisical/infisical",
+          "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "url": "https://github.com/Infisical/infisical",
+          "time": "66 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "cursor/plugins",
+          "summary": "Cursor plugin specification and official plugins",
+          "url": "https://github.com/cursor/plugins",
+          "time": "279 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "ChromeDevTools/chrome-devtools-mcp",
+          "summary": "Chrome DevTools for coding agents",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "time": "158 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "TauricResearch/TradingAgents",
+          "summary": "TradingAgents: Towards Agentic Finance Research",
+          "url": "https://github.com/TauricResearch/TradingAgents",
+          "time": "215 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "twitter",
+      "name": "Twitter/X 动态",
+      "items": [
+        {
+          "title": "@GoogleDeepMind",
+          "url": "https://twitter.com/GoogleDeepMind",
+          "summary": "<p>Heading to <a href=\"http://shitter.thepixora.com/search?f=tweets&amp;q=%23NeurIPS2026\">#NeurIPS2026</a>? 🇦🇺<br />\n<br />\nWe’ll see you there. 👋<br />\n<br />\nOur teams are hosting a range of sessions at the <a href=\"http://shitter.thepixora.com/Google\" title=\"Google\">@Google</a> booth, including an overview of the DeepMind Institute with <a href=\"http://shitter.thepixora.com/ShaneLegg\" title=\"Shane Legg\">@ShaneLegg</a>, and presentations with our genomics, weather and robotics teams.<br />\n<br />\nSee our full schedule → <a href=\"https://goo.gle/4jgWn7R\">goo.gle/4jgWn7R</a></p>\n<video loop=\"loop\" poster=\"https://pbs.twimg.com/tweet_video_thumb/HYuL9X6XAAAvhc0.jpg\">\n  <source src=\"https://video.twimg.com/tweet_video/HYuL9X6XAAAvhc0.mp4\" type=\"video/mp4\" /></video>",
+          "source": "Twitter @GoogleDeepMind"
+        },
+        {
+          "title": "@Alibaba_Qwen",
+          "url": "https://twitter.com/Alibaba_Qwen",
+          "summary": "· <p>Thanks <a href=\"http://shitter.thepixora.com/ollama\" title=\"ollama\">@ollama</a>! Qwen4-35B-A3B is all you need to start building locally. 🙌</p>\n<hr />\n<blockquote>\n<b>ollama (@ollama)</b>\n<p>\n<p>Qwen4-35B-A3B from <a href=\"http://shitter.thepixora.com/Alibaba_Qwen\" title=\"Qwen\">@Alibaba_Qwen</a> is now available on Ollama! <br />\n<br />\nStrong coding and agentic skills with image understanding that runs on your own device. <br />\n<br />\nollama run qwen4<br />\n<br />\nClaude Code: <br />\nollama launch claude --model qwen4 <br />\n<br />\nHermes Agent: <br />\nollama launch hermes --model qwen4</p>\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.thepixora.com/ollama/status/2128693037203419444#m\">http://shitter.thepixora.com/ollama/status/2128693037203419444#m</a>\n</footer>\n</blockquote>\n\n· <p>Big thanks to <a href=\"http://shitter.thepixora.com/huggingface\" title=\"Hugging Face\">@huggingface</a> for the partnership! The integration ensures developers build with Qwen4-35B-A3B smoothly. Dive into the blog to learn more.👇</p>\n<hr />\n<blockquote>\n<b>Hugging Face (@huggingface)</b>\n<p>\n<p>We are proud to partner with <a href=\"http://shitter.thepixora.com/Alibaba_Qwen\" title=\"Qwen\">@Alibaba_Qwen</a> team to ship Qwen 4 in transformers, llama.cpp, Llama and oMLX, along with quantized versions 🤗 <br />\n<br />\nRead the blog to learn more! <a href=\"https://huggingface.co/blog/qwen4\">huggingface.co/blog/qwen4</a></p>\n<img src=\"https://pbs.twimg.com/media/HYqZhVcXAAAu3Er.jpg\" />\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.thepixora.com/huggingface/status/2128682577812914188#m\">http://shitter.thepixora.com/huggingface/status/2128682577812914188#m</a>\n</footer>\n</blockquote>\n\n· <p>Thanks <a href=\"http://shitter.thepixora.com/Llama_app\" title=\"Llama\">@Llama_app</a>! Run Qwen4-35B-A3B locally and build something amazing. 🥳</p>\n<hr />\n<blockquote>\n<b>Llama (@Llama_app)</b>\n<p>\n<p>We teamed up with <a href=\"http://shitter.thepixora.com/Alibaba_Qwen\" title=\"Qwen\">@Alibaba_Qwen</a> to support Qwen4 on Llama from the get-go 🦙<br />\n<br />\nWe ship smaller versions for your local setups, get started with only a few clicks! <a href=\"https://llama.app/models/qwen-4\">llama.app/models/qwen-4</a></p>\n<img src=\"https://pbs.twimg.com/media/HYqHQiUXYAAME11.jpg\" />\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.thepixora.com/Llama_app/status/2128674559713050686#m\">http://shitter.thepixora.com/Llama_app/status/2128674559713050686#m</a>\n</footer>\n</blockquote>\n\n· <p>Appreciate the awesome day-0 support from <a href=\"http://shitter.thepixora.com/vllm_project\" title=\"vLLM\">@vllm_project</a>! Give it a try! 😎</p>\n<hr />\n<blockquote>\n<b>vLLM (@vllm_project)</b>\n<p>\n<p>🎉 Day-0 support for Qwen4-35B-A3B on <a href=\"http://shitter.thepixora.com/vllm_project\" title=\"vLLM\">@vllm_project</a>!<br />\n<br />\n<a href=\"http://shitter.thepixora.com/Alibaba_Qwen\" title=\"Qwen\">@Alibaba_Qwen</a> brings image and video understanding, tool use and a native 1M-token context window to a MoE with 3B active parameters. Serve it on a single GPU with vLLM.</p>\n<img src=\"https://pbs.twimg.com/media/HYqdtcJaIAAvuoj.jpg\" />\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.thepixora.com/vllm_project/status/2128687180205932725#m\">http://shitter.thepixora.com/vllm_project/status/2128687180205932725#m</a>\n</footer>\n</blockquote>\n\n· <p>Always improving. 🚀🚀🚀</p>\n<hr />\n<blockquote>\n<b>Artificial Analysis (@ArtificialAnlys)</b>\n<p>\n<p>Qwen4 35B A3B is on the Pareto frontier of both Intelligence vs Total Parameters and Intelligence vs Active Parameters: no model with fewer total (57B) or active (3B) parameters scores higher. The next model on both frontiers is Qwen3.8-Flash-Next (176B A6B, 28)</p>\n<img src=\"https://pbs.twimg.com/media/HYqZW8KacAAXWwN.jpg\" />\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.thepixora.com/ArtificialAnlys/status/2128682943690465434#m\">http://shitter.thepixora.com/ArtificialAnlys/status/2128682943690465434#m</a>\n</footer>\n</blockquote>\n\n· <p>Appreciate the detailed analysis from <a href=\"http://shitter.thepixora.com/ArtificialAnlys\" title=\"Artificial Analysis\">@ArtificialAnlys</a>! 🫶 Glad to see Qwen4-35B-A3B is the most intelligent under 150B.</p>\n<hr />\n<blockquote>\n<b>Artificial Analysis (@ArtificialAnlys)</b>\n<p>\n<p>Qwen4 35B A3B is the most intelligent model under 150B parameters, 5 points ahead of Inkling 2 Mini on the Intelligence Index at similar Cost per Task<br />\n<br />\n<a href=\"http://shitter.thepixora.com/Alibaba_Qwen\" title=\"Qwen\">@Alibaba_Qwen</a> has released Qwen4 35B A3B, the first small open weights model in the Qwen4 family, under an Apache 2.0 license. It is a Mixture of Experts model with 35B total and 3B active parameters, plus a 20B n-gram embedding and a 2B Multi-Token Prediction (MTP) module, for 57B parameters in total.<br />\n<br />\nKey takeaways at xhigh reasoning effort:<br />\n➤ Qwen4 35B A3B scores 25 on the Intelligence Index, 5 points ahead of models of similar size: Inkling 2 Mini (26B A5.4B), Nanbeige4.3-33B and Qwen3.8 27B (xhigh) all score 20. Above its size, Ling-3.2-air (124B A5.5B) scores 23, and the first model to score higher is Qwen3.8-Flash-Next (176B A6B, 28).<br />\n<br />\n➤ Qwen4 35B A3B is the most intelligent model with under 5B active parameters: With 3B active parameters, it is ahead of Inkling 2 Mini (5.4B active, 20), K2 Horizon MoVA 36B A4B (4B active, 14) and Gemma 4 26B A4B (3.8B active, 4).<br />\n<br />\n➤ Gains over Qwen3.8 27B come from agentic and scientific evaluations: The largest gains are on Terminal-Bench 4.1 (+16 points) and CritPt v2 (+10 points), and HLE-Diamond is the only material regression (-4 points). Among similarly sized models, it leads on AA-Briefcase (1,486 Elo).<br />\n<br />\n➤ Qwen4 35B A3B costs $0.55 per task, ~6x less than Qwen3.8 27B and about the same as Inkling 2 Mini, despite using more output tokens: Qwen3.8 27B costs $3.53 per task and Inkling 2 Mini $0.59. The lower cost comes from first-party pricing of $0.06/$0.36 per 1M input/output tokens and a $0.003 cache hit price<br />\n<br />\nKey model details:<br />\n➤ Context window: 1M tokens (up from 256K for Qwen3.8 27B)<br />\n➤ Size: 35B total / 3B active MoE, plus 20B n-gram embedding and 2B MTP (57B total)<br />\n➤ Multimodal: Text, image and video input with text output<br />\n➤ License: Apache 2.0<br />\n➤ Pricing: $0.06/$0.36 per 1M input/output tokens on Alibaba Cloud, with a $0.003 cache hit price</p>\n<img src=\"https://pbs.twimg.com/media/HYqZNJaaYAA4MeA.jpg\" />\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.thepixora.com/ArtificialAnlys/status/2128682939198374000#m\">http://shitter.thepixora.com/ArtificialAnlys/status/2128682939198374000#m</a>\n</footer>\n</blockquote>\n\n· <p>Qnow indeed! 😆 Thanks <a href=\"http://shitter.thepixora.com/sgl_project\" title=\"SGLang\">@sgl_project</a> for the quick support. Run it locally and enjoy. 👀</p>\n<hr />\n<blockquote>\n<b>SGLang (@sgl_project)</b>\n<p>\n<p>Qwhen is Qnow!!<br />\n<br />\nQwen4-35B-A3B inherits the QSA + HC + PLE architecture from Qwen3.8-Flash-Next, and raises the bar again for an efficient, capable model on local devices.<br />\n<br />\nSGLang decode speed at cc=1, with <a href=\"http://shitter.thepixora.com/radixark\" title=\"RadixArk\">@radixark</a> NVFP4 + DFlash2:<br />\n- RTX 5090: 512.1 tok/s<br />\n- RTX PRO 6000: 435.7 tok/s<br />\n- DGX Spark: 104.1 tok/s<br />\n<br />\nWe also implemented Paged Experts so 16 GB NVIDIA GPUs can run it (we got 102 tok/s on a 16 GB Blackwell). Ideally pair it with 64 GB of host RAM.<br />\n<br />\nHave fun running it with SGLang!</p>\n<a href=\"http://shitter.thepixora.com/sgl_project/status/2128676813497135222#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2128674683633684480/img/vhmCN1VrRiQ0IxVd.jpg\" />\n</a>\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.thepixora.com/sgl_project/status/2128676813497135222#m\">http://shitter.thepixora.com/sgl_project/status/2128676813497135222#m</a>\n</footer>\n</blockquote>\n\n· <p>Appreciate the awesome day 0 support from <a href=\"http://shitter.thepixora.com/lightseekorg\" title=\"LightSeek Foundation\">@lightseekorg</a>! Happy building. 🙌</p>\n<hr />\n<blockquote>\n<b>LightSeek Foundation (@lightseekorg)</b>\n<p>\n<p>TokenSpeed offers day 0 support for <a href=\"http://shitter.thepixora.com/Alibaba_Qwen\" title=\"Qwen\">@Alibaba_Qwen</a> 4 35B A3B—the first model to support FP4 KV Cache by default on <a href=\"http://shitter.thepixora.com/NVIDIAAI\" title=\"NVIDIA AI\">@NVIDIAAI</a> and <a href=\"http://shitter.thepixora.com/AIatAMD\" title=\"AI at AMD\">@AIatAMD</a>.<br />\n<br />\nIt matches Qwen 3.8 Flash Next’s performance at just 1/3 the size. Give it a try!<br />\n<br />\n📖 <a href=\"https://lightseek.org/tokenspeed/recipes/models#qwen4-35b-a3b\">lightseek.org/tokenspeed/rec…</a><br />\n⭐️ <a href=\"https://github.com/lightseekorg/tokenspeed/\">github.com/lightseekorg/toke…</a></p>\n<img src=\"https://pbs.twimg.com/media/HYqTkzBawAA2N8N.jpg\" />\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.thepixora.com/lightseekorg/status/2128676877741314111#m\">http://shitter.thepixora.com/lightseekorg/status/2128676877741314111#m</a>\n</footer>\n</blockquote>\n\n· <p>Thanks to <a href=\"http://shitter.thepixora.com/UnslothAI\" title=\"Unsloth AI\">@UnslothAI</a> for the seamless support. 🫶 Try Qwen4-35B-A3B today!</p>\n<hr />\n<blockquote>\n<b>Unsloth AI (@UnslothAI)</b>\n<p>\n<p>Qwen4 35B-A3B can now run locally! ✨<br />\n<br />\nRun on 18GB RAM via Unsloth Dynamic GGUFs.<br />\n<br />\nQwen4-35B is by far the strongest model for its size. We also uploaded MLX quants. Run via Unsloth Desktop for auto offloading.<br />\n<br />\nGGUF: <a href=\"https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF\">huggingface.co/unsloth/Qwen4…</a><br />\nGuide: <a href=\"https://unsloth.ai/docs/models/qwen4\">unsloth.ai/docs/models/qwen4</a></p>\n<img src=\"https://pbs.twimg.com/media/HYqQlhGbwAERXfe.jpg\" />\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.thepixora.com/UnslothAI/status/2128672937003917660#m\">http://shitter.thepixora.com/UnslothAI/status/2128672937003917660#m</a>\n</footer>\n</blockquote>\n\n· <p>Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks! 🎉<br />\n<br />\n⚡ Qwen4-35B-A3B:<br />\n- A native multimodal MoE model (35B total, 3B activated), 1M-token native context.<br />\n- Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at ~1/3 the size.<br />\n- Enhanced agentic capabilities for professional tasks, excelling in practical scenarios like long-document analysis, enterprise knowledge bases, and edge deployment. <br />\n<br />\nRuns on a single GPU when quantized. Try the model and start building. 👇<br />\n- Hugging Face: <br />\n<a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">huggingface.co/Qwen/Qwen4-35…</a><br />\n- ModelScope: <br />\n<a href=\"https://modelscope.cn/models/Qwen/Qwen4-35B-A3B\">modelscope.cn/models/Qwen/Qw…</a></p>\n<img src=\"https://pbs.twimg.com/media/HYqQBgwa8AAy9KG.jpg\" />\n\n· <p>API is now live on <a href=\"http://shitter.thepixora.com/qwen_cloud\" title=\"QwenCloud\">@qwen_cloud</a>! Try it: <a href=\"https://www.qwencloud.com/models/qwen4-35b-a3b\">qwencloud.com/models/qwen4-3…</a></p>",
+          "source": "Twitter @Alibaba_Qwen"
+        },
+        {
+          "title": "@MiniMax_AI",
+          "url": "https://twitter.com/MiniMax_AI",
+          "summary": "<p>MiniMax M4 is now live on Renoise! <br />\n<br />\nTurn complex ideas into detailed video creations. Shape your scenes, control camera movements, and refine every detail through multiple iterations.<br />\n<br />\nTry MiniMax M4 free on Renoise👇</p>\n<a href=\"http://shitter.thepixora.com/renoiseai/status/2128820435190231522#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2128815945636564992/img/uymYsXuTZlz_vq8Z.jpg\" />\n</a>",
+          "source": "Twitter @MiniMax_AI"
+        },
+        {
+          "title": "@demishassabis",
+          "url": "https://twitter.com/demishassabis",
+          "summary": "· <p>Seeing amazing momentum since launching Gemini 4 Neon two weeks ago. Neon crossed 100T cumulative tokens on our APIs, 50% faster than any of our prior models, and <a href=\"http://shitter.thepixora.com/Antigravity\" title=\"Google Antigravity\">@Antigravity</a> daily active users are now up over 60%+ and growing!<br />\n<br />\nSince launching Gemini 4, Google AI Ultra paid subs have more than doubled and Gemini app usage is at all time highs. So glad so many of you are enjoying these models, thanks for the feedback, still more to come;)</p>\n\n· <p>This was the original formulation of the DeepMind mission when we founded it in back 2010!</p>\n<hr />\n<blockquote>\n<b>Julien Laasri (@j_laasri)</b>\n<p>\n<p>\"Step one, solve intelligence. Step two, solve everything else.\"</p>\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.thepixora.com/j_laasri/status/2127949368569258224#m\">http://shitter.thepixora.com/j_laasri/status/2127949368569258224#m</a>\n</footer>\n</blockquote>\n\n· <p>Gemini 4 Neon is the best model ever released. End of discussion.</p>\n\n· <p>Huge congrats <a href=\"http://shitter.thepixora.com/scmallaby\" title=\"Sebastian Mallaby\">@scmallaby</a> on winning <a href=\"http://shitter.thepixora.com/FT\" title=\"Financial Times\">@FT</a>’s Business Book of the Year for ‘The Infinity Machine'!! I really enjoyed all the hours we spent in deep conversation for the book - thank you for telling the <a href=\"http://shitter.thepixora.com/GoogleDeepMind\" title=\"Google DeepMind\">@GoogleDeepMind</a> story and the rise of modern AI with such verve, care and rigour!</p>\n<hr />\n<blockquote>\n<b>Financial Times Live (@ftlive)</b>\n<p>\n<p>Congratulations to <a href=\"http://shitter.thepixora.com/scmallaby\" title=\"Sebastian Mallaby\">@scmallaby</a>, the 22nd winner of the <a href=\"http://shitter.thepixora.com/FT\" title=\"Financial Times\">@FT</a> &amp; <a href=\"http://shitter.thepixora.com/StanChart\" title=\"Standard Chartered\">@StanChart</a> Business Book of the Year Award for his exceptional book - The Infinity Machine! <br />\n<br />\n<a href=\"http://shitter.thepixora.com/search?f=tweets&amp;q=%23BBYA26\">#BBYA26</a></p>\n<a href=\"http://shitter.thepixora.com/ftlive/status/2128249692878209216#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/media/HYkP0QeXoAAJHrb.jpg\" />\n</a>\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.thepixora.com/ftlive/status/2128249692878209216#m\">http://shitter.thepixora.com/ftlive/status/2128249692878209216#m</a>\n</footer>\n</blockquote>\n\n· <p>Gemini 4 Neon is rolling out in Search!<br />\n<br />\nNeon is a *really* incredible model – excited to bring it to all Google AI Pro &amp; Ultra subs in AI Mode. You’ll get fast help on your tougher, multi-step Qs – plus responses are direct &amp; clear with fresh info and links to the web.</p>\n<a href=\"http://shitter.thepixora.com/rmstein/status/2128669477265170586#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2128669434168725505/img/gMCxkTXug_vctJyW.jpg\" />\n</a>",
+          "source": "Twitter @demishassabis"
+        }
+      ]
+    },
+    {
+      "id": "newsletter",
+      "name": "Newsletter 精选",
+      "items": [
+        {
+          "source": "The Rundown AI",
+          "title": "AI discoveries trigger Big Tech’s encryption alarm",
+          "summary": "PLUS: Turn survey comments into a chart with AI",
+          "url": "https://therundownai.beehiiv.com/p/ai-discoveries-trigger-big-tech-encryption-alarm",
+          "time": "18:00",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "科技媒体",
+      "items": [
+        {
+          "source": "The Verge AI",
+          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+          "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should [&#8230;]",
+          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+          "time": "02:45",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "DoorDash systems were hacked using ‘automated AI tools’",
+          "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [&#8230;]",
+          "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+          "time": "21:57",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+          "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, [&#8230;]",
+          "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+          "time": "20:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "time": "08:14",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+          "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "time": "06:07",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "time": "05:02",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+          "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+          "time": "02:52",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "The biggest obstacle to runaway AI is paying for compute",
+          "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+          "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+          "time": "21:00",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "investment",
+      "name": "投资视角",
+      "items": [
+        {
+          "source": "CB Insights - AI",
+          "title": "Fintech 100",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/top-fintech-startups-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Fintech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/fintech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Insurtech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/insurtech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "name": "社区论坛",
+      "items": [
+        {
+          "source": "Hugging Face",
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "summary": "",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "time": "23:30",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    }
+  ]
+}
