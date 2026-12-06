@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-06",
+  "timeRange": "2026-12-05 09:00 ~ 2026-12-06 09:00",
+  "sections": [
+    {
+      "id": "products",
+      "name": "新产品发布",
+      "items": [
+        {
+          "source": "HN Show",
+          "title": "Show HN: Agora – The Project Explorer (2.5D/3D Civ style)",
+          "summary": "My taxonomy: cooperative environments comprise 3 first class citizens - Documents, Data and Code.The glue code to service immutable Docs (text, media) was replaced with introduction of HTTP/HTML by Sir Tim.Mutable Data for multi-user environments are still challenging because synced transactions are not trivial. Many low-no-code platforms cater some ways to create/access Databases. Kind of second class citizens?!The most complex case is the Code with many tech stacks and methodologies and tools....",
+          "url": "https://news.ycombinator.com/item?id=50779728",
+          "time": "08:54",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: LabShelf – Papers, executable notes, and manuscripts in VS Code",
+          "summary": "I’m an undergrad in Brazil. I started building LabShelf an extension for VS Code when I began a research project at my university earlier this year. I was writing LaTeX in Overleaf, keeping papers in a reference manager, and doing calculations in Mathematica. And in Mathematica even putting a few lines of LaTeX between code cells was tedious. I wanted to keep my notes, code, and manuscript together so I could share the whole project with my advisor in one go, without having to share file by file...",
+          "url": "https://labshelf.org/",
+          "time": "08:51",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Photo Diagram – Zero-signup browser tool for studio lighting setups",
+          "summary": "Article URL: https://allutility.net/en/tools/photo-diagram Comments URL: https://news.ycombinator.com/item?id=50779677 Points: 1 # Comments: 0",
+          "url": "https://allutility.net/en/tools/photo-diagram",
+          "time": "08:46",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Giraffe – A read-only Git graph for all your projects (Mac)",
+          "summary": "Article URL: https://giraffe.nick.earth/ Comments URL: https://news.ycombinator.com/item?id=50779516 Points: 2 # Comments: 0",
+          "url": "https://giraffe.nick.earth/",
+          "time": "08:18",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Importing into Apple Journal by writing to its Core Data store",
+          "summary": "Article URL: https://github.com/gabrieljoel/apple-journal-import Comments URL: https://news.ycombinator.com/item?id=50779149 Points: 1 # Comments: 0",
+          "url": "https://github.com/gabrieljoel/apple-journal-import",
+          "time": "07:31",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Pqkit – scan a codebase for crypto a quantum computer will break",
+          "summary": "Article URL: https://github.com/loperdev/pqkit Comments URL: https://news.ycombinator.com/item?id=50779137 Points: 1 # Comments: 0",
+          "url": "https://github.com/loperdev/pqkit",
+          "time": "07:29",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Crown Daily – three new skill games a day, the same for everyone",
+          "summary": "Article URL: https://crowndaily.io/ Comments URL: https://news.ycombinator.com/item?id=50779083 Points: 1 # Comments: 0",
+          "url": "https://crowndaily.io/",
+          "time": "07:24",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Fish Wrangler, my 2008 Facebook game, still running 18 years later",
+          "summary": "Article URL: https://fishwrangler.com/ Comments URL: https://news.ycombinator.com/item?id=50778771 Points: 2 # Comments: 1",
+          "url": "https://fishwrangler.com/",
+          "time": "06:49",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Job Board for Bicycle Jobs",
+          "summary": "Article URL: https://bikejobboard.com/ Comments URL: https://news.ycombinator.com/item?id=50778753 Points: 3 # Comments: 0",
+          "url": "https://bikejobboard.com/",
+          "time": "06:47",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "github_trending",
+      "name": "GitHub 热榜",
+      "items": [
+        {
+          "source": "GitHub Trending",
+          "title": "Infisical/infisical",
+          "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "url": "https://github.com/Infisical/infisical",
+          "time": "499 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "jundot/omlx",
+          "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+          "url": "https://github.com/jundot/omlx",
+          "time": "81 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "unslothai/unsloth",
+          "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+          "url": "https://github.com/unslothai/unsloth",
+          "time": "181 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "mattpocock/skills",
+          "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+          "url": "https://github.com/mattpocock/skills",
+          "time": "1,125 stars today",
+          "language": "Shell",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "bitcoin/bitcoin",
+          "summary": "Bitcoin Core integration/staging tree",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "time": "307 stars today",
+          "language": "C++",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "Niko1221/Strata",
+          "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+          "url": "https://github.com/Niko1221/Strata",
+          "time": "804 stars today",
+          "language": "C++",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "ggml-org/llama.cpp",
+          "summary": "LLM inference in C/C++",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "time": "173 stars today",
+          "language": "C++",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "cursor/plugins",
+          "summary": "Cursor plugin specification and official plugins",
+          "url": "https://github.com/cursor/plugins",
+          "time": "274 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "thesysdev/openui",
+          "summary": "The Open Standard for Generative UI",
+          "url": "https://github.com/thesysdev/openui",
+          "time": "964 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "Alishahryar1/free-claude-code",
+          "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "time": "397 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "figma/mcp-server-guide",
+          "summary": "A guide on how to use the Figma MCP server",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "time": "14 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "ChromeDevTools/chrome-devtools-mcp",
+          "summary": "Chrome DevTools for coding agents",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "time": "345 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "VoltAgent/awesome-design-md",
+          "summary": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "time": "1,600 stars today",
+          "language": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "ArnasDon/wacrm",
+          "summary": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "time": "167 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "twitter",
+      "name": "Twitter/X 动态",
+      "items": [
+        {
+          "title": "@MiniMax_AI",
+          "url": "https://twitter.com/MiniMax_AI",
+          "summary": "<p>What we changed in RL <a href=\"https://huggingface.co/blog/MiniMaxAI/forge-v2\">huggingface.co/blog/MiniMaxA…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://huggingface.co/blog/MiniMaxAI/forge-v2\">\n<img src=\"https://pbs.twimg.com/card_img/2128818194605604865/nCRvFx6y?format=png&amp;name=800x419\" />\n<br />\n<b>Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4</b>\n</a>\n<p>A Blog post by MiniMax on Hugging Face</p>\n<small><a href=\"https://huggingface.co/blog/MiniMaxAI/forge-v2\">huggingface.co</a></small>",
+          "source": "Twitter @MiniMax_AI"
+        },
+        {
+          "title": "@sama",
+          "url": "https://twitter.com/sama",
+          "summary": "· <p>This is an interesting phenomenon:</p>\n<img src=\"https://pbs.twimg.com/media/HYy_Q5jW0AAvvlk.jpg\" />\n\n· <p>The little dot that could:</p>\n<img src=\"https://pbs.twimg.com/media/HYzbGdvbAAAZi2q.jpg\" />\n\n· <p>Joint statement from OpenAI and Anthropic on recent advances in cryptography<br />\n<br />\n<a href=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\">openai.com/index/joint-state…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\">\n<img src=\"https://pbs.twimg.com/card_img/2129264770020941824/vx-I2da-?format=jpg&amp;name=800x419\" />\n<br />\n<b>Joint statement from OpenAI and Anthropic on recent advances in cryptography</b>\n</a>\n<p>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.</p>\n<small><a href=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\">openai.com</a></small>\n\n· <p>Very much appreciate this from Anthropic!</p>\n<hr />\n<blockquote>\n<b>Anthropic (@AnthropicAI)</b>\n<p>\n<p>OpenAI’s <a href=\"http://shitter.thepixora.com/merettm\" title=\"Jakub Pachocki\">@merettm</a> recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.<br />\n<br />\nJared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: <a href=\"https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\">anthropic.com/research/measu…</a></p>\n<img src=\"https://pbs.twimg.com/media/HYt8flGa8AAaHvI.jpg\" />\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.thepixora.com/AnthropicAI/status/2128932614069444731#m\">http://shitter.thepixora.com/AnthropicAI/status/2128932614069444731#m</a>\n</footer>\n</blockquote>",
+          "source": "Twitter @sama"
+        },
+        {
+          "title": "@demishassabis",
+          "url": "https://twitter.com/demishassabis",
+          "summary": "<p>Antigravity is growing quickly, just hit 5 million weekly active users 🚀<br />\n<br />\nResetting Gemini quota for everyone!<br />\n<br />\nOnce again, thank you all for being users and keep the feedback coming, lots more to come!</p>",
+          "source": "Twitter @demishassabis"
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "科技媒体",
+      "items": [
+        {
+          "source": "The Verge AI",
+          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+          "time": "06:46",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "time": "03:49",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+          "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [&#8230;]",
+          "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+          "time": "23:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "time": "04:22",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "time": "02:51",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Jensen Huang does not recall",
+          "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+          "time": "00:45",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "time": "09:29",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "investment",
+      "name": "投资视角",
+      "items": [
+        {
+          "source": "CB Insights - AI",
+          "title": "Fintech 100",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/top-fintech-startups-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Fintech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/fintech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Insurtech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/insurtech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    }
+  ]
+}
