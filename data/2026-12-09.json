@@ -1,0 +1,586 @@
+{
+  "date": "2026-12-09",
+  "timeRange": "2026-12-08 09:00 ~ 2026-12-09 09:00",
+  "sections": [
+    {
+      "id": "products",
+      "name": "新产品发布",
+      "items": [
+        {
+          "source": "Product Hunt",
+          "title": "powerlifter.tech",
+          "summary": "Link in bio for powerlifters: meet results, PRs, links Discussion | Link",
+          "url": "https://www.producthunt.com/products/powerlifter-tech",
+          "time": "19:52",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Solid",
+          "summary": "Autonomymaxxing your business. Discussion | Link",
+          "url": "https://www.producthunt.com/products/solid-3",
+          "time": "04:24",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Career Visibility Report by Trove",
+          "summary": "See what AI tells people about you for free Discussion | Link",
+          "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
+          "time": "23:24",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Typist",
+          "summary": "Voice keyboard that types Hinglish the way you text Discussion | Link",
+          "url": "https://www.producthunt.com/products/typist-3",
+          "time": "11:56",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Gramec",
+          "summary": "Listen to whole albums again, the old-fashioned way Discussion | Link",
+          "url": "https://www.producthunt.com/products/gramec",
+          "time": "00:14",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Nano Banana 3",
+          "summary": "Google's image model with 8K output, transparency and layers Discussion | Link",
+          "url": "https://www.producthunt.com/products/nano-banana-3-6",
+          "time": "01:04",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Canva Cora",
+          "summary": "Canva's AI agent that builds whole projects, fully editable Discussion | Link",
+          "url": "https://www.producthunt.com/products/canva",
+          "time": "05:09",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Termi",
+          "summary": "A macOS terminal for coding agents Discussion | Link",
+          "url": "https://www.producthunt.com/products/termi-3",
+          "time": "01:51",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Doan",
+          "summary": "Design screens with your coding agent before it writes code Discussion | Link",
+          "url": "https://www.producthunt.com/products/doan",
+          "time": "20:46",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Kindle Author Notes",
+          "summary": "Discover the story behind the story as you read Discussion | Link",
+          "url": "https://www.producthunt.com/products/kindle-2026",
+          "time": "10:09",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Invenio",
+          "summary": "Offline AI search for videos, photos & faces on Mac Discussion | Link",
+          "url": "https://www.producthunt.com/products/invenio",
+          "time": "22:18",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Unison",
+          "summary": "Your Android phone on your Mac, over Wi-Fi Discussion | Link",
+          "url": "https://www.producthunt.com/products/unison-3",
+          "time": "16:54",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "ForeverLink",
+          "summary": "The MCP for your World of Warcraft character Discussion | Link",
+          "url": "https://www.producthunt.com/products/foreverlink",
+          "time": "04:46",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "E-ROE Website Check-up",
+          "summary": "Seven HTML checks before you publish a webpage Discussion | Link",
+          "url": "https://www.producthunt.com/products/e-roe-website-check-up",
+          "time": "02:56",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "AirAss",
+          "summary": "An AI in your AirPods that whispers the answer mid-call Discussion | Link",
+          "url": "https://www.producthunt.com/products/airass",
+          "time": "18:21",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "github_trending",
+      "name": "GitHub 热榜",
+      "items": [
+        {
+          "source": "GitHub Trending",
+          "title": "ChromeDevTools/chrome-devtools-mcp",
+          "summary": "Chrome DevTools for coding agents",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "time": "577 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "magnitudedev/magnitude",
+          "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "time": "1,585 stars today",
+          "language": "Rust",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "BitterSecurity/Decepticon",
+          "summary": "Autonomous Hacking Agent for Red Team",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "time": "602 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "unslothai/unsloth",
+          "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+          "url": "https://github.com/unslothai/unsloth",
+          "time": "344 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "hindsightai/hindsight",
+          "summary": "Hindsight: Agent Memory That Learns",
+          "url": "https://github.com/hindsightai/hindsight",
+          "time": "1,563 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "ruvnet/ruflo",
+          "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+          "url": "https://github.com/ruvnet/ruflo",
+          "time": "470 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "mksglu/context-mode",
+          "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "url": "https://github.com/mksglu/context-mode",
+          "time": "117 stars today",
+          "language": "JavaScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "PurpleDoubleD/locally-uncensored",
+          "summary": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "time": "463 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "langbot-app/LangBot",
+          "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+          "url": "https://github.com/langbot-app/LangBot",
+          "time": "282 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "ethanplusai/sellbird",
+          "summary": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+          "url": "https://github.com/ethanplusai/sellbird",
+          "time": "241 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "rancher/rancher",
+          "summary": "Complete container management platform",
+          "url": "https://github.com/rancher/rancher",
+          "time": "168 stars today",
+          "language": "Go",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "XiaomingX/ai-money-maker-handbook",
+          "summary": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+          "time": "217 stars today",
+          "language": "CSS",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "elastic/elasticsearch",
+          "summary": "Free and Open Source, Distributed, RESTful Search Engine",
+          "url": "https://github.com/elastic/elasticsearch",
+          "time": "196 stars today",
+          "language": "Java",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "twitter",
+      "name": "Twitter/X 动态",
+      "items": [
+        {
+          "title": "@OpenAI",
+          "url": "https://twitter.com/OpenAI",
+          "summary": "<p>Microsoft just patched a serious vulnerability in .NET Framework on Windows that <a href=\"http://shitter.thepixora.com/SLCyberSec\" title=\"Searchlight Cyber\">@SLCyberSec</a> discovered using Codex and our Daybreak models, with OpenAI coordinating the response.<br />\n<br />\nSearchlight brought the finding to us to help determine how far it reached. One of the hardest parts of investigating a flaw in widely used software is figuring out what the same bug lets an attacker do in different products. Together, we used Codex to trace the flaw through Microsoft Exchange and SharePoint, verified its impact in our lab, and reported our findings to Microsoft.<br />\n<br />\nAs our models improve, one of the clearest measures of AI’s progress in cybersecurity will be how much we can shorten the time between finding a flaw and patching the last affected machine.<br />\n<br />\n<a href=\"https://openai.com/index/vulnerability-response-with-ai/\">openai.com/index/vulnerabili…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://openai.com/index/vulnerability-response-with-ai/\">\n<img src=\"https://pbs.twimg.com/card_img/2130398924414267392/LffWv2gy?format=jpg&amp;name=800x419\" />\n<br />\n<b>Scaling a coordinated response to critical vulnerabilities</b>\n</a>\n<p>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.</p>\n<small><a href=\"https://openai.com/index/vulnerability-response-with-ai/\">openai.com</a></small>",
+          "source": "Twitter @OpenAI"
+        },
+        {
+          "title": "@GoogleDeepMind",
+          "url": "https://twitter.com/GoogleDeepMind",
+          "summary": "· <p>Nano Banana 3 is here. 🍌<br />\n<br />\nOur most precise image model yet is built for step-by-step editing - letting you isolate objects, split scenes into layers, and create transparent backgrounds.</p>\n<a href=\"http://shitter.thepixora.com/GoogleDeepMind/status/2130347348953845824#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2130345910605393920/img/ZYoMKVbzCzNjz9_v.jpg\" />\n</a>\n\n· <p>It brings consistent characters, reliable multi-turn edits, HEX color control, real-world knowledge and up to 8K exports (features, limits & availability vary by product, country & plan).<br />\n<br />\nRolling out in <a href=\"http://shitter.thepixora.com/GeminiApp\" title=\"Google Gemini\">@GeminiApp</a>, <a href=\"http://shitter.thepixora.com/GoogleAIStudio\" title=\"Google AI Studio\">@GoogleAIStudio</a>, <a href=\"http://shitter.thepixora.com/FlowbyGoogle\" title=\"Google Flow\">@FlowbyGoogle</a> and more → <a href=\"https://goo.gle/4jsjexo\">goo.gle/4jsjexo</a></p>\n<img src=\"https://pbs.twimg.com/media/HZCDhHuXkAArIRD.jpg\" />",
+          "source": "Twitter @GoogleDeepMind"
+        }
+      ]
+    },
+    {
+      "id": "newsletter",
+      "name": "Newsletter 精选",
+      "items": [
+        {
+          "source": "The Rundown AI",
+          "title": "Real-time AI avatar has a Shaq-sized moment",
+          "summary": "PLUS: Go from photo to flowchart with AI",
+          "url": "https://therundownai.beehiiv.com/p/real-time-ai-avatar-has-a-shaq-sized-moment",
+          "time": "19:00",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "科技媒体",
+      "items": [
+        {
+          "source": "The Verge AI",
+          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+          "time": "05:31",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+          "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, [&#8230;]",
+          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+          "time": "03:40",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+          "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector [&#8230;]",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "time": "02:21",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Canva’s new AI agent can design across its entire platform",
+          "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you [&#8230;]",
+          "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+          "time": "02:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+          "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One [&#8230;]",
+          "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+          "time": "01:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+          "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest [&#8230;]",
+          "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+          "time": "00:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "The Verge’s 2026 in review",
+          "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM [&#8230;]",
+          "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+          "time": "21:35",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "New York Times sues SpaceX over Grok copyright infringement",
+          "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+          "time": "19:35",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "MIT Technology Review - AI",
+          "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+          "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models&#8230;",
+          "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+          "time": "01:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+          "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+          "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+          "time": "07:54",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+          "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "time": "07:06",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+          "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+          "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+          "time": "04:32",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+          "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+          "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+          "time": "04:08",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+          "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "time": "03:45",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+          "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+          "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+          "time": "02:04",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+          "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+          "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+          "time": "02:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+          "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+          "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+          "time": "01:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+          "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "time": "01:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+          "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+          "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+          "time": "00:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Nori launches an AI agent to help families manage their everyday lives",
+          "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+          "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+          "time": "00:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Nvidia keeps finding out about chip diversion from journalists",
+          "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+          "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+          "time": "23:47",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Roblox brings its AI game-creation tool Build to the US",
+          "summary": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
+          "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+          "time": "23:41",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+          "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+          "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+          "time": "23:01",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
+          "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+          "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+          "time": "22:00",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "investment",
+      "name": "投资视角",
+      "items": [
+        {
+          "source": "CB Insights - AI",
+          "title": "Fintech 100",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/top-fintech-startups-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Fintech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/fintech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Insurtech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/insurtech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "name": "社区论坛",
+      "items": [
+        {
+          "source": "Hugging Face",
+          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "summary": "",
+          "url": "https://huggingface.co/blog/allenai/specter3",
+          "time": "04:06",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    }
+  ]
+}
