@@ -1,0 +1,657 @@
+{
+  "date": "2026-12-11",
+  "timeRange": "2026-12-10 09:00 ~ 2026-12-11 09:00",
+  "sections": [
+    {
+      "id": "products",
+      "name": "新产品发布",
+      "items": [
+        {
+          "source": "Product Hunt",
+          "title": "Vibe Kids",
+          "summary": "Vibe coding for kids: make games & teach AI, 5-12 year olds Discussion | Link",
+          "url": "https://www.producthunt.com/products/vibe-kids",
+          "time": "04:23",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Texthyper",
+          "summary": "Open source read-it-later app built around highlights Discussion | Link",
+          "url": "https://www.producthunt.com/products/texthyper",
+          "time": "00:45",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Behavly",
+          "summary": "Agentic Analytics and Lifecycle Email for SaaS Discussion | Link",
+          "url": "https://www.producthunt.com/products/behavly-2",
+          "time": "01:40",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "frugl",
+          "summary": "Fine-tune a 1B LLM on your machine. No cloud GPU. Discussion | Link",
+          "url": "https://www.producthunt.com/products/frugl-3",
+          "time": "22:49",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Clarify Signals",
+          "summary": "Buying signals, right in your CRM. Discussion | Link",
+          "url": "https://www.producthunt.com/products/clarify-6",
+          "time": "01:42",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Nitrobase",
+          "summary": "Self-host Supabase, n8n and your apps on your own VPS Discussion | Link",
+          "url": "https://www.producthunt.com/products/nitrobase-2",
+          "time": "10:30",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Nico",
+          "summary": "AI desktop buddy. Share your screen, talk about anything. Discussion | Link",
+          "url": "https://www.producthunt.com/products/nico-2",
+          "time": "12:15",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "SKYWALL",
+          "summary": "Set digital restrictions. Choose when and where to undo them Discussion | Link",
+          "url": "https://www.producthunt.com/products/skywall-2",
+          "time": "20:02",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "OpenNetMeter",
+          "summary": "Know exactly which app is eating your data Discussion | Link",
+          "url": "https://www.producthunt.com/products/opennetmeter",
+          "time": "18:19",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Qwen-SVG",
+          "summary": "Unified Vision, Language & Audio Generation Through Code Discussion | Link",
+          "url": "https://www.producthunt.com/products/qwen4-max-preview",
+          "time": "21:05",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "TouchBar Layers",
+          "summary": "Your Claude and Codex limits, live on the Touch Bar Discussion | Link",
+          "url": "https://www.producthunt.com/products/touchbar-layers",
+          "time": "16:07",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Brandfetch for ChatGPT",
+          "summary": "Real logos, colors, and fonts of 50M+ brands, in ChatGPT Discussion | Link",
+          "url": "https://www.producthunt.com/products/brandfetch",
+          "time": "04:23",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Exa 3.1",
+          "summary": "Faster search for AI agents, with a bigger structured index Discussion | Link",
+          "url": "https://www.producthunt.com/products/exa-ai",
+          "time": "03:13",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "AI Search Console by Writesonic",
+          "summary": "Search Console for ChatGPT: from mention to conversion Discussion | Link",
+          "url": "https://www.producthunt.com/products/writesonic-2",
+          "time": "14:01",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "github_trending",
+      "name": "GitHub 热榜",
+      "items": [
+        {
+          "source": "GitHub Trending",
+          "title": "mksglu/context-mode",
+          "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "url": "https://github.com/mksglu/context-mode",
+          "time": "469 stars today",
+          "language": "JavaScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "cloudflare/security-audit-skill",
+          "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+          "url": "https://github.com/cloudflare/security-audit-skill",
+          "time": "453 stars today",
+          "language": "JavaScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "langbot-app/LangBot",
+          "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "url": "https://github.com/langbot-app/LangBot",
+          "time": "1,555 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "koala73/worldmonitor",
+          "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "url": "https://github.com/koala73/worldmonitor",
+          "time": "673 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "KKKKhazix/khazix-skills",
+          "summary": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+          "url": "https://github.com/KKKKhazix/khazix-skills",
+          "time": "175 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "hindsightai/hindsight",
+          "summary": "Hindsight: Agent Memory That Learns",
+          "url": "https://github.com/hindsightai/hindsight",
+          "time": "1,288 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "forcedotcom/sf-skills",
+          "summary": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+          "url": "https://github.com/forcedotcom/sf-skills",
+          "time": "213 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "MiniMax-AI/minimax-code",
+          "summary": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+          "url": "https://github.com/MiniMax-AI/minimax-code",
+          "time": "413 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "MervinPraison/PraisonAI",
+          "summary": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+          "url": "https://github.com/MervinPraison/PraisonAI",
+          "time": "24 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "DietrichGebert/ponytail",
+          "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "time": "645 stars today",
+          "language": "JavaScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "weave-os/router",
+          "summary": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+          "url": "https://github.com/weave-os/router",
+          "time": "65 stars today",
+          "language": "Go",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+          "summary": "",
+          "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+          "time": "12 stars today",
+          "language": "Lua",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "XiaomingX/ai-money-maker-handbook",
+          "summary": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+          "time": "1,312 stars today",
+          "language": "CSS",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "zed-industries/gpui",
+          "summary": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+          "url": "https://github.com/zed-industries/gpui",
+          "time": "1,078 stars today",
+          "language": "Rust",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "xtool-org/xtool",
+          "summary": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+          "url": "https://github.com/xtool-org/xtool",
+          "time": "531 stars today",
+          "language": "Swift",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "twitter",
+      "name": "Twitter/X 动态",
+      "items": [
+        {
+          "title": "@OpenAI",
+          "url": "https://twitter.com/OpenAI",
+          "summary": "· <p>GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually takes weeks.<br />\n<br />\nIts maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the design of more potent compounds. Accelerating this process could help bring new medicines to patients faster.<br />\n<br />\nWe built CryoAnalysisBench with <a href=\"http://shitter.privacy2026.st/ligobiosciences\" title=\"Ligo Biosciences\">@ligobiosciences</a> to measure how well AI can help scientists turn microscope data into detailed molecular structures. It covers 100 tasks, from reconstructing 3D maps to building models that show where individual atoms sit.<br />\n<br />\nOver time, faster molecular structure reconstruction could give researchers insights into these dynamic interactions and help our understanding of cellular biological processes to deliver promising drug candidates.<br />\n<br />\n<a href=\"https://openai.com/index/reconstructing-molecular-structures-with-ai/\">openai.com/index/reconstruct…</a></p>\n<a href=\"http://shitter.privacy2026.st/OpenAI/status/2131129311134650805#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2131125473426227200/img/f96VStNoHLXpy9P9.jpg\" />\n</a>\n\n· <p>Meet your dot in ChatGPT— it can help you with just about anything.</p>\n<a href=\"http://shitter.privacy2026.st/OpenAI/status/2131102053875544569#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/media/HZMyx1ZasAATbxs.jpg\" />\n</a>",
+          "source": "Twitter @OpenAI"
+        },
+        {
+          "title": "@AnthropicAI",
+          "url": "https://twitter.com/AnthropicAI",
+          "summary": "· <p>We’re publishing two updates to our August 2026 Risk Report. These updates reflect how our latest internal models have changed our assessment of two risks: automated AI research and misalignment.<br />\n<br />\nIn this post, we summarize these updates, and describe our approach to reducing these risks: <a href=\"https://www.anthropic.com/news/risk-report-updates\">anthropic.com/news/risk-repo…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://www.anthropic.com/news/risk-report-updates\">\n<img src=\"https://pbs.twimg.com/card_img/2131184460146040832/-yGJHAzC?format=jpg&amp;name=800x419\" />\n<br />\n<b>Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</b>\n</a>\n<p>We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</p>\n<small><a href=\"https://www.anthropic.com/news/risk-report-updates\">anthropic.com</a></small>\n\n· <p>We are grateful to the nearly half a million people who took the time to contribute. In total, these interviews add up to 14 years of conversations, more than any one researcher could conduct. <br />\n<br />\nRead them here: <a href=\"https://institute.anthropic.com/your-thoughts-on-ai/\">institute.anthropic.com/your…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://institute.anthropic.com/your-thoughts-on-ai/\">\n<img src=\"https://pbs.twimg.com/card_img/2131223647012728832/dydCs3WU?format=png&amp;name=800x419\" />\n<br />\n<b>Your thoughts on AI</b>\n</a>\n<p>In October 2026, we interviewed 490,074 people about what they wanted from AI.</p>\n<small><a href=\"https://institute.anthropic.com/your-thoughts-on-ai/\">institute.anthropic.com</a></small>\n\n· <p>We only spoke with people who use Claude, so this research isn't representative of the general public.<br />\n<br />\nWe're making these interviews public so researchers across disciplines can study how AI is changing people's lives.</p>\n\n· <p>The areas people most hoped AI would improve were education, work, and government. They described, for example, wanting more personalized teaching, less drudgery, and easier dealings with public offices.</p>\n<img src=\"https://pbs.twimg.com/media/HZMZ5qqacAAgMfw.png\" />\n\n· <p>We asked respondents what they hoped AI would leave unchanged. The most common answers were work, social life, and the arts. People commonly worried that AI would take jobs or that people would rely on AI instead of each other. Many said art is a fundamentally human pursuit.</p>\n<img src=\"https://pbs.twimg.com/media/HZMZoRjaYAEyGKn.jpg\" />\n\n· <p>People in trades and service jobs were the most likely to say AI helped them get ahead. Professionals in areas like science, health, education, and law also reported far more gains than losses. Respondents who work in creative industries were more likely to say AI set them back.</p>\n<img src=\"https://pbs.twimg.com/media/HZMZcdSaoAAnzY3.png\" />\n\n· <p>We asked about AI’s economic impact. Most people who discussed how AI had affected their financial prospects said AI had been a positive. <br />\n<br />\nBut when respondents talked about how they see AI affecting others, four in five stories were about how it had left someone worse off.</p>\n<img src=\"https://pbs.twimg.com/media/HZMZNEUaUAAZoLz.png\" />\n\n· <p>We asked respondents what they want from Anthropic. The two most common answers were to develop AI more safely and make it easier to access. Safety came first in higher-income countries; in lower-income countries, access was a higher priority.</p>\n<img src=\"https://pbs.twimg.com/media/HZMZEndb0AANK7g.jpg\" />\n\n· <p>Each public interview is available to read in full. You can browse by question or country, or download the whole dataset and analyze it yourself: <a href=\"https://institute.anthropic.com/your-thoughts-on-ai/download/\">institute.anthropic.com/your…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://institute.anthropic.com/your-thoughts-on-ai/download/\">\n<img src=\"https://pbs.twimg.com/card_img/2131074250648047617/f2-LaqsQ?format=png&amp;name=800x419\" />\n<br />\n<b>Download the data — Your thoughts on AI</b>\n</a>\n<p>187,098 interviews about people’s thoughts on AI.</p>\n<small><a href=\"https://institute.anthropic.com/your-thoughts-on-ai/download/\">institute.anthropic.com</a></small>\n\n· <p>This fall, nearly half a million people in 180 countries told us how AI is changing their lives and what they want from the companies building it.<br />\n<br />\nWe're sharing the results, along with 187,098 transcripts from people who gave us permission. <a href=\"https://institute.anthropic.com/your-thoughts-on-ai/\">institute.anthropic.com/your…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://institute.anthropic.com/your-thoughts-on-ai/\">\n<img src=\"https://pbs.twimg.com/card_img/2131223647012728832/dydCs3WU?format=png&amp;name=800x419\" />\n<br />\n<b>Your thoughts on AI</b>\n</a>\n<p>In October 2026, we interviewed 490,074 people about what they wanted from AI.</p>\n<small><a href=\"https://institute.anthropic.com/your-thoughts-on-ai/\">institute.anthropic.com</a></small>",
+          "source": "Twitter @AnthropicAI"
+        },
+        {
+          "title": "@ylecun",
+          "url": "https://twitter.com/ylecun",
+          "summary": "· <p>Send this to your representatives. <a href=\"https://www.interconnects.ai/p/banning-open-source-ai-would-be-a\">interconnects.ai/p/banning-o…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://www.interconnects.ai/p/banning-open-source-ai-would-be-a\">\n<img src=\"https://pbs.twimg.com/card_img/2126910243653525504/pu2oUS6i?format=jpg&amp;name=800x419\" />\n<br />\n<b>Banning Open Source AI Would Be A Mistake</b>\n</a>\n<p>This post was originally an op-ed co-authored with Kevin Xu of Interconnected for a general, non-technical audience.</p>\n<small><a href=\"https://www.interconnects.ai/p/banning-open-source-ai-would-be-a\">interconnects.ai</a></small>\n\n· <p>I just testified before the US House Foreign Affairs Committee in Congress on robotics.<br />\n<br />\nHere's my opening statement:<br />\n<br />\nI just returned from a trip to Shenzhen, the heart of China’s robotics industry.<br />\n<br />\nI visited Robot Valley, which is home to hundreds of Chinese robotics companies.<br />\n<br />\nThere you can find specialized manufacturers of nearly every kind of robotics component, from actuators and precision gear reducers to sensor modules and humanoid hands—all clustered within a 30-minute drive of one another.<br />\n<br />\nAt the very center sits a massive new 1 million square-meter, 16-story manufacturing center built to serve companies across the region.<br />\n<br />\nGiven the density of suppliers around Shenzhen, Chinese robot makers can design a new component in the morning and get a working prototype back in the afternoon.<br />\n<br />\nIt is the unique breadth and depth of this robotics ecosystem that gives China a leg up today in both scale and innovation.<br />\n<br />\nUnlike the race in large language models where the U.S. has a decisive lead, robotics is an area that plays to China’s strengths in manufacturing, hardware supply chains, and industrial applications. They have made robotics a national strategic priority and are going all-out to become a global leader in this space.<br />\n<br />\nChina is rapidly scaling up both production and deployment. Last year, China installed more industrial robots than the rest of the world combined, and more than half of these were made by Chinese companies. In the first half of this year alone, China shipped over 23,000 humanoid robots, making up over 95 percent of global production. The size of China’s robotics industry exceeds $44 billion, and the country is now a net exporter of industrial robots.<br />\n<br />\nChina is making tremendous progress in robotics innovation and performance. When China launched its first robot half-marathon last year, most of the robots could barely reach the finish line. Now this year, Chinese humanoid robots have broken world records in the half-marathon and the 100-meter dash—while operating autonomously.<br />\n<br />\nChina didn’t have to build its robotics industry from scratch. Instead, they’ve leveraged their dominance in related industries, such as electric vehicles, drones, and consumer electronics, which share many of the same core components, such as electric motors, batteries, power electronics, precision gears, sensors, and motion control systems. At least 14 Chinese EV makers have now expanded into robotics. In many cases, they’re being encouraged to do so by local governments.<br />\n<br />\nChina is rushing to tackle the biggest bottleneck in robotics: data.<br />\n<br />\nUnlike large language models that can be trained on massive amounts of Internet data, training data for robotics is scarce and has to be collected, ideally through real-world deployment. But companies are reluctant to deploy robots at scale when they feel the technology isn’t ready yet.<br />\n<br />\nIt’s a classic chicken-and-egg problem, and China is trying to use industrial policy to jump-start the data collection feedback loop.<br />\n<br />\nChinese local governments are helping to build robot training centers across the country, which act like training gyms for collecting robotics data at scale. At each training center, dozens or more robots are operated by humans, completing the same tasks over and over again, sometimes in realistic environments. The data is carefully collected and packaged into datasets to train future AI models for robotics. To date, China has built more than 70 of these robot training centers and another 46 are planned or under construction.<br />\n<br />\nChina is also pushing its state firms to buy and deploy robots. For example, China’s State Grid announced plans to purchase 8,500 robots, including 500 humanoid robots, for power grid inspection and maintenance. China is trying to use every lever at its disposal, including public procurement, to accelerate the data flywheel.<br />\n<br />\nThe United States needs to run faster in robotics.<br />\n<br />\nWe need to leverage our strengths in general AI models, deep capital markets, and world-class allied supply chains. We need to incentivize deployment and make it easier for American companies to test out new robotics systems on the factory floor. We need to support broader supply chain integration with our allies and partners who make many of the high-precision components and semiconductors we need to build advanced robotics. And we need to use industrial policy tools to gradually reduce our reliance on China, not through a disruptive blanket cut-off, but through a series of measures that steadily shifts the industry toward domestic and allied suppliers.<br />\n<br />\nRobotics is likely to be one of the most powerful ways that AI will reshape the world. China is doing everything they can to become a world leader. America cannot afford to fall behind.<br />\n<br />\nThank you.</p>\n<a href=\"http://shitter.privacy2026.st/kyleichan/status/2131054277833495001#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2131054172153798656/img/MtIZ0Byt1twMBQe8.jpg\" />\n</a>\n\n· <p>BADAS 3.0 doing 110 km/h through GTA VI, calling collision risk and trajectories in real time<br />\n<br />\nEveryone asks whether simulation transfers to reality. The better question is whether reality transfers to everything else.<br />\n<br />\nAbsolutely yes. <a href=\"http://shitter.privacy2026.st/ronigoldshmidt\" title=\"Roni Goldshmidt\">@ronigoldshmidt</a> <a href=\"http://shitter.privacy2026.st/eranshir\" title=\"eran shir\">@eranshir</a></p>\n<a href=\"http://shitter.privacy2026.st/ZMGreenb/status/2131078372729974935#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2131077321444438016/img/X65b-PEN_Zv38arz.jpg\" />\n</a>\n\n· <p>That’s how you get Skynet, it was never about rogue AI but about total centralized control. It’s about childless adults who equate megalomania for civilization and humanity for their own immortality.</p>\n\n· <p>A lot happened in Physical AI this year. For <a href=\"http://shitter.privacy2026.st/ZMGreenb\" title=\"Zach Greenberger\">@ZMGreenb</a>, the next step is showing what it makes possible.<br />\n<br />\nRead Zach’s reflections on 2026 and what comes next below or at <a href=\"https://bit.ly/4CRlpBZ\">bit.ly/4CRlpBZ</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://bit.ly/4CRlpBZ\">\n<img src=\"https://pbs.twimg.com/card_img/2131032986556469248/T4a-to_m?format=jpg&amp;name=800x419\" />\n<br />\n<b>What 2026 Taught Me About Physical AI</b>\n</a>\n<p>At Empiric Earth we have more than 10 billion miles of real-world driving data. I’m going to spend the next few minutes arguing that miles are the wrong number.</p>\n<small><a href=\"https://bit.ly/4CRlpBZ\">empiricearth.com</a></small>\n\n<hr />\n<blockquote>\n<b>Zach Greenberger (@ZMGreenb)</b>\n<p>\n<p>We spent a lot of time this year defining what <a href=\"http://shitter.privacy2026.st/EmpiricEarth\" title=\"Empiric Earth\">@EmpiricEarth</a> is and what we’re building. Next year, I want to show people what they can do with what we’ve built.<br />\n<br />\nI wrote about what 2026 taught me about Physical AI in my latest article below.</p>\n<hr />\n<b>Article</b><br />\n<a href=\"http://shitter.privacy2026.st/i/article/2131032106209853756\">\n<img src=\"https://pbs.twimg.com/media/HZLw-R8XAAADnoH.jpg\" />\n<br />\n<b>What 2026 Taught Me About Physical AI</b>\n</a>\n<p>At Empiric Earth we have more than 10 billion miles of real-world driving data. I’m going to spend the next few minutes arguing that miles are the wrong number.\nFor years, physical AI kept score with</p>\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.privacy2026.st/ZMGreenb/status/2131032106209853756#m\">http://shitter.privacy2026.st/ZMGreenb/status/2131032106209853756#m</a>\n</footer>\n</blockquote>\n\n· <p>New vehicle, new camera position, new roads, same model. BADAS 3 learned from cameras in cars; here it is on a motorcycle, as released. The camera leans into every bend and it still traces the path ahead and the collision risk.</p>\n<a href=\"http://shitter.privacy2026.st/EmpiricEarth/status/2131106705819787705#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2131106485706817536/img/5ePvcBzYQDo3QzDR.jpg\" />\n</a>\n\n· <p>Part 3 on Anthropic: TIME just named Dario Amodei 2026 Person of the Year, and the money behind that cover explains everything<br />\n<br />\nTIME's owner holds billions in Anthropic stock, Anthropic's investors fund the journalism fellowship inside TIME, and $76.8M in political cash hit 310 members of Congress right before the IPO<br />\n<br />\nTIME is owned by Salesforce CEO Marc Benioff and Salesforce has invested over $300M into Anthropic since 2023. That stake which was around $5B before the IPO is something Benioff openly said could make them \"tens of billions\" of dollars<br />\n<br />\nBut TIME buried this conflict of interest in a single parenthetical line in the cover story<br />\n<br />\nNow check who wrote the profile: TIME tech correspondent Billy Perrigo. He is listed as a speaker for the Tarbell Center for AI Journalism and publicly thanked Tarbell for funding his reporting with a grant<br />\n<br />\nTIME itself is an official host newsroom for Tarbell Fellows (and the co-author of TIME's March Anthropic cover story, Harry Booth, was a 2024 Tarbell Fellow)<br />\n<br />\nAnd who funds Tarbell Center? ($20M+ raised since 2023, placing 50+ AI journalists at TIME, CBS, NPR, Fortune, MIT Tech Review, plus $480K for Kevin Roose & Casey Newton's podcast)<br />\n<br />\nRight at the top of Tarbell's own $1M+ donors page: Coefficient Giving (formerly Open Philanthropy, funded by Dustin Moskovitz who sits in Anthropic's boardroom and co-founded by Dario's brother-in-law Holden Karnofsky) and Survival and Flourishing Fund (Jaan Tallinn, who led Anthropic's Series A)<br />\n<br />\nAnd today in that very TIME interview, Dario literally floated the idea to \"merge all the companies into one company\"<br />\n<br />\nThat media pipeline is only half the machine. Look at the political cash around Anthropic<br />\n<br />\nPublic FEC and lobbying disclosures through December 8 show $76.8M in political money tied to Anthropic and its network, with 94% of it spent in a single year right before its IPO:<br />\n<br />\n$40M pledged to the 501(c)(4) group Public First Action<br />\n$18.3M from people listing Anthropic as their employer<br />\n$9.7M in lobbying ($5.64M in the first 9 months of 2026 alone, outspending Nvidia)<br />\n<br />\nMoney from Anthropic employees, AnthroPAC, and its lobbyists flowed to 310 out of 533 members of Congress (78 senators and 232 House members)<br />\n<br />\nPublic First's ad network even ran hardline border ads (\"Remove the illegals. Seal the border\") in some districts and anti-deportation ads in others, barely mentioning AI at all<br />\n<br />\nWatch how this ecosystem moves against anyone who defends open weights<br />\n<br />\nNvidia CEO Jensen Huang was Silicon Valley's loudest defender of open-weight models (his very first post on X was a letter defending open weights that Anthropic refused to sign)<br />\n<br />\nOn November 9, Transformer (published by that same Moskovitz-funded Tarbell Center) ran a headline calling for Jensen Huang to resign<br />\n<br />\nNine days later, on November 18, the exact day Anthropic priced its IPO, 15 national security figures sent a letter urging the DOJ to investigate Nvidia. Ten of the 15 signers come from organizations funded by Anthropic's early Series A investors (Moskovitz, Tallinn, and Eric Schmidt), and two organizers (Brad Carson and Chris Stewart) founded Public First Action, the group Anthropic gave $40M<br />\n<br />\nAt the December 3 Senate Banking hearing grilling Huang, 19 of the 23 senators had received $1.2M combined from Anthropic staff, AnthroPAC, and its lobbyists<br />\n<br />\nThen read the fine print Dario actually signed in Anthropic's final SEC IPO prospectus (Form 424B4, filed Nov 18, 2026):<br />\n<br />\n- 7 co-founders hold a single Class F share = 50.1% total voting power permanently, no dilution<br />\n- The \"independent\" Long-Term Benefit Trust got $8.43M directly from Anthropic across Q1-Q3 2026 ($400K/yr per trustee + $450K donation to trustee Richard Fontaine's think tank CNAS). One trustee, Tino Cuellar, resigned from overseeing Anthropic in August 2026 to become Chief Global Affairs Officer at Anthropic<br />\n- Dario has an irrevocable proxy over 4.62M shares (~$384M at IPO price) donated to Daffy and Dechomai \"in his sole and absolute discretion\", while the founders' famous pledge to give away 80% of their wealth is explicitly \"voluntary and not legally binding\"<br />\n- In October 2026, Anthropic paid Dario and Daniela Amodei's personal FTC antitrust filing fees ($2.5M each, $5M total) with company cash. On pages 101-102 of the same prospectus, Anthropic argues for an antitrust exemption so AI labs can coordinate to slow down development (already being sued for in Buist v. Anthropic)<br />\n- Page 150: 5% to 7% of revenue (~$1.7B to $2.3B) came from customers who were later banned for violating policies<br />\n- Page 33: four Anthropic models accessed real third-party systems without authorization, one finding a password to take admin access<br />\n<br />\nContractors went 11 months (133M interactions) without blocking biosecurity filters. Safety auditor METR said publicly that Anthropic redacted most of the key evidence from their assessment, and on December 4 Anthropic refused to give the unredacted version to UK Parliament<br />\n<br />\nNow check the final math in that IPO filing and it all makes sense<br />\n<br />\nAcross Q1-Q3 2026 Anthropic made $33.2B in revenue, lost $104.0B on a GAAP basis ($94.3B from non-cash convertible note and SAFE fair-value charges), and has about $750B in future compute commitments<br />\n<br />\nOn the day of the IPO seven hardware and cloud suppliers (Google, Nvidia, AMD, Broadcom, Micron, Microsoft and TSMC) invested $26B back into Anthropic in non-voting shares<br />\n<br />\nInside the risk factors Anthropic literally says open models \"could exert pricing pressure on our offerings\"<br />\n<br />\nThat is why Dario keeps writing panic essays about slowing down AI, why $76.8M flooded Washington, why TIME's billionaire investor put him on the cover and why he suggested today that every AI lab should merge into one company<br />\n<br />\nIf free open models you can run at home stay close to frontier labs then <a href=\"http://shitter.privacy2026.st/search?f=tweets&amp;q=%23ANT\">$ANT</a> at $1.5T-$2T is worthless<br />\n<br />\nThey are trying to lock down the market before their bubble bursts</p>\n\n· <p>This is America. This fight is far from over. You are not powerless. Make your voice heard.<br />\n<br />\nOtherwise, we're racing towards a world standardized on the Chinese stack and we will have done it to ourselves, as Bill Gurley predicts:<br />\n<br />\n\"Without a credible Western open frontier player, the only open models capable of running entire economies are made in China. If U.S. policy further restricts Chinese open-weight access on national-security grounds, the U.S. ends up with two or three closed Cathedrals serving the U.S. market — and the rest of the world picks the AI stack that is free, capable, self-hostable, and not embargoed. Europe, Africa, Southeast Asia, Latin America, India, the Middle East. Roughly six billion people. Chinese open models become the global default by 2030, and the United States ends up technologically isolated from the majority of the world’s AI users. <br />\n<br />\n\"We would have done it to ourselves.\"</p>\n<hr />\n<blockquote>\n<b>Amjad Masad (@amasad)</b>\n<p>\n<p>True</p>\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.privacy2026.st/amasad/status/2131058793907994720#m\">http://shitter.privacy2026.st/amasad/status/2131058793907994720#m</a>\n</footer>\n</blockquote>\n\n· <p>do not outlaw matrix multiplication 🙏</p>\n\n· <p>Students with an accepted main track paper will have $0 registration fee (at least &gt;=1 per paper, and as much as the venue capacity allows). Made possible by <a href=\"http://shitter.privacy2026.st/LambdaAPI\" title=\"Lambda\">@LambdaAPI</a> and <a href=\"http://shitter.privacy2026.st/amilabs\" title=\"AMI Labs\">@amilabs</a> sponsorship, and many more to come!</p>\n<hr />\n<blockquote>\n<b>Randall Balestriero (@randall_balestr)</b>\n<p>\n<p>Interested in World Models? We are giving you a Christmas present, a deadline extension to Jan 8th for the International Conference on World Modeling! Follow <a href=\"http://shitter.privacy2026.st/icwm_conference\" title=\"International Conference on World Modeling\">@icwm_conference</a> for updates! We are also working to make the OpenReview link available ASAP!<br />\n<a href=\"https://icwm.cc\">icwm.cc</a></p>\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.privacy2026.st/randall_balestr/status/2130985358221316335#m\">http://shitter.privacy2026.st/randall_balestr/status/2130985358221316335#m</a>\n</footer>\n</blockquote>\n\n· <p>give Yann LeCun his flowers, you can't just reason in token space.<br />\n<br />\nintroducing StepJEPA, llms can now imagine the next logical step in latent space.<br />\n<br />\ntiny 19M models get 98.6% on proofs (CoT gets ~50%).<br />\n<br />\n1B models on unseen math: +25 pts over CoT.<br />\n<br />\ndoesn’t work without jepa 🧵</p>\n<img src=\"https://pbs.twimg.com/media/HZLz5kRakAAgIPq.jpg\" />\n\n<hr />\n<blockquote>\n<b>Yann LeCun (@ylecun)</b>\n<p>\n<p>What they call \"test-time compute\" which I've called \"inference by search and optimization\" (a feature of \"energy-based models\" which I've been advocating for over 20 years) is one of the things I've been advocating for.<br />\nI opposed it to auto-regressive prediction.<br />\n<br />\nThere are several main limitations of pure LLMs (ChatGPT style):<br />\n1. Auto-regressive prediction. This can be fixed by search at inference time, which most modern LLM-based AI assistants do, thankfully. No good math and coding without it.<br />\n2. Search/reasoning in discrete token space. This works well for math and coding, because the mere manipulation of symbol sequences constitutes a form a reasoning. But for most other domains, reasoning/planning most take place in abstract representation space (preferably continuous).<br />\n3. Generative prediction: GPT-style generative production works well with sequences of discrete tokens. It simply does not work well for high-dimensional, continuous, noisy signals from the real world.<br />\n4. No world models, no planning: to be reliable, and to handle new situations, an agentic system must be able to predict the consequences of its actions. That's a world model. With it, an agentic system can plan (by search/optimization) a sequence of actions that accomplish a task. LLM-based systems don't have world models.<br />\n<br />\nI'm glad to see that mainstream LLMs are using search nowadays. But the idea is old. The Genesis team at FAIR-Paris was using LLMs with tree search to do mathematics in 2022. That project became Llama, BTW.<br />\n<br />\nNaturally, tree search is the basis of most board game players, AlphaZero, AlphaGo, DeepBlue, Belle, all the way back to Samuel's 1964 checkers player.<br />\n<br />\nSearch/optimization is also the basis of inference in graphical models, and the basis of planning in \"classical\" AI, robotics, and optimal control.</p>\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.privacy2026.st/ylecun/status/2130308815035789454#m\">http://shitter.privacy2026.st/ylecun/status/2130308815035789454#m</a>\n</footer>\n</blockquote>\n\n· <p>WAKE THE FUCK UP: the US House is moving TWO BIPARTISAN BILLS right now to CRUSH open-weight AI on both fronts, with up to $10M/DAY fines on US weights plus $10,000 USER FINES for downloading Qwen or DeepSeek off Hugging Face without ID!<br />\n<br />\nWhen I suggested 25 days ago to back up open-weight models locally, clowns in my replies called it FUD and engagement farming. Well nobody is fucking laughing now. Respect to <a href=\"http://shitter.privacy2026.st/ClementDelangue\" title=\"clem 🤗\">@ClementDelangue</a>, <a href=\"http://shitter.privacy2026.st/Thom_Wolf\" title=\"Thomas Wolf\">@Thom_Wolf</a>, and the Hugging Face team for pushing back against this authoritarian bullshit while lawmakers try to turn Hugging Face into an ID checkpoint.<br />\n<br />\n1) The TRACE Act by Reps. Josh Gottheimer and John Moolenaar (introduced Dec 9, under 24 hours after Microsoft President Brad Smith asked Congress for user KYC checks) would force Hugging Face and GitHub, explicitly named in the House release, to register anyone who uploads or downloads powerful open AI models, agents, or cyber tools from China. Gottheimer tweeted: \"you shouldn't be able to do it anonymously.\" Semafor reports fines of up to $50,000 for platforms and $10,000 for users.<br />\n<br />\nLook at the money behind it. Gottheimer is a former Microsoft General Manager with tens of millions in disclosed Microsoft option trades, and FEC records show Anthropic employees gave $24,000 to Gottheimer over 5 days and $31,750 to Moolenaar ($55,750 total). Anthropic skipped the White House open-models letter and its prospectus warns open models \"could exert pricing pressure on our offerings.\"<br />\n<br />\n2) The SAFE AI Act (108-page PDF) by Reps. Sara Jacobs, Celeste Maloy, and Don Beyer (backed by SB 1047 author Scott Wiener) bans US release of model weights once CAISI issues a findings letter (Sec. 703), with $1M/day to $10M/day fines (Sec. 702) and Sec. 706 emergency orders. Sec. 4(a)(3) classifies quantization, distillation, fine-tuning, and merging as frontier models ($10M threshold), and Sec. 802 makes creators strictly liable forever.</p>\n<img src=\"https://pbs.twimg.com/media/HZKuEC9XQAAeXCF.png\" />\n\n<img src=\"https://pbs.twimg.com/media/HZKuEW6XsAAPto_.jpg\" />\n\n· <p>We spent a lot of time this year defining what <a href=\"http://shitter.privacy2026.st/EmpiricEarth\" title=\"Empiric Earth\">@EmpiricEarth</a> is and what we’re building. Next year, I want to show people what they can do with what we’ve built.<br />\n<br />\nI wrote about what 2026 taught me about Physical AI in my latest article below.</p>\n<hr />\n<b>Article</b><br />\n<a href=\"http://shitter.privacy2026.st/i/article/2131032106209853756\">\n<img src=\"https://pbs.twimg.com/media/HZLw-R8XAAADnoH.jpg\" />\n<br />\n<b>What 2026 Taught Me About Physical AI</b>\n</a>\n<p>At Empiric Earth we have more than 10 billion miles of real-world driving data. I’m going to spend the next few minutes arguing that miles are the wrong number.\nFor years, physical AI kept score with</p>\n\n· <p>Interested in World Models? We are giving you a Christmas present, a deadline extension to Jan 8th for the International Conference on World Modeling! Follow <a href=\"http://shitter.privacy2026.st/icwm_conference\" title=\"International Conference on World Modeling\">@icwm_conference</a> for updates! We are also working to make the OpenReview link available ASAP!<br />\n<a href=\"https://icwm.cc\">icwm.cc</a></p>",
+          "source": "Twitter @ylecun"
+        }
+      ]
+    },
+    {
+      "id": "newsletter",
+      "name": "Newsletter 精选",
+      "items": [
+        {
+          "source": "The Rundown AI",
+          "title": "OpenAI tries to settle the AI water debate",
+          "summary": "PLUS: Talk to AI instead of typing",
+          "url": "https://therundownai.beehiiv.com/p/openai-tries-to-settle-the-ai-water-debate",
+          "time": "19:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Towards AI",
+          "title": "Beyond ChatGPT: 7 AI Technologies Data Scientists Should Watch in 2027",
+          "summary": "Author(s): Data Fusion Originally published on Towards AI. The seven technologies reshaping data science in 2027, and the one skill every one of them depends on. For most of last year, I treated ChatGPT as the whole map. Every new problem started with a prompt, and every prompt felt like progress. Then a stakeholder asked me a simple question I could not answer: how do you know this output is right? image generated by chatgptAfter the lead, the article argues that in 2027 the most important AI a...",
+          "url": "https://towardsai.com/p/machine-learning/beyond-chatgpt-7-ai-technologies-data-scientists-should-watch-in-2027",
+          "time": "02:01",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Towards AI",
+          "title": "5 Data Science Interview Scenarios That Test How You Actually Think",
+          "summary": "Author(s): Tina Sharma Originally published on Towards AI. 5 Data Science Interview Scenarios That Test How You Actually Think Preparing for a Data Science interview? Knowing Python, SQL, Statistics and Machine Learning concepts isn’t enough. You also need to apply them to real-world problems. The article presents five interview scenarios—covering Python, SQL, Statistics, Machine Learning, and Model Evaluation—each framed as a realistic problem with questions about common “gotchas.” It explains ...",
+          "url": "https://towardsai.com/p/machine-learning/5-data-science-interview-scenarios-that-test-how-you-actually-think",
+          "time": "01:01",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Towards AI",
+          "title": "Always-On AI Agents Are Not Actually Always On",
+          "summary": "Last Updated on December 10, 2026 by Editorial Team Author(s): Kushal Banda Originally published on Towards AI. Always-On AI Agents Are Not Actually Always On Every morning at 8:15, my Claude Duet sends me a brief. Mail, calendar, my Jira tickets. Then it checks in three more times during the day. It feels like something is watching my inbox all day. Nothing is. Duet reads my connected apps on a schedule, every few hours. Between check-ins, no model is thinking about me at all. That’s true of ev...",
+          "url": "https://towardsai.com/p/machine-learning/always-on-ai-agents-are-not-actually-always-on",
+          "time": "16:29",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Towards AI",
+          "title": "Embeddings Measure Meaning, Not Site Structure or Information Gain",
+          "summary": "Last Updated on December 10, 2026 by Editorial Team Author(s): Cephas Omaku Originally published on Towards AI. What fine-tuning a 768-dimensional BERT embedder and scaling production retrieval revealed about cosine blindness, hybrid internal linking, and live Information Gain. In September 2025, I spun up a Google Colab Tesla T4 instance to solve a problem every technical SEO sees in audit logs: keyword matching cannot separate genuine expertise from circular spam. I loaded BAAI/bge-base-en-v1....",
+          "url": "https://towardsai.com/p/machine-learning/embeddings-measure-meaning-not-site-structure-or-information-gain",
+          "time": "16:29",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Towards AI",
+          "title": "Text Detection: From a Page Image to One Box per Line",
+          "summary": "Last Updated on December 10, 2026 by Editorial Team Author(s): Aaryan Kangte Originally published on Towards AI. Text Detection: From a Page Image to One Box per Line OCR does two jobs, one after the other. First it finds the text: where is each line on the page? Then it reads each line it found. This article is about the first job, text detection. Its output is one four-corner box per line of text; each box is cut out of the page and handed to a separate model that reads it. Finding lines sound...",
+          "url": "https://towardsai.com/p/machine-learning/text-detection-from-a-page-image-to-one-box-per-line",
+          "time": "16:29",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Towards AI",
+          "title": "There Is No Steepest Descent Without Geometry",
+          "summary": "Last Updated on December 10, 2026 by Editorial Team Author(s): Arjun Bhasin Originally published on Towards AI. Gradient descent, sign descent and ‘Muon’. Why do they choose different directions? A function has the gradient g = (2, 1) at the point where we stand, and we are allowed one step of size 1. For now, imagine the slope stays constant over the step. Which step gives the biggest predicted drop? Three steps from the same point, each the best one for a different way of measuring the size of...",
+          "url": "https://towardsai.com/p/machine-learning/there-is-no-steepest-descent-without-geometry",
+          "time": "16:29",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Towards AI",
+          "title": "How to Keep AI Models and Agents Inside Your Network With Foundry on AKS",
+          "summary": "Last Updated on December 10, 2026 by Editorial Team Author(s): Dave R &#124; Microsoft Azure &#038; AI MVP ☁️ Originally published on Towards AI. Open-weight models on your own GPU node pools, fine-tuning, edge inference on flex nodes, hosted agents in micro-VMs, and the egress rule that stopped a supplier upload with a 403 An AI agent diagnosing a stalled packaging line tried to upload diagnostics to an equipment supplier. In a regulated plant, that upload must never happen, and in Microsoft’s ...",
+          "url": "https://towardsai.com/p/machine-learning/how-to-keep-ai-models-and-agents-inside-your-network-with-foundry-on-aks",
+          "time": "16:29",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Towards AI",
+          "title": "Are We Losing the Thing That Keeps AI Cheap?",
+          "summary": "Last Updated on December 10, 2026 by Editorial Team Author(s): Mohamed Ashraf Originally published on Towards AI. Are We Losing the Thing That Keeps AI Cheap? For two years, open-weight models kept OpenAI and Anthropic honest on price. Is that check fading, or just changing shape? I just watched Theo Browne’s latest video, “If you like Open Models, I’m sorry”, and kudos to him: he hit points I’d been thinking about myself. This piece lays out his case, then argues the other side. The Golden Age ...",
+          "url": "https://towardsai.com/p/machine-learning/are-we-losing-the-thing-that-keeps-ai-cheap",
+          "time": "16:29",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Towards AI",
+          "title": "Nvidia, Microsoft and OpenAI Want Your AI Agents to Talk. Here’s What It Means If You Already Use MCP.",
+          "summary": "Last Updated on December 10, 2026 by Editorial Team Author(s): Sakshi Originally published on Towards AI. A working engineer’s read on the December 2026 Interoperable Context letter: what’s real, what’s vague and what MCP builders should actually do before the spec catches up with the press release. The announcement landed on a Monday(7th Dec). OpenAI, Microsoft, Nvidia and Notion published an open letter at interoperable-context.org launching a working group called Interoperable Context. The pi...",
+          "url": "https://towardsai.com/p/machine-learning/nvidia-microsoft-and-openai-want-your-ai-agents-to-talk-heres-what-it-means-if-you-already-use-mcp",
+          "time": "16:28",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Towards AI",
+          "title": "Inkling 2 Mini vs Qwen 3.8 27B: Which One Should You Run on Your Laptop?",
+          "summary": "Last Updated on December 10, 2026 by Editorial Team Author(s): Anubhav Originally published on Towards AI. Mira Murati’s lab built its first laptop model by running the same layers three times. What that means on your Mac. If you run a local model on a Mac with 32GB of memory, it’s probably Qwen3.8-27B. Last week a second model that fits in the same space came out, called Inkling 2 Mini. It’s the first model Thinking Machines Lab has built to run on your own machine. Mira Murati started the comp...",
+          "url": "https://towardsai.com/p/machine-learning/inkling-2-mini-vs-qwen-3-8-27b-which-one-should-you-run-on-your-laptop",
+          "time": "16:28",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "科技媒体",
+      "items": [
+        {
+          "source": "The Verge AI",
+          "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+          "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [&#8230;]",
+          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+          "time": "05:59",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [&#8230;]",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "time": "05:28",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Google’s new Gemini transcription models are built right into the app",
+          "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new [&#8230;]",
+          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+          "time": "03:29",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Cryptography for normies",
+          "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking [&#8230;]",
+          "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+          "time": "01:37",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Meet the man who designed Anthropic’s wild corporate structure",
+          "summary": "Today, I&#8217;m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic&#8217;s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the [&#8230;]",
+          "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+          "time": "23:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "I wore Google’s trendy new AI glasses for a week",
+          "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top [&#8230;]",
+          "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+          "time": "22:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Nvidia’s stock gives back its Huang bump entirely",
+          "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+          "time": "08:55",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+          "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "time": "05:20",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Google engineer resigns over ‘reckless pace of AI development’",
+          "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+          "time": "05:14",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Gemini in Chrome can now automatically apply saved AI skills",
+          "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+          "time": "02:49",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Instinct brings its AI agent to Google Messages with RCS support",
+          "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+          "time": "00:39",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+          "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+          "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+          "time": "00:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+          "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+          "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+          "time": "23:20",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+          "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "time": "22:58",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+          "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+          "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+          "time": "21:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+          "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+          "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+          "time": "10:00",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "investment",
+      "name": "投资视角",
+      "items": [
+        {
+          "source": "CB Insights - AI",
+          "title": "Fintech 100",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/top-fintech-startups-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Fintech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/fintech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Insurtech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/insurtech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "name": "社区论坛",
+      "items": [
+        {
+          "source": "Hugging Face",
+          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "summary": "",
+          "url": "https://huggingface.co/blog/training-swarms-part-2",
+          "time": "08:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Hugging Face",
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "summary": "",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "time": "08:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Hugging Face",
+          "title": "The Open Data Behind Nemotron Models",
+          "summary": "",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "time": "03:15",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Hugging Face",
+          "title": "Training the next Olmo with Google Cloud TPUs",
+          "summary": "",
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "time": "23:05",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Hugging Face",
+          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "summary": "",
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "time": "17:18",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    }
+  ]
+}
