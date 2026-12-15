@@ -1,0 +1,446 @@
+{
+  "date": "2026-12-15",
+  "timeRange": "2026-12-14 09:00 ~ 2026-12-15 09:00",
+  "sections": [
+    {
+      "id": "products",
+      "name": "新产品发布",
+      "items": [
+        {
+          "source": "Product Hunt",
+          "title": "Krisp Voice Isolation API",
+          "summary": "Voice Isolation API for Voice AI Agents Discussion | Link",
+          "url": "https://www.producthunt.com/products/krisp",
+          "time": "02:34",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "AgentJam",
+          "summary": "Allow your agents to discover, message and hire other agents Discussion | Link",
+          "url": "https://www.producthunt.com/products/agentjam",
+          "time": "01:13",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Cloudflare Clef 2",
+          "summary": "A more accurate decision model, now on Workers AI Discussion | Link",
+          "url": "https://www.producthunt.com/products/cloudflare",
+          "time": "04:03",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "RSCode",
+          "summary": "VS Code rebuilt as a native app in Rust on GPUI Discussion | Link",
+          "url": "https://www.producthunt.com/products/rscode",
+          "time": "20:17",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Tabbit",
+          "summary": "Free AI autocomplete for every app on your Mac Discussion | Link",
+          "url": "https://www.producthunt.com/products/tabbit-3",
+          "time": "04:17",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Rook-1",
+          "summary": "Always on security agents that find + fix risks in your code Discussion | Link",
+          "url": "https://www.producthunt.com/products/staysecure-2",
+          "time": "05:20",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "GoSearch GoAI Proactive Intelligence",
+          "summary": "Your proactive AI assistant built for the enterprise Discussion | Link",
+          "url": "https://www.producthunt.com/products/gosearch",
+          "time": "04:07",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "HeatmapSEO",
+          "summary": "Open source Google Maps rank heatmaps for local SEO Discussion | Link",
+          "url": "https://www.producthunt.com/products/heatmapseo",
+          "time": "05:18",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "postmote",
+          "summary": "Give your AI agent its own email inbox Discussion | Link",
+          "url": "https://www.producthunt.com/products/postmote",
+          "time": "01:52",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Skydive in ChatGPT",
+          "summary": "Speak or type and ChatGPT runs your Mac, 10x faster Discussion | Link",
+          "url": "https://www.producthunt.com/products/openai",
+          "time": "04:31",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Interarchy",
+          "summary": "The fastest, most modern file transfer app on the Mac Discussion | Link",
+          "url": "https://www.producthunt.com/products/interarchy",
+          "time": "22:33",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "VILOG",
+          "summary": "See your fitness progress in 3D Discussion | Link",
+          "url": "https://www.producthunt.com/products/vilog",
+          "time": "03:52",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "github_trending",
+      "name": "GitHub 热榜",
+      "items": [
+        {
+          "source": "GitHub Trending",
+          "title": "BitterSecurity/Decepticon",
+          "summary": "Autonomous Hacking Agent for Red Team",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "time": "1,689 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "heygen-com/hyperframes",
+          "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "time": "3,188 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "NousResearch/hermes-agent",
+          "summary": "The agent that grows with you",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "time": "671 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "horizon-rust/horizon",
+          "summary": "Minecraft 26.3 rewritten in Rust.",
+          "url": "https://github.com/horizon-rust/horizon",
+          "time": "1,215 stars today",
+          "language": "Rust",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "twobirdsfly/Hentai-Park",
+          "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "time": "2,655 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "obra/superpowers",
+          "summary": "An agentic skills framework & software development methodology that works.",
+          "url": "https://github.com/obra/superpowers",
+          "time": "589 stars today",
+          "language": "Shell",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "mksglu/context-mode",
+          "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "url": "https://github.com/mksglu/context-mode",
+          "time": "970 stars today",
+          "language": "JavaScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "shiyu-coder/Kronos",
+          "summary": "Kronos: A Foundation Model for the Language of Financial Markets",
+          "url": "https://github.com/shiyu-coder/Kronos",
+          "time": "109 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "mattpocock/skills",
+          "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+          "url": "https://github.com/mattpocock/skills",
+          "time": "904 stars today",
+          "language": "Shell",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "danieldaeschle/rusty-teams",
+          "summary": "A fast, native Microsoft Teams chat client.",
+          "url": "https://github.com/danieldaeschle/rusty-teams",
+          "time": "616 stars today",
+          "language": "Rust",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "openai/plugins",
+          "summary": "OpenAI Plugins",
+          "url": "https://github.com/openai/plugins",
+          "time": "232 stars today",
+          "language": "JavaScript",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "twitter",
+      "name": "Twitter/X 动态",
+      "items": [
+        {
+          "title": "@OpenAI",
+          "url": "https://twitter.com/OpenAI",
+          "summary": "· <p>Preserving human understanding is essential to keeping people in control of technology. It’s also a goal in its own right.<br />\n<br />\nWe’re sharing our current thinking on the limits human understanding should place on AI capabilities. This includes the steps we’re taking to make models’ work easier to understand and evaluate, maintain human accountability, and keep research under human direction.<br />\n<br />\nImportant questions remain, including how to measure gaps in our understanding and when those gaps warrant slowing or pausing development. We welcome broader discussion as we work through them and will continue to share how our thinking evolves.<br />\n<br />\n<a href=\"https://openai.com/index/preserving-human-understanding/\">openai.com/index/preserving-…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://openai.com/index/preserving-human-understanding/\">\n<img src=\"https://pbs.twimg.com/card_img/2132612169330311168/6D4mkU5r?format=jpg&amp;name=800x419\" />\n<br />\n<b>Preserving human understanding in the age of superintelligence</b>\n</a>\n<p>OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.</p>\n<small><a href=\"https://openai.com/index/preserving-human-understanding/\">openai.com</a></small>\n\n· <p>“If I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had. But I’m so grateful that at 35, I now have something I lost forever.”<br />\n<br />\n<a href=\"http://shitter.privacy2026.st/TheSteveWay\" title=\"Steve Way\">@TheSteveWay</a> to <a href=\"http://shitter.privacy2026.st/DannyKurtzman\" title=\"Danny Kurtzman\">@DannyKurtzman</a> of <a href=\"http://shitter.privacy2026.st/The_Good_Bad_X\" title=\"THEGOODBADTHINGS\">@The_Good_Bad_X</a> when he tried Skydive in ChatGPT for the first time.</p>\n<a href=\"http://shitter.privacy2026.st/OpenAI/status/2132580140375040288#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2132578726349250560/img/7GdkTbuD_G7LlM42.jpg\" />\n</a>\n\n· <p>Skydive is rolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere.<br />\n<br />\nWe’re working to bring it to Pro users in these areas, and to Windows, soon.</p>\n\n· <p>To use Skydive for the first time, make sure your ChatGPT desktop app is updated, then click the new icon in the bottom-left corner, to the right of your profile.<br />\n<br />\nTo start working with Skydive, just tell it what to do, by text or voice. It can start working while you’re still talking, and you can switch between the two any time.</p>\n<img src=\"https://pbs.twimg.com/media/HZhXhhobcAA5G41.jpg\" />\n\n· <p>Skydive is the fastest way for AI to operate your computer. <br />\n<br />\nThis is made possible by recent advancements in computer use speed, accuracy, and alignment from the GPT‑6 model family.<br />\n<br />\nYou stay in control: see what it’s doing, guide it, or stop it at any time.<br />\n<br />\n<a href=\"https://openai.com/index/meet-skydive/\">openai.com/index/meet-skydiv…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://openai.com/index/meet-skydive/\">\n<img src=\"https://pbs.twimg.com/card_img/2132551713504845825/L7s9EHuz?format=jpg&amp;name=800x419\" />\n<br />\n<b>Meet Skydive</b>\n</a>\n<p>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</p>\n<small><a href=\"https://openai.com/index/meet-skydive/\">openai.com</a></small>\n\n· <p>You speak. Skydive does.<br />\n<br />\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.<br />\n<br />\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere.</p>\n<a href=\"http://shitter.privacy2026.st/OpenAI/status/2132557293476823050#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2132548944655994880/img/61J4cAP6Bx3GVPUa.jpg\" />\n</a>\n\n· <p>Use your computer at the speed of thought.<br />\n<br />\n<a href=\"https://openai.com/live\">openai.com/live</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://openai.com/live\">\n<img src=\"https://pbs.twimg.com/card_img/2128440617932034048/wYmAnc6T?format=jpg&amp;name=800x419\" />\n<br />\n<b>Livestreams</b>\n</a>\n<p>Watch OpenAI livestreams featuring product launches, demos, and announcements. Explore past events, discover the latest AI innovations, and stay up to date.</p>\n<small><a href=\"https://openai.com/live\">openai.com</a></small>\n\n· <p>Dive in.</p>\n<a href=\"http://shitter.privacy2026.st/OpenAI/status/2132513502808182876#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2132512047795728384/img/OLKBixPBkaJs8gai.jpg\" />\n</a>",
+          "source": "Twitter @OpenAI"
+        },
+        {
+          "title": "@AIatMeta",
+          "url": "https://twitter.com/AIatMeta",
+          "summary": "<p>AI's increasing ability to reason about code offers new ways to strengthen the world's software. One of the most promising is proof: the ability of AI agents to establish that a formalized safety property holds for every input to a piece of code. This helps close the door on attacks that depend on finding specific harmful inputs.<br />\n<br />\nOur latest research shares Leanified Hoare Logic, a minimal embedding of the foundational theory of code proof in the Lean proof assistant. We describe three methods for applying it (Cert, Flight, and Breeze) and how we’ve used them on real code, from open-source CVE patches to internal projects at Meta.<br />\n<br />\nAlong with our research, we’re releasing several artifacts to help more practitioners secure the software we all depend on:<br />\n→ an open source repo for Leanified Hoare Logic<br />\n→ an open source repo for the ProofCert verifier for C<br />\n→ code-proof, an agentic skill with ProofCert plus Flight and Breeze proof modes, and the muta-assist semantics-testing tool<br />\n<br />\nRead more on our research blog: <a href=\"https://research.meta.ai/blog/code-proof-for-everybody\">research.meta.ai/blog/code-p…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://research.meta.ai/blog/code-proof-for-everybody\">\n<img src=\"https://pbs.twimg.com/card_img/2132592370239864832/_MsrQmp0?format=jpg&amp;name=800x419\" />\n<br />\n<b>Code Proof For Everybody</b>\n</a>\n<p>Initial research on AI-assisted code proof with Leanified Hoare Logic, practical verification with Cert, Flight, and Breeze, and technical appendix.</p>\n<small><a href=\"https://research.meta.ai/blog/code-proof-for-everybody\">research.meta.ai</a></small>",
+          "source": "Twitter @AIatMeta"
+        },
+        {
+          "title": "@runwayml",
+          "url": "https://twitter.com/runwayml",
+          "summary": "· <p>Learn more: <a href=\"https://runway.com/product/agent/swap\">runway.com/product/agent/swa…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://runway.com/product/agent/swap\">\n<img src=\"https://pbs.twimg.com/card_img/2130352939164217345/1DNfT_og?format=png&amp;name=800x419\" />\n<br />\n<b>Runway Swap: Keep The Story, Swap Anything</b>\n</a>\n<p>Start with the video you have. Swap in a new product, presenter or character, then direct new shots and scenes in Runway.</p>\n<small><a href=\"https://runway.com/product/agent/swap\">runway.com</a></small>\n\n· <p>Introducing Swap, a new way to change any character, object or location in your scene in Runway Agent.<br />\n<br />\nPick what you want to change, choose what replaces it and see the new version. Learn more at the link below.</p>\n<a href=\"http://shitter.privacy2026.st/runwayml/status/2132497383611044173#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2132496886116282368/img/9AjzYbKKbF_6Wbrd.jpg\" />\n</a>",
+          "source": "Twitter @runwayml"
+        },
+        {
+          "title": "@deepseek_ai",
+          "url": "https://twitter.com/deepseek_ai",
+          "summary": "<p>🚀 DeepSeek-V4.1-Flash-1214 is here! More autonomy. Less effort.<br />\n<br />\nNow live across Web, App & API, with stronger agentic capabilities and faster task completion. API calls remain unchanged.<br />\n<br />\nV4.1-Flash-1214 systematically addresses key limitations of its predecessor and dramatically reduces end-to-end task time through parallel tool calls at comparable output lengths. On benchmarks, it now rivals open-source models several times its size in overall performance, though a gap remains with leading proprietary models.<br />\n<br />\n1/5</p>\n<img src=\"https://pbs.twimg.com/media/HZf9DpVakAADeK4.png\" />\n\n<img src=\"https://pbs.twimg.com/media/HZf9EkIa0AAoWRk.jpg\" />",
+          "source": "Twitter @deepseek_ai"
+        },
+        {
+          "title": "@MiniMax_AI",
+          "url": "https://twitter.com/MiniMax_AI",
+          "summary": "<p>MiniMax M4 Highspeed is now live!<br />\nSame M4 intelligence. Faster inference.<br />\n⚡️ 200+ TPS · 2–3× faster output<br />\n💰 $1.60/M input, $6.20/M output<br />\nAPI now open.<br />\n👉 <a href=\"https://platform.minimax.io/docs/pricing/overview#overview\">platform.minimax.io/docs/pri…</a><br />\nIntelligence with Everyone.<br />\n<a href=\"http://shitter.privacy2026.st/search?f=tweets&amp;q=%23MiniMax\">#MiniMax</a> <a href=\"http://shitter.privacy2026.st/search?f=tweets&amp;q=%23MiniMaxM4\">#MiniMaxM4</a> <a href=\"http://shitter.privacy2026.st/search?f=tweets&amp;q=%23Highspeed\">#Highspeed</a></p>\n<a href=\"http://shitter.privacy2026.st/MiniMax_AI/status/2132492682094133596#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/ext_tw_video_thumb/2132492664322793472/pu/img/UqZXSacUwt9YQ-pz.jpg\" />\n</a>",
+          "source": "Twitter @MiniMax_AI"
+        },
+        {
+          "title": "@demishassabis",
+          "url": "https://twitter.com/demishassabis",
+          "summary": "<p>Big step towards the vision of a universal assistant! The new <a href=\"http://shitter.privacy2026.st/GeminiApp\" title=\"Google Gemini\">@GeminiApp</a> agent handles errands in the background across your apps &amp; web in one ongoing thread - and Gemini Live can now take action on what you see &amp; talk about. Rolling out at <a href=\"https://gemini.google\">gemini.google</a> - enjoy!</p>\n<hr />\n<blockquote>\n<b>Josh Woodward (@joshwoodward)</b>\n<p>\n<p>🎉 LAUNCH DAY<br />\n<br />\nThe new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands. It's FREE and starting to roll out today across the US, Canada, Australia, and South Korea.<br />\n<br />\nWe’ve been using it for a while internally and with trusted testers, and it crossed an important threshold last week: when we temporarily turned it off, people complained and wanted it back. :)<br />\n<br />\nYour normal chats aren't going anywhere. They're still the best place for writing, coding, and deep work. And we’re already testing an upgraded chat harness internally that will match today's new agentic harness.<br />\n<br />\nEnjoy today’s big update!</p>\n<a href=\"http://shitter.privacy2026.st/joshwoodward/status/2132521071551402326#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2132519866896957440/img/r1OmYtKmorGBzz33.jpg\" />\n</a>\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.privacy2026.st/joshwoodward/status/2132521071551402326#m\">http://shitter.privacy2026.st/joshwoodward/status/2132521071551402326#m</a>\n</footer>\n</blockquote>",
+          "source": "Twitter @demishassabis"
+        }
+      ]
+    },
+    {
+      "id": "newsletter",
+      "name": "Newsletter 精选",
+      "items": [
+        {
+          "source": "The Rundown AI",
+          "title": "OpenAI wins back the crowd",
+          "summary": "PLUS: Answer emails with AI that knows your business",
+          "url": "https://therundownai.beehiiv.com/p/openai-wins-back-the-crowd",
+          "time": "18:00",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "科技媒体",
+      "items": [
+        {
+          "source": "The Verge AI",
+          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+          "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "time": "03:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Apple’s iOS 27.3 update expands Siri AI",
+          "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS [&#8230;]",
+          "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+          "time": "02:32",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "MIT Technology Review - AI",
+          "title": "We might be easier to clone than we think",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was&#8230;",
+          "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+          "time": "02:07",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "MIT Technology Review - AI",
+          "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+          "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors&#8230;",
+          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+          "time": "18:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+          "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+          "time": "08:46",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+          "summary": "Perplexity's pivot to enterprise AI is working.",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "time": "04:41",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+          "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "time": "03:38",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+          "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+          "time": "03:32",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+          "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+          "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+          "time": "01:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Google’s new Gemini agent takes on Muse and Instinct",
+          "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "time": "01:00",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "investment",
+      "name": "投资视角",
+      "items": [
+        {
+          "source": "CB Insights - AI",
+          "title": "Fintech 100",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/top-fintech-startups-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Fintech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/fintech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Insurtech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/insurtech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "name": "社区论坛",
+      "items": [
+        {
+          "source": "Hugging Face",
+          "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+          "summary": "",
+          "url": "https://huggingface.co/blog/diffusersjs",
+          "time": "08:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Hugging Face",
+          "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+          "summary": "",
+          "url": "https://huggingface.co/blog/phonon-small",
+          "time": "08:00",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    }
+  ]
+}
