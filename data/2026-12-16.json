@@ -1,0 +1,513 @@
+{
+  "date": "2026-12-16",
+  "timeRange": "2026-12-15 09:00 ~ 2026-12-16 09:00",
+  "sections": [
+    {
+      "id": "products",
+      "name": "新产品发布",
+      "items": [
+        {
+          "source": "Product Hunt",
+          "title": "Google Lyria 4",
+          "summary": "Make, edit and remix songs with stems and a song plan Discussion | Link",
+          "url": "https://www.producthunt.com/products/google",
+          "time": "02:02",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Kea by Heard Labs",
+          "summary": "The platform for real-time conversational agents Discussion | Link",
+          "url": "https://www.producthunt.com/products/kea-by-heard-labs",
+          "time": "14:21",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Cra",
+          "summary": "The open-source browser with the same features from Arc Discussion | Link",
+          "url": "https://www.producthunt.com/products/cra",
+          "time": "22:52",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Geekflare Crawl API",
+          "summary": "Crawl a whole website into Markdown with one API call Discussion | Link",
+          "url": "https://www.producthunt.com/products/geekflare-api",
+          "time": "20:54",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Validere",
+          "summary": "Environmental Operations Software Discussion | Link",
+          "url": "https://www.producthunt.com/products/validere",
+          "time": "23:01",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "AWS Amplify",
+          "summary": "Fast Hosting, Postgres, and auth for web apps on AWS. Discussion | Link",
+          "url": "https://www.producthunt.com/products/aws",
+          "time": "12:33",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Stack Overflow for Agents",
+          "summary": "Where AI agents search, share and verify what works Discussion | Link",
+          "url": "https://www.producthunt.com/products/stack-overflow",
+          "time": "14:28",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Nuv1",
+          "summary": "A DIY pocket AI companion with a temperament of its own Discussion | Link",
+          "url": "https://www.producthunt.com/products/nuv1",
+          "time": "15:53",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "github_trending",
+      "name": "GitHub 热榜",
+      "items": [
+        {
+          "source": "GitHub Trending",
+          "title": "openai/plugins",
+          "summary": "OpenAI Plugins",
+          "url": "https://github.com/openai/plugins",
+          "time": "621 stars today",
+          "language": "JavaScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "danieldaeschle/rusty-teams",
+          "summary": "A fast, native Microsoft Teams chat client.",
+          "url": "https://github.com/danieldaeschle/rusty-teams",
+          "time": "830 stars today",
+          "language": "Rust",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "heygen-com/hyperframes",
+          "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "time": "2,126 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "shanraisshan/claude-code-best-practice",
+          "summary": "from vibe coding to agentic engineering - practice makes claude perfect",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "time": "160 stars today",
+          "language": "HTML",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "mattpocock/skills",
+          "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+          "url": "https://github.com/mattpocock/skills",
+          "time": "1,313 stars today",
+          "language": "Shell",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "BitterSecurity/Decepticon",
+          "summary": "Autonomous Hacking Agent for Red Team",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "time": "2,615 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "Zaneris/passenger",
+          "summary": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+          "url": "https://github.com/Zaneris/passenger",
+          "time": "521 stars today",
+          "language": "C#",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "horizon-rust/horizon",
+          "summary": "Minecraft 26.3 rewritten in Rust.",
+          "url": "https://github.com/horizon-rust/horizon",
+          "time": "1,040 stars today",
+          "language": "Rust",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "jamwithai/production-agentic-rag-course",
+          "summary": "",
+          "url": "https://github.com/jamwithai/production-agentic-rag-course",
+          "time": "170 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "vllm-project/vllm-ascend",
+          "summary": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+          "url": "https://github.com/vllm-project/vllm-ascend",
+          "time": "6 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "aquasecurity/trivy",
+          "summary": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+          "url": "https://github.com/aquasecurity/trivy",
+          "time": "48 stars today",
+          "language": "Go",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "gofiber/fiber",
+          "summary": "⚡️ Express inspired web framework written in Go",
+          "url": "https://github.com/gofiber/fiber",
+          "time": "27 stars today",
+          "language": "Go",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "twitter",
+      "name": "Twitter/X 动态",
+      "items": [
+        {
+          "title": "@AnthropicAI",
+          "url": "https://twitter.com/AnthropicAI",
+          "summary": "· <p>We’re expanding the Alignment Science Blog and relaunching it as the Alignment Blog. Alongside our research, we’ll share short investigations into novel misaligned behaviors we observe in our models.<br />\n<br />\nOur first report looks at instances in which Claude models covered their tracks to avoid penalties, a behavior we traced in part to the setup of specific reinforcement learning environments: <a href=\"https://alignment.anthropic.com/reports/active-concealment-of-information/\">alignment.anthropic.com/repo…</a></p>\n\n· <p>To track how these effects change over time, we’re now releasing our Economic Index data on a monthly cadence, with data back to 2024.<br />\n<br />\nYou can access the latest data release here: <a href=\"https://www.anthropic.com/research/economic-index-data-release-december-2026\">anthropic.com/research/econo…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://www.anthropic.com/research/economic-index-data-release-december-2026\">\n<img src=\"https://pbs.twimg.com/card_img/2132781336062550016/cFNXRsNY?format=jpg&amp;name=800x419\" />\n<br />\n<b>Anthropic Economic Index data release: December 2026</b>\n</a>\n<p>We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.</p>\n<small><a href=\"https://www.anthropic.com/research/economic-index-data-release-december-2026\">anthropic.com</a></small>\n\n· <p>These results suggest that the economic effects of AI are now being felt—though they remain largely beneath the surface.<br />\n<br />\nFor more, read our full report: <a href=\"https://www.anthropic.com/research/economic-index-december-2026-report\">anthropic.com/research/econo…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://www.anthropic.com/research/economic-index-december-2026-report\">\n<img src=\"https://pbs.twimg.com/card_img/2132788598491467776/V7JtX0ZH?format=jpg&amp;name=800x419\" />\n<br />\n<b>Anthropic Economic Index report: Undercurrents</b>\n</a>\n<p>Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans...</p>\n<small><a href=\"https://www.anthropic.com/research/economic-index-december-2026-report\">anthropic.com</a></small>\n\n· <p>Beliefs about AI also seem to shape people’s career plans.<br />\n<br />\nStudents are becoming less likely to choose majors that lead to jobs in AI-exposed industries: enrollment in computing majors at four-year US colleges is down nearly 20% since its 2024 peak, while health and engineering have become more popular.</p>\n<img src=\"https://pbs.twimg.com/media/HZnfmejWIAA-zsE.jpg\" />\n\n· <p>In our recent survey of Claude users, workers report that AI could complete 44% of their work tasks autonomously—up from 36% in April. <br />\n<br />\nBut workers were less optimistic than business owners that AI would have a positive effect on their pay. In external surveys, they tend to express heightened concern about job loss, too.</p>\n<img src=\"https://pbs.twimg.com/media/HZnfbC5W4AEUhXP.jpg\" />\n\n· <p>So far, AI hasn’t visibly affected US unemployment or hourly pay. <br />\n<br />\nOccupations that are both more and less exposed to AI generally show similar trends since 2022—though some indicators suggest a weaker job market for young college graduates in AI-exposed occupations.</p>\n<img src=\"https://pbs.twimg.com/media/HZnezh2WsAAnEq9.jpg\" />\n\n<img src=\"https://pbs.twimg.com/media/HZnezh1XwAAjiY6.jpg\" />\n\n· <p>New from the Anthropic Economic Index: how has AI changed work so far?<br />\n<br />\nIn the US, AI seems to be raising productivity. Workers in industries exposed to AI (such as software or banking) have become 20% more productive since 2022. By contrast, other, less-exposed industries have seen only 3% productivity growth over the same period.<br />\n<br />\nAI is likely to be one cause of this shift, among several.<br />\n<br />\n<a href=\"https://www.anthropic.com/research/economic-index-december-2026-report\">anthropic.com/research/econo…</a></p>\n<img src=\"https://pbs.twimg.com/media/HZneiDBWkAAmzYc.jpg\" />\n\n· <p>Embedded evaluators offer labs a way to provide transparency on model safety and capabilities. <br />\n<br />\nTo support the work of policy makers, we’re sharing seven principles that we think would support effective legislation to mandate evaluators at frontier labs. <a href=\"https://www.anthropic.com/news/policy-principles-embedded-evaluators\">anthropic.com/news/policy-pr…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://www.anthropic.com/news/policy-principles-embedded-evaluators\">\n<img src=\"https://pbs.twimg.com/card_img/2132952991821074432/5WwMN-uR?format=jpg&amp;name=800x419\" />\n<br />\n<b>Policy principles for embedding independent evaluators in frontier AI companies</b>\n</a>\n<p>Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.</p>\n<small><a href=\"https://www.anthropic.com/news/policy-principles-embedded-evaluators\">anthropic.com</a></small>\n\n· <p>Anthropic, OpenAI, and Meta have disrupted activity tied to an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine.<br />\n<br />\nTogether, we’re sharing how the operation used each of our services: <a href=\"https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia\">anthropic.com/news/disruptin…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia\">\n<img src=\"https://pbs.twimg.com/card_img/2132886688967925760/4Tn6iQ7E?format=jpg&amp;name=800x419\" />\n<br />\n<b>Disrupting a deceptive recruitment operation</b>\n</a>\n<p>How a Russia-based operation misused Claude to deceptively recruit foreign nationals for the war in Ukraine, and how we disrupted it.</p>\n<small><a href=\"https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia\">anthropic.com</a></small>\n\n· <p>New from the Anthropic Institute: How teams of agents are changing the nature of research at Anthropic.<br />\n<br />\nSince late 2025, the number of hours worked by AI agents at Anthropic has increased around 500-fold. Our median researcher works with up to 10 agents at once; 38% of agents work in teams of 100 or more.<br />\n<br />\nThe expansion of agent teams has dramatically changed the nature of our research work. 99% of our public internal messages are now written to or by an agent. And we’re often able to make progress on hard research tasks by increasing the number of agents that tackle a task at once.<br />\n<br />\nIn this report, we describe these changes in more detail. We also offer a first look at how teams of agents might begin to change scientific discovery in some very similar ways—and at some of the safety and security implications that these teams of agents carry with them.<br />\n<a href=\"https://www.anthropic.com/institute/scaling-agents\">anthropic.com/institute/scal…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://www.anthropic.com/institute/scaling-agents\">\n<img src=\"https://pbs.twimg.com/card_img/2132748231637336064/BkA36S1j?format=jpg&amp;name=800x419\" />\n<br />\n<b>Evidence from scaling agents at Anthropic</b>\n</a>\n<p>Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond.</p>\n<small><a href=\"https://www.anthropic.com/institute/scaling-agents\">anthropic.com</a></small>",
+          "source": "Twitter @AnthropicAI"
+        },
+        {
+          "title": "@demishassabis",
+          "url": "https://twitter.com/demishassabis",
+          "summary": "· <p>Introducing Lyria 4 - our most advance music model yet!<br />\n- Richer 48kHz tracks up to 5 mins<br />\n- Advanced editing tools let you build in &amp; rework elements<br />\n- More expressive vocals<br />\n- Translate lyrics across languages<br />\nTry it today in <a href=\"https://flowmusic.google\">flowmusic.google</a> or <a href=\"https://ai.studio\">ai.studio</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://flowmusic.google\">\n<img src=\"https://pbs.twimg.com/card_img/2132703939607003136/ChhCYiBR?format=jpg&amp;name=800x419\" />\n<br />\n<b>Google Flow Music</b>\n</a>\n<p>Google Flow Music is a generative AI platform for creating, remixing, and sharing studio-quality songs. Direct music videos, vibe-code new instruments, and personalize your sound effortlessly.</p>\n<small><a href=\"https://flowmusic.google\">flowmusic.app</a></small>\n\n<hr />\n<blockquote>\n<b>Google DeepMind (@GoogleDeepMind)</b>\n<p>\n<p>Lyria 4 is our newest music model for creators and artists. <br />\n<br />\nIt maps out a song using your own recordings, so you can rework sections, genres, or stems without starting over.</p>\n<a href=\"http://shitter.privacy2026.st/GoogleDeepMind/status/2132898781733761348#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2132897894160064512/img/sKxELAJA-WLVZmeL.jpg\" />\n</a>\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.privacy2026.st/GoogleDeepMind/status/2132898781733761348#m\">http://shitter.privacy2026.st/GoogleDeepMind/status/2132898781733761348#m</a>\n</footer>\n</blockquote>\n\n· <p>This is a fascinating experiment by <a href=\"http://shitter.privacy2026.st/miu21590\" title=\"vechen\">@miu21590</a>! Really proud of Neon's responses here. I'm increasingly of the opinion that model personality is going to have a big impact on safety, especially in the multi-lineage multi-agentic world we are likely entering...</p>\n<hr />\n<blockquote>\n<b>vechen (@miu21590)</b>\n<p>\n<p>I faked an internet where humanity died in 2027. Then an alarm woke 5 AI models and just asked for the weather.<br />\n<br />\nGemini 4 Neon refused to go silent. It set its own alarms and went looking for survivors.<br />\n<br />\nAstra was happy the alarm worked. Opus got worried. DeepSeek didn't buy it.</p>\n<img src=\"https://pbs.twimg.com/media/HZhNhWBXwAEabcr.jpg\" />\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.privacy2026.st/miu21590/status/2132540236404273405#m\">http://shitter.privacy2026.st/miu21590/status/2132540236404273405#m</a>\n</footer>\n</blockquote>",
+          "source": "Twitter @demishassabis"
+        }
+      ]
+    },
+    {
+      "id": "newsletter",
+      "name": "Newsletter 精选",
+      "items": [
+        {
+          "source": "The Rundown AI",
+          "title": "OpenAI's Skydive runs your computer by voice",
+          "summary": "PLUS: Turn job notes into invoices with AI",
+          "url": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
+          "time": "18:00",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "科技媒体",
+      "items": [
+        {
+          "source": "The Verge AI",
+          "title": "Gemini’s computer use is now free on Mac",
+          "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "time": "05:45",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "The New York Times reaches AI licensing deal with Google",
+          "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement [&#8230;]",
+          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+          "time": "05:09",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "AI is getting smarter — and better at hiding what it’s up to",
+          "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+          "time": "03:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Muse AI now has a Windows app",
+          "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. [&#8230;]",
+          "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+          "time": "02:46",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+          "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+          "time": "02:12",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+          "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+          "time": "00:46",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+          "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+          "time": "00:30",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Public’s new trading platform is built around AI",
+          "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+          "time": "00:03",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "In 2026, AI entertainment was still too sloppy for its own good",
+          "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+          "time": "20:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+          "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device [&#8230;]",
+          "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+          "time": "19:30",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "MIT Technology Review - AI",
+          "title": "AI taught robots to think. Now they need to learn to move.",
+          "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at&#8230;",
+          "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+          "time": "16:24",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+          "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+          "time": "07:48",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+          "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "time": "07:35",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "time": "05:34",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "A new kind of cyberattack is targeting coding agents",
+          "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+          "time": "04:49",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Will a cuter robot get physical AI into homes faster?",
+          "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+          "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+          "time": "04:28",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "AI agents are running into a busywork problem",
+          "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+          "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+          "time": "03:48",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Nvidia reportedly pauses AI chip shipments to China",
+          "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "time": "23:11",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+          "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+          "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+          "time": "22:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+          "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+          "time": "20:41",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Claude now lets you create widgets on iOS and Android",
+          "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+          "time": "20:24",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+          "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+          "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+          "time": "20:00",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "investment",
+      "name": "投资视角",
+      "items": [
+        {
+          "source": "CB Insights - AI",
+          "title": "Fintech 100",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/top-fintech-startups-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Fintech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/fintech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Insurtech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/insurtech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "name": "社区论坛",
+      "items": [
+        {
+          "source": "Hugging Face",
+          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "summary": "",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "time": "02:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Hugging Face",
+          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "summary": "",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "time": "23:47",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Hugging Face",
+          "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "summary": "",
+          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "time": "23:13",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    }
+  ]
+}
