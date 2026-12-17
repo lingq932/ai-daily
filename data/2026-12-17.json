@@ -1,0 +1,498 @@
+{
+  "date": "2026-12-17",
+  "timeRange": "2026-12-16 09:00 ~ 2026-12-17 09:00",
+  "sections": [
+    {
+      "id": "products",
+      "name": "新产品发布",
+      "items": [
+        {
+          "source": "Product Hunt",
+          "title": "Willow Notetaker",
+          "summary": "Take meeting notes without inviting a bot Discussion | Link",
+          "url": "https://www.producthunt.com/products/willow-voice",
+          "time": "11:12",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Opendive",
+          "summary": "Open-source Skydive alternative for Windows and macOS Discussion | Link",
+          "url": "https://www.producthunt.com/products/opendive-2",
+          "time": "12:42",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Clypy Teams",
+          "summary": "Saved replies for your whole team, on every device Discussion | Link",
+          "url": "https://www.producthunt.com/products/clypy",
+          "time": "14:20",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Nemotron 3.5 Decision",
+          "summary": "Intelligent Decision-Making for AI Agents Discussion | Link",
+          "url": "https://www.producthunt.com/products/nvidia",
+          "time": "12:39",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Insta360 Toast",
+          "summary": "A tiny color E Ink photo frame you can update from anywhere Discussion | Link",
+          "url": "https://www.producthunt.com/products/insta-360",
+          "time": "13:07",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Clipboard Share – move files between phone and PC in a browser tab",
+          "summary": "Article URL: https://www.clipboardapp.org/ Comments URL: https://news.ycombinator.com/item?id=50928720 Points: 4 # Comments: 1",
+          "url": "https://www.clipboardapp.org/",
+          "time": "08:49",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Yohane Linux",
+          "summary": "I posted about this distribution before, but it's progressed a great deal, it's now on alpha 4. It has full desktop support, with firefox and thunderbird, branding, and an Xfce desktop. It even has a cute mascot now!Underneath the hood, it runs a version of libc (libniji.org) reimplemented in rust from specification (not transliterated). It's at parity or faster than glibc in many functions, eliminates entire classes of security bugs, and I'm actively working on the functions that it's slower at...",
+          "url": "https://yohanelinux.com",
+          "time": "08:46",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "github_trending",
+      "name": "GitHub 热榜",
+      "items": [
+        {
+          "source": "GitHub Trending",
+          "title": "openai/plugins",
+          "summary": "OpenAI Plugins",
+          "url": "https://github.com/openai/plugins",
+          "time": "620 stars today",
+          "language": "JavaScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "danieldaeschle/rusty-teams",
+          "summary": "A fast, native Microsoft Teams chat client.",
+          "url": "https://github.com/danieldaeschle/rusty-teams",
+          "time": "825 stars today",
+          "language": "Rust",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "heygen-com/hyperframes",
+          "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "time": "2,118 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "shanraisshan/claude-code-best-practice",
+          "summary": "from vibe coding to agentic engineering - practice makes claude perfect",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "time": "753 stars today",
+          "language": "HTML",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "mattpocock/skills",
+          "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+          "url": "https://github.com/mattpocock/skills",
+          "time": "1,313 stars today",
+          "language": "Shell",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "BitterSecurity/Decepticon",
+          "summary": "Autonomous Hacking Agent for Red Team",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "time": "2,614 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "Zaneris/passenger",
+          "summary": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+          "url": "https://github.com/Zaneris/passenger",
+          "time": "523 stars today",
+          "language": "C#",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "horizon-rust/horizon",
+          "summary": "Minecraft 26.3 rewritten in Rust.",
+          "url": "https://github.com/horizon-rust/horizon",
+          "time": "1,040 stars today",
+          "language": "Rust",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "jamwithai/production-agentic-rag-course",
+          "summary": "",
+          "url": "https://github.com/jamwithai/production-agentic-rag-course",
+          "time": "173 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "vllm-project/vllm-ascend",
+          "summary": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+          "url": "https://github.com/vllm-project/vllm-ascend",
+          "time": "6 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "aquasecurity/trivy",
+          "summary": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+          "url": "https://github.com/aquasecurity/trivy",
+          "time": "48 stars today",
+          "language": "Go",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "gofiber/fiber",
+          "summary": "⚡️ Express inspired web framework written in Go",
+          "url": "https://github.com/gofiber/fiber",
+          "time": "33 stars today",
+          "language": "Go",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "twitter",
+      "name": "Twitter/X 动态",
+      "items": [
+        {
+          "title": "@GoogleDeepMind",
+          "url": "https://twitter.com/GoogleDeepMind",
+          "summary": "· <p>Gemini Live Duplex 1 can see, listen, and talk – all at once.<br />\n<br />\nIt’s rolling out in <a href=\"http://shitter.privacy2026.st/GoogleAIStudio\" title=\"Google AI Studio\">@GoogleAIStudio</a> alongside Gemini Live 1, our upgraded audio model for building real-time voice apps.</p>\n<img src=\"https://pbs.twimg.com/media/HZr2XNNWUAAyINe.png\" />\n\n· <p>Here’s what’s new:<br />\n<br />\n🔵 Live Duplex 1: Brainstorm out loud or share your camera and screen – it chimes in, pushes back, and reacts live to what you show it.<br />\n<br />\n🔵 Live 1: Supports 70+ languages and 2,000+ voices – bringing clearer, smoother narration and better follow-through on complex tasks.<br />\n<br />\nFull availability and API details → <a href=\"https://goo.gle/3WuuyQM\">goo.gle/3WuuyQM</a></p>\n<a href=\"http://shitter.privacy2026.st/GoogleDeepMind/status/2133291650625757339#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2133288763975499776/img/F06w8IguwBH6Az2u.jpg\" />\n</a>\n\n· <p>Gemini Titanium is our frontier cybersecurity model built to outpace automated attacks.<br />\n<br />\nIt achieves state-of-the-art performance across external benchmarks – including CWE-Bench v2 for patching code vulnerabilities and WebExploitBench v1.2 for penetration testing.</p>\n<img src=\"https://pbs.twimg.com/media/HZrBqA-XwAArd3T.png\" />\n\n· <p>In testing, it uncovered 5x more verified vulnerabilities in <a href=\"http://shitter.privacy2026.st/GoogleChrome\" title=\"Chrome\">@GoogleChrome</a>'s codebase than competing models in its class, and found a critical cloud flaw in just 15 minutes with <a href=\"http://shitter.privacy2026.st/wiz_io\" title=\"Wiz\">@wiz_io</a>.<br />\n<br />\nThrough our new Fairwind Beacon tier, approved critical infrastructure operators, allied governments, and authorized red-team and security research providers are gaining access to Titanium as the rollout progresses to build better defenses before new threats arrive.<br />\n<br />\nFind out more → <a href=\"https://goo.gle/4gBzgmt\">goo.gle/4gBzgmt</a></p>\n<video loop=\"loop\" poster=\"https://pbs.twimg.com/tweet_video_thumb/HZrB-SIWEAAlpbS.jpg\">\n  <source src=\"https://video.twimg.com/tweet_video/HZrB-SIWEAAlpbS.mp4\" type=\"video/mp4\" /></video>",
+          "source": "Twitter @GoogleDeepMind"
+        },
+        {
+          "title": "@runwayml",
+          "url": "https://twitter.com/runwayml",
+          "summary": "· <p>ACE Music V1 is now live, exclusively on Runway.<br />\n<br />\nGenerate songs with some of the most natural vocals of any music model, with MIDI downloads included. Available in the app or through MCP. Try it now at the link below.</p>\n<a href=\"http://shitter.privacy2026.st/runwayml/status/2133282170085220567#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2133282126569345024/img/ajN3RHM_ZGX2RHb6.jpg\" />\n</a>\n\n· <p>Try it now: <a href=\"https://app.runway.com/\">app.runway.com/</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://app.runway.com/\">\n<img src=\"https://pbs.twimg.com/card_img/2131430994603323392/HFI5qoth?format=jpg&amp;name=800x419\" />\n<br />\n<b>Runway</b>\n</a>\n<p>Everything you need to make anything you want.</p>\n<small><a href=\"https://app.runway.com/\">app.runway.com</a></small>\n\n· <p>Runway Agent now works in three dimensions.<br />\n<br />\nUpload a photo or sketch and Agent builds a 3D model, then makes images and videos of it from any angle. Every shot uses the same model, so products and characters stay consistent, down to a box's label or a dragon's scales.</p>\n<a href=\"http://shitter.privacy2026.st/runwayml/status/2133214464950321630#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2133213201558818816/img/cxBTtGwiNXUtLy_z.jpg\" />\n</a>\n\n· <p>Try it now: <a href=\"https://app.runwayml.com/agent?composerMode=3d-modeling\">app.runwayml.com/agent?compo…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://app.runwayml.com/agent?composerMode=3d-modeling\">\n<img src=\"https://pbs.twimg.com/card_img/2131430994603323392/HFI5qoth?format=jpg&amp;name=800x419\" />\n<br />\n<b>Runway</b>\n</a>\n<p>Everything you need to make anything you want.</p>\n<small><a href=\"https://app.runwayml.com/agent?composerMode=3d-modeling\">app.runwayml.com</a></small>",
+          "source": "Twitter @runwayml"
+        },
+        {
+          "title": "@demishassabis",
+          "url": "https://twitter.com/demishassabis",
+          "summary": "· <p>Some more major upgrades with two new live models out today: Gemini Live Duplex 1 and Gemini Live 1.<br />\n<br />\nThese models are advancing both the frontier of natural, real-time conversation and the production voice agents developers build at scale. Together they take #1 and #3 on the <a href=\"http://shitter.privacy2026.st/ArtificialAnlys\" title=\"Artificial Analysis\">@ArtificialAnlys</a> Speech-to-Speech Index.<br />\n<br />\nGemini Live 1 for production voice agents has better voice naturalness and higher multilingual task completion (88% on Tau-Bench 3.0 Voice), and we're bringing it to Gemini Live in the <a href=\"http://shitter.privacy2026.st/GeminiApp\" title=\"Google Gemini\">@GeminiApp</a> so it can handle tasks while you talk and finish them after you hang up.<br />\n<br />\nGemini Live Duplex 1 is our new full-duplex model that can see, listen, and talk at the same time. Think out loud, interrupt naturally, and share your live camera or screen while it watches and responds - see the demo below!</p>\n<a href=\"http://shitter.privacy2026.st/sundarpichai/status/2133291624889458987#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2133286611920314368/img/sCrOEQ-QAuiqfRBb.jpg\" />\n</a>\n\n· <p>The new Gemini agent running on Gemini 4 Neon has reached state-of-the-art proficiency in autonomously manipulating complex, real-world spreadsheets on the newly released SpreadsheetBench v2 dataset for Google Sheets.</p>\n<img src=\"https://pbs.twimg.com/media/HZrkU7FXQAAuDTZ.jpg\" />\n\n· <p>Cyber defence is an urgent priority. Gemini Titanium brings frontier cyber defence to approved partners via our Fairwind Beacon program - helping safeguard vital systems and stay ahead of rapidly evolving threats. More info: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\">blog.google/innovation-and-a…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\">\n<img src=\"https://pbs.twimg.com/card_img/2133231056929050625/sp68UN4f?format=jpg&amp;name=800x419\" />\n<br />\n<b>Advancing frontier cyber defense with Gemini Titanium</b>\n</a>\n<p>Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.</p>\n<small><a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\">blog.google</a></small>\n\n<hr />\n<blockquote>\n<b>Google DeepMind (@GoogleDeepMind)</b>\n<p>\n<p>Gemini Titanium is our frontier cybersecurity model built to outpace automated attacks.<br />\n<br />\nIt achieves state-of-the-art performance across external benchmarks – including CWE-Bench v2 for patching code vulnerabilities and WebExploitBench v1.2 for penetration testing.</p>\n<img src=\"https://pbs.twimg.com/media/HZrBqA-XwAArd3T.png\" />\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.privacy2026.st/GoogleDeepMind/status/2133231054593167371#m\">http://shitter.privacy2026.st/GoogleDeepMind/status/2133231054593167371#m</a>\n</footer>\n</blockquote>",
+          "source": "Twitter @demishassabis"
+        },
+        {
+          "title": "@ylecun",
+          "url": "https://twitter.com/ylecun",
+          "summary": "· <p>*Superb* explainer from Clara Jane Fulks on how the Big Labs are financing the AI doomer and safety movement<br />\n<br />\n(She is clarajanefulks on IG)</p>\n<a href=\"http://shitter.privacy2026.st/gladstein/status/2133338930053562834#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2133338864467288064/img/SyEqam6MrX-RilVu.jpg\" />\n</a>\n\n· <p>Openness made AI. Now the people who benefited the most are trying to close the door behind them. <br />\n<br />\nEvery single proprietary lab that benefited from the Transformer, our data on the open Internet, countless open source projects, is now trying to weld the door shut so nobody else can get in under the guise of safety.<br />\n<br />\nWe can't let them win.</p>\n<hr />\n<blockquote>\n<b>Fei-Fei Li (@drfeifei)</b>\n<p>\n<hr />\n<b>Article</b><br />\n<a href=\"http://shitter.privacy2026.st/i/article/2132898744165392806\">\n<img src=\"https://pbs.twimg.com/media/HZmIdrAaYAA66xF.jpg\" />\n<br />\n<b>Could You Patent the Sun? Why AI Must Remain an Open Science, Especially Now </b>\n</a>\n<p>AI is too important to science to be owned by a few. An open ecosystem of models is how we share it.\n&quot;Well, the people, I would say. There is no patent. Could you patent the sun?&quot;\n\n—Jonas Salk, 1955,</p>\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.privacy2026.st/drfeifei/status/2132898744165392806#m\">http://shitter.privacy2026.st/drfeifei/status/2132898744165392806#m</a>\n</footer>\n</blockquote>\n\n· <p>🚨 BREAKING: Open-weights vs. closed-lab civil war has officially begun<br />\n<br />\nJeff Dean, Yann LeCun, Andrew Ng, a16z, Hugging Face, Unsloth, DHH, George Hotz, NVIDIA VPs & 1,719 academic gods just went to war with Congress over the TRACE Act (H.R. 11301) to protect open models. <br />\n<br />\nCongress introduced the TRACE Act, a bipartisan House bill that would force KYC to download foreign open-weight models AND any US fine-tune derived from them.<br />\n<br />\nYour name, affiliation, verified email, phone number & IP logging would be required even over CLI and API (plus government ID to upload). <br />\n<br />\n$50k fine per violation for platforms and $10k for fake user information. <br />\n<br />\nOpenAI & Anthropic are completely silent, while the entire open-source ecosystem fights back:<br />\n<br />\n“We must not surrender those freedoms in the name of protecting them.”</p>\n<img src=\"https://pbs.twimg.com/media/HZrGi1eXMAAs4ul.jpg\" />\n\n<img src=\"https://pbs.twimg.com/media/HZrGi1qWUAAX_Zi.jpg\" />\n\n<hr />\n<blockquote>\n<b>Jeff Dean (@JeffDean)</b>\n<p>\n<p>I signed this.  I believe strongly that open models are an important piece of the AI ecosystem.</p>\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.privacy2026.st/JeffDean/status/2133181605690683397#m\">http://shitter.privacy2026.st/JeffDean/status/2133181605690683397#m</a>\n</footer>\n</blockquote>\n\n· <p>This is f*cking insane. NVIDIA CEO Jensen Huang just went on the All-In Podcast and compared closed AI labs to bottled water while dropping a massive stat on where $400 billion in VC money actually went:<br />\n<br />\n\"The way I think about closed models is kind of like bottled water. Water is free, you guys. I don't want to burst everybody's bubble, but water's free<br />\n<br />\nLook at the facts. In the last 6 months, $400 billion of venture funding went into AI-native companies. 80% of them use open models\"<br />\n<br />\nIn under 2 minutes, the CEO of NVIDIA explains why 80% of the fastest-growing AI companies refuse to lock themselves inside closed APIs<br />\n<br />\nClosed APIs → Bottled Water Pricing → $400B AI Wave → 80% Choose Open Models → Own Your Stack<br />\n<br />\nClosed labs want you paying bottled-water margins forever. Four out of five funded AI companies are already building on open weights<br />\n<br />\nHere's everything you need to build and run your own open-source AI agent stack right now, free:<br />\n<br />\nHugging Face (download open-weight models directly)<br />\n<a href=\"http://huggingface.co/models\">huggingface.co/models</a><br />\n<br />\nOllama (run open-source models locally in one command)<br />\n<a href=\"http://ollama.com\">ollama.com</a><br />\n<br />\nvLLM (high-speed inference engine for open models)<br />\n<a href=\"http://github.com/vllm-project/vllm\">github.com/vllm-project/vllm</a><br />\n<br />\nllama.cpp (fast local LLM inference on your own hardware)<br />\n<a href=\"http://github.com/ggml-org/llama.cpp\">github.com/ggml-org/llama.cp…</a><br />\n<br />\nSGLang (high-throughput serving for open-weight agents)<br />\n<a href=\"http://github.com/sgl-project/sglang\">github.com/sgl-project/sglan…</a><br />\n<br />\nUnsloth (fine-tune open models 2x faster with 80% less VRAM)<br />\n<a href=\"http://github.com/unslothai/unsloth\">github.com/unslothai/unsloth</a><br />\n<br />\nOpenClaw (396k-star open-source personal AI agent OS)<br />\n<a href=\"http://github.com/openclaw/openclaw\">github.com/openclaw/openclaw</a><br />\n<br />\nOpenCode (open-source coding agent that runs any open model)<br />\n<a href=\"http://opencode.ai\">opencode.ai</a><br />\n<br />\nOpenHands (open-source coding agent platform)<br />\n<a href=\"http://github.com/OpenHands/openhands\">github.com/OpenHands/openhan…</a><br />\n<br />\nMCP (open protocol connecting open models to your tools)<br />\n<a href=\"http://modelcontextprotocol.io\">modelcontextprotocol.io</a><br />\n<br />\nReady-to-use MCP servers<br />\n<a href=\"http://github.com/modelcontextprotocol/servers\">github.com/modelcontextproto…</a><br />\n<br />\nE2B (cloud sandboxes for autonomous open-source agents)<br />\n<a href=\"http://github.com/e2b-dev/e2b\">github.com/e2b-dev/e2b</a><br />\n<br />\nAll of this costs $0<br />\n<br />\nStop paying bottled-water prices for closed APIs when 80% of the $400 billion AI wave runs on open models from these links<br />\n<br />\nTo see how one person wires open models, tools, and agents into a full harness, read the guide below ↓</p>\n<a href=\"http://shitter.privacy2026.st/monterxbt/status/2133225766410211429#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2133222134071660545/img/rvx1gXe9w7FLx38_.jpg\" />\n</a>\n\n<hr />\n<blockquote>\n<b>Pontiuz (@0xPontiuz)</b>\n<p>\n<hr />\n<b>Article</b><br />\n<a href=\"http://shitter.privacy2026.st/i/article/2129232013731176610\">\n<img src=\"https://pbs.twimg.com/media/HYxxHauWUAAvyMe.png\" />\n<br />\n<b>Harness Engineering: How to Build AI Agent Teams That Actually Work</b>\n</a>\n<p>You added a second agent. Then a third. Then five.\nThe work did not get faster.\nIt got louder.\nTwo agents edited the same file. One undid the other.\nA subagent researched the wrong question for forty</p>\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.privacy2026.st/0xPontiuz/status/2129232013731176610#m\">http://shitter.privacy2026.st/0xPontiuz/status/2129232013731176610#m</a>\n</footer>\n</blockquote>\n\n· <p>I very, very strongly disagree.<br />\n <br />\nEvery field of science uses abstract representations of natural phenomena that ignore many details about the underlying state of the system. <br />\n<br />\nAll of science is based on this precise idea. <br />\nIn principle, chemistry can be reduced to atomic physics. But in practice, chemist know things that physicists don't. They have phenomenological models that allow them to predict without going all the way to quantum mechanics. Biologists know things that chemists don't. Neuroscientists know thing la that biologists don't. Psychologists know things that neuroscientists don't, etc.<br />\n<br />\nIn fact computational fluid dynamics is entirely based on the idea of predicting in abstract representation space, and ignoring/eliminating almost all the information about the actual state of the system.<br />\nIn CFD, the state of every small cube of fluid is represented by a velocity, a pressure and a few other parameters. <br />\nThis completely ignores the underlying phenomenon which consists of molecules of air bumping into each other and into the airplane (or whatever). <br />\n<br />\nThere is absolutely no way one can simulate O(10^23) molecules and their collisions. The simulation may be accurate, but only for a very, very short time. <br />\n<br />\nYet, CFD is reasonably accurate *precisely because* almost all the information about the underlying state is eliminated from the representation, and hence from the prediction. <br />\n<br />\nPhysicists even have a name for the part of the state information they choose to ignore: entropy.</p>\n\n· <p>🥳 Our LeJEPA theory with <a href=\"http://shitter.privacy2026.st/randall_balestr\" title=\"Randall Balestriero\">@randall_balestr</a> <a href=\"http://shitter.privacy2026.st/ylecun\" title=\"Yann LeCun\">@ylecun</a> made <a href=\"http://shitter.privacy2026.st/askalphaxiv\" title=\"alphaXiv\">@askalphaxiv</a> top 100 AI papers list of 2026 🙌</p>\n<hr />\n<blockquote>\n<b>David Klindt (@klindt_david)</b>\n<p>\n<p>What does JEPA actually learn? We can finally prove it 🌍<br />\n<br />\nSo excited to share our theory of identifiable World Models: LeJEPA recovers the latent variables of the world.<br />\n<br />\nPlan in the learned World Model as if it were real, same shortest path.<br />\n<br />\n📄: <a href=\"http://klindtlab.github.io/lejepa-identifiability\">klindtlab.github.io/lejepa-i…</a></p>\n<a href=\"http://shitter.privacy2026.st/klindt_david/status/2059432130946457958#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2059430260521758721/img/g9slzXcCRdlUSumz.jpg\" />\n</a>\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.privacy2026.st/klindt_david/status/2059432130946457958#m\">http://shitter.privacy2026.st/klindt_david/status/2059432130946457958#m</a>\n</footer>\n</blockquote>\n\n· <p>1501: Pope Alexander VI criticizes Gutenberg’s printing press safety<br />\n<br />\n“The art of printing can be of great service in so far as it furthers the circulation of useful &amp; tested books; but it can bring about serious evils l..it will, therefore, be necessary to maintain full control”</p>\n<img src=\"https://pbs.twimg.com/media/HZs3ZB0XoAAaE5C.jpg\" />\n\n<hr />\n<blockquote>\n<b>Fei-Fei Li (@drfeifei)</b>\n<p>\n<hr />\n<b>Article</b><br />\n<a href=\"http://shitter.privacy2026.st/i/article/2132898744165392806\">\n<img src=\"https://pbs.twimg.com/media/HZmIdrAaYAA66xF.jpg\" />\n<br />\n<b>Could You Patent the Sun? Why AI Must Remain an Open Science, Especially Now </b>\n</a>\n<p>AI is too important to science to be owned by a few. An open ecosystem of models is how we share it.\n&quot;Well, the people, I would say. There is no patent. Could you patent the sun?&quot;\n\n—Jonas Salk, 1955,</p>\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.privacy2026.st/drfeifei/status/2132898744165392806#m\">http://shitter.privacy2026.st/drfeifei/status/2132898744165392806#m</a>\n</footer>\n</blockquote>\n\n· <p>If video models and diffusion aren't the path to the next level of intelligence, what's actually missing?<br />\n<br />\nThe short answer: world models as the objective, and JEPA-style architectures as the paradigm.<br />\n<br />\nFirst, why world models?<br />\n<br />\nLLMs have pushed intelligence in language space remarkably far. But language is an extremely low-bandwidth, secondhand compression of reality. You can describe \"pouring water into a tilted glass\" in six words, yet those words carry none of the underlying gravity, friction, rigid-body dynamics, or continuous spatial constraints.<br />\n<br />\nReal intelligence isn't just completing text or hallucinating plausible frames. It's running counterfactual rollouts before you act: if I apply this intervention, what happens next? Does it hold, slip, or shatter?<br />\n<br />\nThat is what a world model is—an internal causal simulator mapping current state and action to future state. Without one, AI stays trapped in statistical association over past distributions. Drop it into continuous, open-ended physical reality where trial-and-error is expensive, and it is still effectively blind.<br />\n<br />\nSecond, why JEPA?<br />\n<br />\nIf the goal is predicting the future, why not just predict the next video frame? It comes down to the choice of prediction space.<br />\n<br />\nThe physical world is saturated with unpredictable, high-entropy details: leaves rustling in the wind, ripples on water, irrelevant background textures. From an information-theoretic standpoint, they have massive entropy and almost zero causal value. Yet any pixel-space generative model is forced to account for every single pixel—burning the vast majority of its compute and capacity modeling stochastic appearance instead of dynamics.<br />\n<br />\nThe shift behind JEPA (Joint Embedding Predictive Architecture) is fundamentally one of restraint: drop the pixel decoder, map observations into an abstract embedding space, and predict the future in latent space.<br />\n<br />\nThis taps into a basic truth that the generative boom obscured: understanding isn't about preserving everything—it's about knowing what to throw away.<br />\n<br />\nJEPA lets a model legitimately discard unpredictable high-frequency noise and keep only what is temporally persistent, causal, and actionable: object states, momentum, occlusion, and action-conditioned transitions. You don't need to ray-trace water droplets in your head to know a tipped glass will spill. Only when you free compute from reconstructing surface appearance can a model start approximating actual physical laws.<br />\n<br />\nTo be clear, JEPA is nowhere near a solved recipe. Once you drop pixel reconstruction as a dense supervisory signal, you inherit some of the hardest open problems in representation learning: avoiding representation collapse without brittle heuristics, keeping passive video pretraining from learning lazy shortcut features, and figuring out how to measure latent-space scaling laws when you no longer have intuitive perceptual checks or perplexity.<br />\n<br />\nEven so, the direction is hard to argue against.<br />\n<br />\nWorld models define what intelligence actually needs—an internal engine for causal simulation and planning. JEPA-like paradigms point to how to get there under finite compute.<br />\n<br />\nLeave rendering to renderers. Leave understanding to representations. Intelligence was never a high-FPS camera; it is a disciplined system for compression and rollout.</p>\n\n· <p>The ~3 papers you need to read to understand how JEPA got solved this week, all co-authored by <a href=\"http://shitter.privacy2026.st/ylecun\" title=\"Yann LeCun\">@ylecun</a> himself, all used by <a href=\"http://shitter.privacy2026.st/DavidSunok47\" title=\"Junhan Sun\">@DavidSunok47</a> in their latest public papers:<br />\n<br />\n- LeJEPA and the SIGReg anti-collapse regularizer: <a href=\"https://arxiv.org/abs/2511.08544\">arxiv.org/abs/2511.08544</a> a.k.a solving the dimensional collapse in JEPAs. The loss is so stable that it works out of the box on any architecture type (transformer or not) and at any scale! For example, Fig. 12 shows a very small model (4M parameters) trained only on a few thousand images beating the SOTA image encoders pretrained on billions of images<br />\n<br />\n- LeWorldModel: <a href=\"https://arxiv.org/abs/2603.19312\">arxiv.org/abs/2603.19312</a> a.k.a using SIGReg to train a JEPA to do world modeling, and test-time planning, all from pixels, end-to-end. The recipe enabled *again* a very small encoder trained on a single GPU to solve complicated tasks via planning, e.g. picking up a cube, moving an object, ...<br />\n<br />\n- Platonic Reasoning and bringing JEPAs to LLM land: <a href=\"https://arxiv.org/abs/2610.39302\">arxiv.org/abs/2610.39302</a> and <a href=\"https://arxiv.org/abs/2611.41696\">arxiv.org/abs/2611.41696</a> a.k.a. solving multimodal AI from unimodal JEPAs. SIGReg-based JEPAs trained on different modalities suddenly produce embeddings that are only one rotation away from each other. As a result, a SIGReg-based JEPA on text with only 109M parameters was able to outperform the latest LLMs of up to 284B parameters in terms of alignment and retrieval. Your language model can now reason about images and videos, even though it only ever learned to read text<br />\n<br />\nHundreds of other papers paved the way for this, of course—turns out you didn't need a $10B cluster, just a good regularizer. (You can ship your now-unused GPUs to our team for \"verification.\")</p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://arxiv.org/abs/2511.08544\">\n<img src=\"https://pbs.twimg.com/card_img/2129733758639325185/vWxJ8bnJ?format=jpg&amp;name=420x420_2\" />\n<br />\n<b>LeJEPA: Provable and Scalable Self-Supervised Learning Without the...</b>\n</a>\n<p>Learning manipulable representations of the world and its dynamics is central to AI. Joint-Embedding Predictive Architectures (JEPAs) offer a promising blueprint, but lack of practical guidance...</p>\n<small><a href=\"https://arxiv.org/abs/2511.08544\">arxiv.org</a></small>\n\n· <p>We're releasing Hydra 1 Flash, an open-weight research model trained with asynchronous multi-agent reinforcement learning (RL).<br />\n<br />\nIt generalizes to legal research without further training, ranking #1 among open-weight models on Legal Research Bench v2.<br />\n<br />\n<a href=\"https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research\">perplexity.ai/hub/blog/hydra…</a></p>\n<a href=\"http://shitter.privacy2026.st/perplexity_ai/status/2133248476440117552#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2133248439182077952/img/oZxPNPj2zHGGnlLQ.jpg\" />\n</a>\n\n· <p>The tools we have at our disposal now can only make research and scholarly work more impactful. <br />\nAI helps us access and disseminate knowledge, it helps us answer questions and solve problems. <br />\nBut the most interesting and impactful aspect of research is to figure out what questions to ask and what problems to solve.</p>\n\n· <p>With all that has happened in research and technology over the last year, I do think that academia is one of the most meaningful careers to pursue right now.</p>\n\n· <p>If you want to understand what JEPA is, start with Yann LeCun's original paper for his exact vision: <a href=\"https://openreview.net/pdf?id=BZ5a1r-kVsf\">openreview.net/pdf?id=BZ5a1r…</a><br />\n<br />\nThe attached chart may help you a bit with how representation learning approaches have evolved, as it is the most important component of JEPA and latent world models.<br />\n<br />\nThese are the milestones I know and understand. Feel free to point out other amazing works.</p>\n<img src=\"https://pbs.twimg.com/media/HZoUo4fbkAAXO3E.png\" />\n\n· <p>Thank you, Nima, for a great take on what is hard in robotics (remember Moravec's paradox?) All of you  who believe that  frontier LLMs will solve robotics imminently, would you be willing to take a bet on these? Anyone willing to assert that these will all be solved by end of 2027? The rules are that a single pair of \"hands\" have to be used across all tasks, each task should permit generalization across objects, and should take no more than 2x the time a human would take. Consider a simpler task \"Pick Anything\". It is likely we  have the best general model for this, but I am sure a 5 year old kid would beat it. <a href=\"https://www.youtube.com/watch?v=uIWHfDBo_BM\">youtube.com/watch?v=uIWHfDBo…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://www.youtube.com/watch?v=uIWHfDBo_BM\">\n<img src=\"https://pbs.twimg.com/card_img/2131586565872762880/d54GF8d9?format=jpg&amp;name=800x419\" />\n<br />\n<b>Pick Anything with a multi-finger robot hand</b>\n</a>\n<p>Robots that learn should generalize. Locomotion should show general...</p>\n<small><a href=\"https://www.youtube.com/watch?v=uIWHfDBo_BM\">youtube.com</a></small>\n\n<hr />\n<blockquote>\n<b>Nima Fazeli (@NimaFazeli7)</b>\n<p>\n<p>No robot today reliably shuffles a deck of cards, fastens a small button, changes a diaper, or finely dices an onion.<br />\n<br />\nWhich one falls first?</p>\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.privacy2026.st/NimaFazeli7/status/2132847397407789525#m\">http://shitter.privacy2026.st/NimaFazeli7/status/2132847397407789525#m</a>\n</footer>\n</blockquote>",
+          "source": "Twitter @ylecun"
+        }
+      ]
+    },
+    {
+      "id": "newsletter",
+      "name": "Newsletter 精选",
+      "items": [
+        {
+          "source": "The Rundown AI",
+          "title": "Google gives music its own Nano Banana",
+          "summary": "PLUS: Turn a client email into a quote calculator with AI",
+          "url": "https://therundownai.beehiiv.com/p/google-gives-music-its-own-nano-banana",
+          "time": "19:00",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "科技媒体",
+      "items": [
+        {
+          "source": "The Verge AI",
+          "title": "You can talk to Muse on Meta’s AI smart glasses now",
+          "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+          "time": "02:30",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Google scraps plan to force schools to allow AI summaries to use search",
+          "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have [&#8230;]",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+          "time": "02:20",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "OpenAI thinks AI agents need to get simpler",
+          "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+          "time": "00:33",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Photoshop and Lightroom will let you disable generative AI",
+          "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency [&#8230;]",
+          "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+          "time": "23:45",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+          "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "time": "21:13",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+          "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+          "time": "21:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "AI shopping is glitchy, messy, and maybe great for business",
+          "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as [&#8230;]",
+          "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+          "time": "20:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "MIT Technology Review - AI",
+          "title": "Bots have taken over the internet. The data confirms it",
+          "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s&#8230;",
+          "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+          "time": "22:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "MIT Technology Review - AI",
+          "title": "Modernizing enterprise infrastructure for AI",
+          "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
+          "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+          "time": "21:30",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "MIT Technology Review - AI",
+          "title": "Making data security an advantage in the AI era",
+          "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.&#8230;",
+          "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+          "time": "21:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "time": "08:21",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Google launches Titanium, its first dedicated frontier cyber model",
+          "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "time": "06:01",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "State AGs say they don’t need new laws to rein in frontier AI",
+          "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "time": "04:48",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+          "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "time": "04:40",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Muse arrives on Meta AI glasses in the US",
+          "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+          "time": "04:38",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+          "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+          "time": "03:13",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+          "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+          "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+          "time": "02:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+          "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+          "time": "01:39",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+          "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+          "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+          "time": "23:54",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+          "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+          "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+          "time": "23:34",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+          "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+          "time": "22:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+          "summary": "The Muse app will be available only on iOS in India at launch.",
+          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+          "time": "11:42",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "investment",
+      "name": "投资视角",
+      "items": [
+        {
+          "source": "CB Insights - AI",
+          "title": "Fintech 100",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/top-fintech-startups-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Fintech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/fintech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Insurtech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/insurtech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "name": "社区论坛",
+      "items": [
+        {
+          "source": "Hugging Face",
+          "title": "Hugging Face Memo Series",
+          "summary": "",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "time": "20:20",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    }
+  ]
+}
