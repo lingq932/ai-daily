@@ -1,0 +1,464 @@
+{
+  "date": "2026-12-18",
+  "timeRange": "2026-12-17 09:00 ~ 2026-12-18 09:00",
+  "sections": [
+    {
+      "id": "products",
+      "name": "新产品发布",
+      "items": [
+        {
+          "source": "Product Hunt",
+          "title": "Metergraph Fine Tuned Models",
+          "summary": "Fine-tune open-weight models on your production traces Discussion | Link",
+          "url": "https://www.producthunt.com/products/metergraph",
+          "time": "09:31",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Hermes Mobile",
+          "summary": "The official Hermes Agent app for iOS and Android Discussion | Link",
+          "url": "https://www.producthunt.com/products/hermes-4",
+          "time": "10:43",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Gemini Live 1 & Gemini Live Duplex 1",
+          "summary": "Real-time AI that sees, listens and speaks simultaneously Discussion | Link",
+          "url": "https://www.producthunt.com/products/google",
+          "time": "15:15",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Search Everything by Context.dev",
+          "summary": "One API for web, papers, news, people, and companies Discussion | Link",
+          "url": "https://www.producthunt.com/products/context-dev",
+          "time": "13:10",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Google Maps Driving Simulator",
+          "summary": "Drive cars and trains anywhere on Earth in your browser Discussion | Link",
+          "url": "https://www.producthunt.com/products/google-maps-driving-simulator",
+          "time": "09:04",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "github_trending",
+      "name": "GitHub 热榜",
+      "items": [
+        {
+          "source": "GitHub Trending",
+          "title": "openai/plugins",
+          "summary": "OpenAI Plugins",
+          "url": "https://github.com/openai/plugins",
+          "time": "1,248 stars today",
+          "language": "JavaScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "mattpocock/skills",
+          "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+          "url": "https://github.com/mattpocock/skills",
+          "time": "1,347 stars today",
+          "language": "Shell",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "shanraisshan/claude-code-best-practice",
+          "summary": "from vibe coding to agentic engineering - practice makes claude perfect",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "time": "1,265 stars today",
+          "language": "HTML",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "google-gemini/gemini-skills",
+          "summary": "Skills for the Gemini API, SDK and model/agent interactions",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "time": "265 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "danieldaeschle/rusty-teams",
+          "summary": "A fast, native Microsoft Teams chat client.",
+          "url": "https://github.com/danieldaeschle/rusty-teams",
+          "time": "670 stars today",
+          "language": "Rust",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "gofiber/fiber",
+          "summary": "⚡️ Express inspired web framework written in Go",
+          "url": "https://github.com/gofiber/fiber",
+          "time": "385 stars today",
+          "language": "Go",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "commaai/openpilot",
+          "summary": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+          "url": "https://github.com/commaai/openpilot",
+          "time": "218 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "aquasecurity/trivy",
+          "summary": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+          "url": "https://github.com/aquasecurity/trivy",
+          "time": "369 stars today",
+          "language": "Go",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "Zaneris/passenger",
+          "summary": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+          "url": "https://github.com/Zaneris/passenger",
+          "time": "386 stars today",
+          "language": "C#",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "BitterSecurity/Decepticon",
+          "summary": "Autonomous Hacking Agent for Red Team",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "time": "1,419 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "obra/superpowers",
+          "summary": "An agentic skills framework & software development methodology that works.",
+          "url": "https://github.com/obra/superpowers",
+          "time": "571 stars today",
+          "language": "Shell",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "twitter",
+      "name": "Twitter/X 动态",
+      "items": [
+        {
+          "title": "@AnthropicAI",
+          "url": "https://twitter.com/AnthropicAI",
+          "summary": "· <p>Listen to our Inside Anthropic podcast episode about Claude Conjectures:<br />\n<br />\n<a href=\"https://www.anthropic.com/podcast/the-latest-from-our-biology-team\">anthropic.com/podcast/the-la…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://www.anthropic.com/podcast/the-latest-from-our-biology-team\">\n<img src=\"https://pbs.twimg.com/card_img/2133611556663648256/nL7FSssW?format=jpg&amp;name=800x419\" />\n<br />\n<b>Inside Anthropic \\ Episode 3</b>\n</a>\n<p>Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement.</p>\n<small><a href=\"https://www.anthropic.com/podcast/the-latest-from-our-biology-team\">anthropic.com</a></small>\n\n· <p>Our scientists have been impressed with the sheer quality of the conjectures: one remarked they’d be lucky to come up with a handful of similarly good ideas in a year.<br />\n<br />\nWe look forward to working with scientists around the world to see what this first set of conjectures yields.</p>\n\n· <p>Not only that, but eligible academic and nonprofit researchers can apply for $120,000 in grants and $100,000 in Claude credits to support research on the conjectures. We’ll make more funding available as each project progresses and as data is shared publicly.</p>\n\n· <p>But we can’t test this many ideas alone. We’re sharing these conjectures openly with the scientific community for anyone to pursue.<br />\n<br />\nSee the catalog: <a href=\"https://conjectures.claude.com/\">conjectures.claude.com/</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://conjectures.claude.com/\">\n<img src=\"https://pbs.twimg.com/card_img/2133604979013283840/0jnRtIYl?format=jpg&amp;name=800x419\" />\n<br />\n<b>Claude Conjectures</b>\n</a>\n<p>Claude Conjectures is an open catalog of candidate discoveries in biology, made by Anthropic’s molecular biology team and teams of Claude agents searching public scientific data.</p>\n<small><a href=\"https://conjectures.claude.com/\">conjectures.claude.com</a></small>\n\n· <p>We’ve begun testing some of these conjectures in our own lab—for example, one on a new family of enzymes that cut DNA, and one on possible “self-splicing” proteins in animals.<br />\n<br />\nRead more in our technical paper: <a href=\"https://anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena\">anthropic.com/document/scali…</a></p>\n\n· <p>Still others might reveal remarkable aspects of the natural world. For instance, sharks are known for their sense of smell. Claude stumbled across a set of overlooked genes that are expressed in sharks’ noses—it’s possible it has uncovered a new family of smell receptors.</p>\n<img src=\"https://pbs.twimg.com/media/HZwWkXiWEAAl9m5.png\" />\n\n· <p>Others have potential in medicine. One suggests that some bacteria can naturally edit DNA using an approach similar to base-editing, a human-made method currently in clinical trials. If true, it could be a starting point for new gene editing tools.</p>\n\n· <p>For example, some of the conjectures are about new exceptions to the rule of DNA being written in four letters (AGCT) and read three letters at a time. Claude may have found viruses that use new DNA letters and codes that are read 4, 8, or even 16 letters at a time.</p>\n\n· <p>Claude’s conjectures are supported by strong evidence—from raw DNA data and the scientific literature—but aren’t confirmed by experiment. Some won’t hold up (and some may already be being studied). But many would be important if confirmed.<br />\n<br />\nRead more: <a href=\"https://www.anthropic.com/conjectures\">anthropic.com/conjectures</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://www.anthropic.com/conjectures\">\n<img src=\"https://pbs.twimg.com/card_img/2133616937540464640/CLujXs9c?format=jpg&amp;name=800x419\" />\n<br />\n<b>Introducing Claude Conjectures</b>\n</a>\n<p>An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.</p>\n<small><a href=\"https://www.anthropic.com/conjectures\">anthropic.com</a></small>\n\n· <p>We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology.<br />\n<br />\nWe’re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them.<br />\n<br />\n<a href=\"https://www.anthropic.com/conjectures\">anthropic.com/conjectures</a></p>\n<a href=\"http://shitter.privacy2026.st/AnthropicAI/status/2133613460378243115#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg\" />\n</a>",
+          "source": "Twitter @AnthropicAI"
+        },
+        {
+          "title": "@AIatMeta",
+          "url": "https://twitter.com/AIatMeta",
+          "summary": "<p>Muse Realtime Voice, the speech-to-speech system that powers voice in <a href=\"http://shitter.privacy2026.st/Muse\" title=\"Muse\">@Muse</a>, is now available to developers via the Meta Model API.<br />\n<br />\nIt pairs a conversational voice model with a reasoning and agentic text backend. When a request needs tools or more intelligence, it delegates the work to a Muse model or your own agent, and keeps the conversation going while the task runs in the background.<br />\n<br />\nCompared with other realtime voice models, Muse Realtime Voice delivers top-tier performance on agentic voice tasks at a much lower cost.<br />\n<br />\nLearn more on our research blog: <a href=\"https://research.meta.ai/blog/muse-realtime-voice\">research.meta.ai/blog/muse-r…</a></p>\n<img src=\"https://pbs.twimg.com/media/HZwoJrLXwAAajaw.jpg\" />\n\n<video loop=\"loop\" poster=\"https://pbs.twimg.com/tweet_video_thumb/HZwoLHoWcAASIB3.jpg\">\n  <source src=\"https://video.twimg.com/tweet_video/HZwoLHoWcAASIB3.mp4\" type=\"video/mp4\" /></video>",
+          "source": "Twitter @AIatMeta"
+        },
+        {
+          "title": "@MiniMax_AI",
+          "url": "https://twitter.com/MiniMax_AI",
+          "summary": "<p>MiniMax M4 and M4 Highspeed are now available on U.S. infrastructure through our partners.<br />\n<br />\nSame models. More control over where you run them.<br />\n<br />\nPay-as-you-go pricing per 1M tokens<br />\n<br />\nM4<br />\n$1.20 input · $4.65 output · $0.075 cache read<br />\n<br />\nM4 Highspeed (~2–3× faster output generation)<br />\n$2.40 input · $9.30 output · $0.15 cache read<br />\n<br />\n→ <a href=\"http://api-us.minimax.io\">api-us.minimax.io</a></p>\n<img src=\"https://pbs.twimg.com/media/HZujwN-bUAABFtc.jpg\" />",
+          "source": "Twitter @MiniMax_AI"
+        }
+      ]
+    },
+    {
+      "id": "newsletter",
+      "name": "Newsletter 精选",
+      "items": [
+        {
+          "source": "The Rundown AI",
+          "title": "Four states sue AI labs over safety risks",
+          "summary": "PLUS: Get ChatGPT to write emails that sound like you",
+          "url": "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks",
+          "time": "19:00",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "科技媒体",
+      "items": [
+        {
+          "source": "The Verge AI",
+          "title": "Congress found a guy they’re madder at than Jensen Huang",
+          "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, [&#8230;]",
+          "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+          "time": "05:56",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+          "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "time": "02:53",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "You can use Claude to dictate text in other apps and websites now",
+          "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+          "time": "02:12",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+          "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all [&#8230;]",
+          "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+          "time": "23:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+          "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically [&#8230;]",
+          "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+          "time": "21:30",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "MIT Technology Review - AI",
+          "title": "These 10 charts show what changed in AI in 2026",
+          "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;",
+          "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+          "time": "17:40",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+          "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+          "time": "06:16",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Mercor acknowledges customers paused projects after security incident",
+          "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+          "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+          "time": "04:58",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+          "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+          "time": "04:52",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+          "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "time": "03:55",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Small pipes could be a big business—if Autofac can automate it",
+          "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries [&#8230;]",
+          "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+          "time": "03:30",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Mistral takes aim at China’s open AI dominance with two new models",
+          "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "time": "02:29",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Lovable now lets you vibe-code native iOS and Android apps",
+          "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+          "time": "02:09",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Meta’s Muse wants to be the voice of your app",
+          "summary": "The same model powering Muse's voice interactions is now available to developers.",
+          "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+          "time": "02:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Claude will now let you trigger tasks and write emails by voice",
+          "summary": "Claude can also now live translate a conversation with another person",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+          "time": "02:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+          "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+          "time": "01:42",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+          "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+          "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+          "time": "01:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+          "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+          "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+          "time": "23:21",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+          "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+          "time": "22:30",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "How Higgsfield built a fast-growing business around AI video",
+          "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+          "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+          "time": "12:53",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+          "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "time": "09:09",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "investment",
+      "name": "投资视角",
+      "items": [
+        {
+          "source": "CB Insights - AI",
+          "title": "Fintech 100",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/top-fintech-startups-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Fintech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/fintech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Insurtech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/insurtech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "name": "社区论坛",
+      "items": [
+        {
+          "source": "Hugging Face",
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "summary": "",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "time": "03:24",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Hugging Face",
+          "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "summary": "",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "time": "01:52",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    }
+  ]
+}
