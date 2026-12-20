@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-20",
+  "timeRange": "2026-12-19 09:00 ~ 2026-12-20 09:00",
+  "sections": [
+    {
+      "id": "products",
+      "name": "新产品发布",
+      "items": [
+        {
+          "source": "HN Show",
+          "title": "Show HN: Rattle-Mac – Run Anthropic's Rattle on macOS Apple Silicon in 1.1s",
+          "summary": "Article URL: https://github.com/saadfikri/rattle-mac Comments URL: https://news.ycombinator.com/item?id=50972067 Points: 3 # Comments: 0",
+          "url": "https://github.com/saadfikri/rattle-mac",
+          "time": "08:38",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Lsbmt – Mining Transformer weights from a public pool of random numbers",
+          "summary": "Article URL: https://github.com/aLexzzz430/lsbmt-miner Comments URL: https://news.ycombinator.com/item?id=50971943 Points: 1 # Comments: 0",
+          "url": "https://github.com/aLexzzz430/lsbmt-miner",
+          "time": "08:22",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Google Drive Semantic Search with Spring Boot and Pgvector",
+          "summary": "Article URL: https://github.com/kingofalldevs/Google-Drive-Semantic Comments URL: https://news.ycombinator.com/item?id=50971914 Points: 2 # Comments: 0",
+          "url": "https://github.com/kingofalldevs/Google-Drive-Semantic",
+          "time": "08:17",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Agent Harness for Mobile App Back Ends, Open Source",
+          "summary": "Hi HN!Coding agents already have a harness. I believe consumer AI apps are heading for a similar shape (Muse, Instinct, Grokbot, whatever the next one is), but they can't borrow a coding harness. They have different priorities, so I think mobile consumer apps need their own agents and harnesses.So this is a harness for building agents and AI features for mobile apps.This is a v1, so any feedback and recommendations are welcome. Please give it a go if you're building mobile apps and tell me what ...",
+          "url": "https://github.com/odtboun/app-harness",
+          "time": "08:07",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: I asked 8 LLMs to draw the world one coordinate at a time",
+          "summary": "Article URL: https://douwe.com/projects/llm_mapping Comments URL: https://news.ycombinator.com/item?id=50971709 Points: 1 # Comments: 0",
+          "url": "https://douwe.com/projects/llm_mapping",
+          "time": "07:54",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: MerlonWAF – Self Hosted, AI Assisted WAF",
+          "summary": "Article URL: https://merlonwaf.com/ Comments URL: https://news.ycombinator.com/item?id=50971612 Points: 2 # Comments: 0",
+          "url": "https://merlonwaf.com/",
+          "time": "07:43",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Cargo-Antt – Verify Safe Rust with Aeneas and Anthropic's AnTT",
+          "summary": "Article URL: https://github.com/GavinRay97/cargo-antt Comments URL: https://news.ycombinator.com/item?id=50971567 Points: 3 # Comments: 0",
+          "url": "https://github.com/GavinRay97/cargo-antt",
+          "time": "07:39",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "github_trending",
+      "name": "GitHub 热榜",
+      "items": [
+        {
+          "source": "GitHub Trending",
+          "title": "google/GNM",
+          "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+          "url": "https://github.com/google/GNM",
+          "time": "351 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "Leonxlnx/cinetic",
+          "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "time": "1,319 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "sickn33/agentic-awesome-skills",
+          "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "time": "91 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "HiveForensics-AI/knolo-core",
+          "summary": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+          "url": "https://github.com/HiveForensics-AI/knolo-core",
+          "time": "21 stars today",
+          "language": "JavaScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "mattpocock/skills",
+          "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+          "url": "https://github.com/mattpocock/skills",
+          "time": "1,170 stars today",
+          "language": "Shell",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "commaai/openpilot",
+          "summary": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+          "url": "https://github.com/commaai/openpilot",
+          "time": "382 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "fastrepl/anarlog",
+          "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+          "url": "https://github.com/fastrepl/anarlog",
+          "time": "595 stars today",
+          "language": "Rust",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "NVIDIA/physicsnemo",
+          "summary": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+          "url": "https://github.com/NVIDIA/physicsnemo",
+          "time": "304 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "antirez/ds4",
+          "summary": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+          "url": "https://github.com/antirez/ds4",
+          "time": "77 stars today",
+          "language": "C",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "0x4m4/hexstrike-ai",
+          "summary": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+          "url": "https://github.com/0x4m4/hexstrike-ai",
+          "time": "299 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "seemoo-lab/openhaystack",
+          "summary": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+          "url": "https://github.com/seemoo-lab/openhaystack",
+          "time": "128 stars today",
+          "language": "Swift",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "immich-app/immich",
+          "summary": "High performance self-hosted photo and video management solution.",
+          "url": "https://github.com/immich-app/immich",
+          "time": "165 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "google-gemini/gemini-skills",
+          "summary": "Skills for the Gemini API, SDK and model/agent interactions",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "time": "464 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "HKUDS/Vibe-Trading",
+          "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "time": "78 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "twitter",
+      "name": "Twitter/X 动态",
+      "items": [
+        {
+          "title": "@sama",
+          "url": "https://twitter.com/sama",
+          "summary": "<p>Skydive for Windows.<br />\n<br />\nAnd some access for Plus users over the holidays!</p>\n<hr />\n<blockquote>\n<b>ChatGPT (@ChatGPT)</b>\n<p>\n<p>Skydive into the ChatGPT desktop app for Windows.<br />\n<br />\nAnd a little holiday treat rolling out today: Plus and Business Standard users on both Windows and Mac can take Skydive for a spin for up to an hour a week, free (usage included!), until January 2.</p>\n<a href=\"http://shitter.privacy2026.st/ChatGPT/status/2134029835479499198#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2134027753586356224/img/Yvv846a7awkUhj6m.jpg\" />\n</a>\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.privacy2026.st/ChatGPT/status/2134029835479499198#m\">http://shitter.privacy2026.st/ChatGPT/status/2134029835479499198#m</a>\n</footer>\n</blockquote>",
+          "source": "Twitter @sama"
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "科技媒体",
+      "items": [
+        {
+          "source": "The Verge AI",
+          "title": "The year AI got better, and the backlash got worse",
+          "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]",
+          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "time": "23:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Of course AI can’t make GTA VI",
+          "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it [&#8230;]",
+          "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "time": "22:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Our favorite Installer things of 2026",
+          "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary [&#8230;]",
+          "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+          "time": "21:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "time": "04:43",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "time": "04:05",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "investment",
+      "name": "投资视角",
+      "items": [
+        {
+          "source": "CB Insights - AI",
+          "title": "Fintech 100",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/top-fintech-startups-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Fintech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/fintech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Insurtech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/insurtech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    }
+  ]
+}
