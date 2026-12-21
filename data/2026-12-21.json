@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-21",
+  "timeRange": "2026-12-20 09:00 ~ 2026-12-21 09:00",
+  "sections": [
+    {
+      "id": "products",
+      "name": "新产品发布",
+      "items": [
+        {
+          "source": "Product Hunt",
+          "title": "Tarry",
+          "summary": "A personal assistant that runs the AI on your own PC Discussion | Link",
+          "url": "https://www.producthunt.com/products/tarry",
+          "time": "14:19",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Pqaudit – Zero-dependency post-quantum readiness auditor (code and TLS)",
+          "summary": "Article URL: https://github.com/techwithshadab/pqaudit Comments URL: https://news.ycombinator.com/item?id=50983784 Points: 1 # Comments: 0",
+          "url": "https://github.com/techwithshadab/pqaudit",
+          "time": "08:56",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: I built an HTML tool that decodes HN comment history",
+          "summary": "Hello HN,This place has been a blessing and a proving ground for my intellect (on most days) for the past ~9 years now, and I've been lurking here since before even signing up. This was the first HN post that I read after a 11-hour internet binge back in 2014, for reference. [0].Anyway, I finally put together a project that I've been ideating for a long time, and it's called \"Hindsight: Everything you've said on Hacker News.\" This tool pulls all your comments, and then builds a prompt that you c...",
+          "url": "https://abixb.github.io/hindsight/",
+          "time": "08:43",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: A low-cost Frame.io replacement, pay-by-use (and the Future of SaaS)",
+          "summary": "Hello Hacker News,I wanted to share my theory on the future of SaaS and share a project I've been working on for the last year. It is a mixture of a hand-coded and a vibe-coded app. I've been looking at how much software has matured in the last decade and realized that it's now possible to charge users exactly by their usage.When software as a service started, it was incredibly hard to measure the storage and the bandwidth that a particular user demands. Yet today, via new services and logs, it'...",
+          "url": "https://news.ycombinator.com/item?id=50983673",
+          "time": "08:43",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "github_trending",
+      "name": "GitHub 热榜",
+      "items": [
+        {
+          "source": "GitHub Trending",
+          "title": "google/GNM",
+          "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+          "url": "https://github.com/google/GNM",
+          "time": "1,240 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "HiveForensics-AI/knolo-core",
+          "summary": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+          "url": "https://github.com/HiveForensics-AI/knolo-core",
+          "time": "327 stars today",
+          "language": "JavaScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "Leonxlnx/cinetic",
+          "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "time": "1,369 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "ag-ui-protocol/ag-ui",
+          "summary": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+          "url": "https://github.com/ag-ui-protocol/ag-ui",
+          "time": "57 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "1jehuang/jcode",
+          "summary": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+          "url": "https://github.com/1jehuang/jcode",
+          "time": "180 stars today",
+          "language": "Rust",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "antirez/ds4",
+          "summary": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+          "url": "https://github.com/antirez/ds4",
+          "time": "202 stars today",
+          "language": "C",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "sickn33/agentic-awesome-skills",
+          "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "time": "613 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "google-research/harness2",
+          "summary": "",
+          "url": "https://github.com/google-research/harness2",
+          "time": "352 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "SnailSploit/Claude-Red",
+          "summary": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+          "url": "https://github.com/SnailSploit/Claude-Red",
+          "time": "188 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "fastrepl/anarlog",
+          "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+          "url": "https://github.com/fastrepl/anarlog",
+          "time": "533 stars today",
+          "language": "Rust",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "immich-app/immich",
+          "summary": "High performance self-hosted photo and video management solution.",
+          "url": "https://github.com/immich-app/immich",
+          "time": "682 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "openhackai/OpenHack",
+          "summary": "The #1 Open Source Pentest Harness",
+          "url": "https://github.com/openhackai/OpenHack",
+          "time": "511 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "debpalash/VoiceStudio",
+          "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+          "url": "https://github.com/debpalash/VoiceStudio",
+          "time": "659 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "twitter",
+      "name": "Twitter/X 动态",
+      "items": [
+        {
+          "title": "@lexfridman",
+          "url": "https://twitter.com/lexfridman",
+          "summary": "<p>Here's my conversation all about Claude, Claude Code, Anthropic, and the future of programming & AI with <a href=\"http://shitter.privacy2026.st/bcherny\" title=\"Boris Cherny\">@bcherny</a> and <a href=\"http://shitter.privacy2026.st/katelyn_lesse\" title=\"Katelyn Lesse\">@katelyn_lesse</a>. Boris leads Claude Code. Katelyn leads Claude platform engineering.<br />\n<br />\nThroughout its history, Anthropic has created several AI systems that transformed the entire industry.<br />\n<br />\nThe online vibes shift (hilariously) on a weekly/daily basis as to what AI model and AI company is <a href=\"http://shitter.privacy2026.st/search?f=tweets&amp;q=%23winning\">#winning</a> at the moment. I'm sure this week's hype will be on something else than last week and the week before, etc. And while it's sometimes fun to track all that, this conversation is more about celebrating the engineers who are designing & building these systems. Boris and Katelyn and many of their colleagues are all world class engineers who deserve to be celebrated.<br />\n<br />\nOf course, I also do many episodes on geopolitical, societal, and philosophical implications of such systems. And I'll continue to do that, including with Dario on Anthropic 😉 But this episode is an ode to engineering and to the people who work hard to try & build solutions in a world full of difficult problems.<br />\n<br />\nThe world runs on engineers, on builders, on people who create cool shit. Thank you for what you do ❤️ LFG 🚀<br />\n<br />\nIt's here on X in full and is up everywhere else (see comment).<br />\n<br />\nTimestamps:<br />\n0:00 - Introduction<br />\n3:18 - Engineering behind Claude & Claude Code<br />\n4:47 - Claude writes 100% of Claude Code<br />\n18:28 - Strategies of working with Claude<br />\n29:15 - 10x to 100x programming productivity gains<br />\n54:52 - Multi-agent AI systems<br />\n1:07:31 - The Bitter Lesson<br />\n1:19:28 - Hiring engineers and advice for young people<br />\n1:25:26 - Claude vs competition<br />\n1:43:13 - AI swarms<br />\n1:52:51 - AI effect on jobs and meaning<br />\n2:03:08 - Harness engineering<br />\n2:23:07 - Nature of intelligence</p>\n<a href=\"http://shitter.privacy2026.st/lexfridman/status/2134763065577017570#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2134749744513650689/img/L69CpNVKgIGquK2d.jpg\" />\n</a>",
+          "source": "Twitter @lexfridman"
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "科技媒体",
+      "items": [
+        {
+          "source": "The Verge AI",
+          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "time": "19:59",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "‘Dune’ director says ‘there’s no AI in the film’",
+          "summary": "\"If it replaces human creativity, then there's a problem.\"",
+          "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+          "time": "05:48",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "US Senate passes new chip export controls",
+          "summary": "The House could take up the bill on Monday.",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "time": "05:05",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+          "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+          "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+          "time": "01:26",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+          "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+          "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+          "time": "00:10",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "investment",
+      "name": "投资视角",
+      "items": [
+        {
+          "source": "CB Insights - AI",
+          "title": "Fintech 100",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/top-fintech-startups-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Fintech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/fintech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Insurtech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/insurtech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    }
+  ]
+}
