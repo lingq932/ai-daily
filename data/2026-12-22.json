@@ -1,0 +1,479 @@
+{
+  "date": "2026-12-22",
+  "timeRange": "2026-12-21 09:00 ~ 2026-12-22 09:00",
+  "sections": [
+    {
+      "id": "products",
+      "name": "新产品发布",
+      "items": [
+        {
+          "source": "Product Hunt",
+          "title": "A1152 Mouse Performance",
+          "summary": "Bring your 20-year-old wired Apple Mouse up to speed Discussion | Link",
+          "url": "https://www.producthunt.com/products/a1152-mouse-performance",
+          "time": "12:19",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Readwise Books",
+          "summary": "Buy, read, and track all your books in one beautiful place Discussion | Link",
+          "url": "https://www.producthunt.com/products/readwise",
+          "time": "10:53",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Suno Spin",
+          "summary": "Slide on any ingredient of your song to reshape it live Discussion | Link",
+          "url": "https://www.producthunt.com/products/suno",
+          "time": "11:57",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Beachcomb – a feed of independent web pages",
+          "summary": "Article URL: https://beachcomb.org/discover Comments URL: https://news.ycombinator.com/item?id=51000061 Points: 3 # Comments: 0",
+          "url": "https://beachcomb.org/discover",
+          "time": "08:51",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+          "summary": "Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 103 # Comments: 22",
+          "url": "https://mesmer.tools/free-tools/tts-generator",
+          "time": "08:48",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "github_trending",
+      "name": "GitHub 热榜",
+      "items": [
+        {
+          "source": "GitHub Trending",
+          "title": "sickn33/agentic-awesome-skills",
+          "summary": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "time": "753 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "Leonxlnx/cinetic",
+          "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "time": "1,926 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "google/GNM",
+          "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+          "url": "https://github.com/google/GNM",
+          "time": "1,839 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "openhackai/OpenHack",
+          "summary": "The #1 Open Source Pentest Harness",
+          "url": "https://github.com/openhackai/OpenHack",
+          "time": "1,134 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "debpalash/VoiceStudio",
+          "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+          "url": "https://github.com/debpalash/VoiceStudio",
+          "time": "1,640 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "fastrepl/anarlog",
+          "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+          "url": "https://github.com/fastrepl/anarlog",
+          "time": "793 stars today",
+          "language": "Rust",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "HKUDS/Vibe-Trading",
+          "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "time": "311 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "NVIDIA/garak",
+          "summary": "the LLM vulnerability scanner",
+          "url": "https://github.com/NVIDIA/garak",
+          "time": "678 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "scenario-labs/skills",
+          "summary": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+          "url": "https://github.com/scenario-labs/skills",
+          "time": "115 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "affaan-m/ECC",
+          "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+          "url": "https://github.com/affaan-m/ECC",
+          "time": "616 stars today",
+          "language": "JavaScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "1jehuang/jcode",
+          "summary": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+          "url": "https://github.com/1jehuang/jcode",
+          "time": "442 stars today",
+          "language": "Rust",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "HuskerMinion/techo5",
+          "summary": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+          "url": "https://github.com/HuskerMinion/techo5",
+          "time": "159 stars today",
+          "language": "Go",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "HiveForensics-AI/knolo-core",
+          "summary": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+          "url": "https://github.com/HiveForensics-AI/knolo-core",
+          "time": "471 stars today",
+          "language": "JavaScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "anomalyco/rune",
+          "summary": "Rune: Native UI framework",
+          "url": "https://github.com/anomalyco/rune",
+          "time": "221 stars today",
+          "language": "Rust",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "deepseek-ai/3FS",
+          "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "time": "396 stars today",
+          "language": "C++",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "ZhuLinsen/daily_stock_analysis",
+          "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+          "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+          "time": "137 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "MengTo/Skills",
+          "summary": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+          "url": "https://github.com/MengTo/Skills",
+          "time": "505 stars today",
+          "language": "HTML",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "twitter",
+      "name": "Twitter/X 动态",
+      "items": [
+        {
+          "title": "@GoogleDeepMind",
+          "url": "https://twitter.com/GoogleDeepMind",
+          "summary": "· <p>When historians look back at this period, I believe 2026 will be seen as the beginning of AI-powered scientific acceleration. <br />\n<br />\nI've shared my reflections on our team's biggest scientific discoveries this year <a href=\"http://shitter.privacy2026.st/GoogleDeepMind\" title=\"Google DeepMind\">@GoogleDeepMind</a>, the path ahead for AI and Science and why it is important to make sure these breakthroughs benefit everyone.<br />\n<br />\nRead here: <br />\n<a href=\"https://shitter.privacy2026.st/pushmeet/status/2135022362072326608\">shitter.privacy2026.st/pushmeet/status/213502…</a></p>\n<hr />\n<blockquote>\n<b>Pushmeet Kohli (@pushmeet)</b>\n<p>\n<hr />\n<b>Article</b><br />\n<a href=\"http://shitter.privacy2026.st/i/article/2135022362072326608\">\n<img src=\"https://pbs.twimg.com/media/HaEfAKrWAAAdyMd.jpg\" />\n<br />\n<b>2026: the Start of the Scientific Acceleration</b>\n</a>\n<p>By Pushmeet Kohli\nVP of Science, Google DeepMind &amp; Chief Scientist, Google Cloud\nDecember 2026\nIn 2026, our teams @GoogleDeepMind predicted the effect of every possible single-letter change in the</p>\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.privacy2026.st/pushmeet/status/2135022362072326608#m\">http://shitter.privacy2026.st/pushmeet/status/2135022362072326608#m</a>\n</footer>\n</blockquote>\n\n· <p>Over 10,000 academic and nonprofit researchers are already using Gemini models in <a href=\"http://shitter.privacy2026.st/antigravity\" title=\"Google Antigravity\">@Antigravity</a> across theory, computation, clinical studies, and more.<br />\n<br />\nFind out more → <a href=\"https://goo.gle/49nTGf2\">goo.gle/49nTGf2</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://goo.gle/49nTGf2\">\n<img src=\"https://pbs.twimg.com/card_img/2132892459277357056/z_fUOdJD?format=jpg&amp;name=800x419\" />\n<br />\n<b>How Gemini 4 is helping scientists accelerate their research</b>\n</a>\n<p>See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.</p>\n<small><a href=\"https://goo.gle/49nTGf2\">blog.google</a></small>\n\n· <p>In the wet lab, we designed and tested 800+ new enzymes - from breaking down toxic plastic additives to taking early steps toward faster carbon-capturing proteins.</p>\n<img src=\"https://pbs.twimg.com/media/HaEY9xlWIAAr3bg.jpg\" />\n\n· <p>Gemini agents sharpened AlphaFold 3 predictions for rare, fast-evolving, and large multi-protein structures - doubling near-experimental accuracy from 5 to 10 challenging CASP17 targets.</p>\n<video loop=\"loop\" poster=\"https://pbs.twimg.com/tweet_video_thumb/HaEY4O8XwAAuJ0e.jpg\">\n  <source src=\"https://video.twimg.com/tweet_video/HaEY4O8XwAAuJ0e.mp4\" type=\"video/mp4\" /></video>\n\n· <p>With Gemini, Stanford physicist and visiting Google DeepMind researcher Prof. Patrick Hayden was able to solve a decades-old quantum physics problem - and formally verified the proof in Lean 4.<br />\n<br />\nWatch more →  <a href=\"https://www.youtube.com/watch?v=gDcIGyv1BKI\">youtube.com/watch?v=gDcIGyv1…</a></p>\n<video loop=\"loop\" poster=\"https://pbs.twimg.com/tweet_video_thumb/HaEYky8XQAAuK6C.jpg\">\n  <source src=\"https://video.twimg.com/tweet_video/HaEYky8XQAAuK6C.mp4\" type=\"video/mp4\" /></video>\n\n· <p>From cancer vaccine research and tracking ocean wildlife to speeding up 9 of the 10 most-cited open-source simulation tools, scientists are using Gemini models in <a href=\"http://shitter.privacy2026.st/antigravity\" title=\"Google Antigravity\">@Antigravity</a> to analyze data, write code, and speed up their work. 🧵</p>\n<video loop=\"loop\" poster=\"https://pbs.twimg.com/tweet_video_thumb/HaEYcipWwAAokRE.jpg\">\n  <source src=\"https://video.twimg.com/tweet_video/HaEYcipWwAAokRE.mp4\" type=\"video/mp4\" /></video>",
+          "source": "Twitter @GoogleDeepMind"
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "科技媒体",
+      "items": [
+        {
+          "source": "The Verge AI",
+          "title": "Nvidia scandal propels Congress to crack down on chip exports",
+          "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "time": "07:05",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "time": "03:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+          "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel&#8217;s show about big ideas and other problems. I&#8217;m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the [&#8230;]",
+          "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+          "time": "23:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Instinct is the first AI agent given access to Amazon listings",
+          "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which [&#8230;]",
+          "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+          "time": "22:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "When we look at AI all we see is ourselves",
+          "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+          "time": "20:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+          "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+          "time": "10:03",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "MIT Technology Review - AI",
+          "title": "Why biologists sense an AI reckoning ahead",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+          "time": "03:26",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "time": "05:55",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "time": "05:35",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "time": "04:14",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "summary": "Pricing will remain the same for both models.",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "time": "03:30",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Another AI employee leaves Google over frontier pacing concerns",
+          "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+          "time": "02:13",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "time": "02:05",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Proton takes on Google Translate with a privacy-focused translation service",
+          "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+          "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+          "time": "01:42",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Earendil releases Pi Roam, an open source agentic operating system",
+          "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "time": "01:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+          "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+          "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+          "time": "00:42",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+          "time": "22:52",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "time": "22:34",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+          "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+          "time": "09:00",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "investment",
+      "name": "投资视角",
+      "items": [
+        {
+          "source": "CB Insights - AI",
+          "title": "Fintech 100",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/top-fintech-startups-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Fintech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/fintech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Insurtech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/insurtech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "name": "社区论坛",
+      "items": [
+        {
+          "source": "Hugging Face",
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "summary": "",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "time": "02:12",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Hugging Face",
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "summary": "",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "time": "01:08",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    }
+  ]
+}
