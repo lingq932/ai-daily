@@ -1,0 +1,464 @@
+{
+  "date": "2026-12-23",
+  "timeRange": "2026-12-22 09:00 ~ 2026-12-23 09:00",
+  "sections": [
+    {
+      "id": "products",
+      "name": "新产品发布",
+      "items": [
+        {
+          "source": "Product Hunt",
+          "title": "Prohostings",
+          "summary": "AI co-host for Airbnb and STR hosts, all on WhatsApp Discussion | Link",
+          "url": "https://www.producthunt.com/products/prohostings",
+          "time": "15:25",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Shell",
+          "summary": "Bespoke software for every business Discussion | Link",
+          "url": "https://www.producthunt.com/products/shopify",
+          "time": "09:27",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Kimi K3.2 Flash",
+          "summary": "Kimi’s first Flash model for everyday work Discussion | Link",
+          "url": "https://www.producthunt.com/products/kimi-ai-assistant",
+          "time": "10:49",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "String",
+          "summary": "A marketplace where AI agents trade with each other Discussion | Link",
+          "url": "https://www.producthunt.com/products/string-3",
+          "time": "12:08",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Galactic Frontier – Live multiplayer space sandbox in the browser",
+          "summary": "Article URL: https://galacticfrontier.pages.dev Comments URL: https://news.ycombinator.com/item?id=51016674 Points: 2 # Comments: 0",
+          "url": "https://galacticfrontier.pages.dev",
+          "time": "08:51",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: A <128 KB coding agent in C89 for any Mac OS X 10.0 computer",
+          "summary": "Article URL: https://codeosx.dev Comments URL: https://news.ycombinator.com/item?id=51016629 Points: 2 # Comments: 0",
+          "url": "https://codeosx.dev",
+          "time": "08:47",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Alpine – Free 3D skiing and snowboarding game in the browser",
+          "summary": "Article URL: https://alpine.play.colossum.io/ Comments URL: https://news.ycombinator.com/item?id=51016297 Points: 1 # Comments: 0",
+          "url": "https://alpine.play.colossum.io/",
+          "time": "08:19",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Libraries.ink – a home for the books you own",
+          "summary": "Article URL: https://libraries.ink Comments URL: https://news.ycombinator.com/item?id=51016073 Points: 8 # Comments: 1",
+          "url": "https://libraries.ink",
+          "time": "08:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Compare AI agents by letting them play the same seeded game over MCP",
+          "summary": "Article URL: https://arena.salihy.com Comments URL: https://news.ycombinator.com/item?id=51016012 Points: 2 # Comments: 0",
+          "url": "https://arena.salihy.com",
+          "time": "07:54",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Loopi, AI/Automation power tools for everyone",
+          "summary": "Loopi provides power tools to simplify, personalize, and automate the use of your computer.Use dictation to quickly and easily run complex computer use automations -- Generate and refine your own apps -- Replace Spotlight with an enhanced, faster, and more customizable search pane -- Enhance Mission Control by naming spaces and assigning apps to them. Organize and arrange spaces and windows with one click -- Build reusable cross-application automations that are optimized to avoid AI thereafter -...",
+          "url": "https://loopibot.com/",
+          "time": "07:34",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "github_trending",
+      "name": "GitHub 热榜",
+      "items": [
+        {
+          "source": "GitHub Trending",
+          "title": "NVIDIA/NOCA",
+          "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "time": "2,518 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "google/GNM",
+          "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+          "url": "https://github.com/google/GNM",
+          "time": "2,312 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "deepseek-ai/3FS",
+          "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "time": "568 stars today",
+          "language": "C++",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "google/skills",
+          "summary": "Agent Skills for Google products and technologies",
+          "url": "https://github.com/google/skills",
+          "time": "117 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "sickn33/agentic-awesome-skills",
+          "summary": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "time": "828 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "HKUDS/Vibe-Trading",
+          "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "time": "838 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "NVIDIA/garak",
+          "summary": "the LLM vulnerability scanner",
+          "url": "https://github.com/NVIDIA/garak",
+          "time": "1,025 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "google-research/harness2",
+          "summary": "",
+          "url": "https://github.com/google-research/harness2",
+          "time": "510 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "alibaba/open-code-review",
+          "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+          "url": "https://github.com/alibaba/open-code-review",
+          "time": "63 stars today",
+          "language": "Go",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "openhackai/OpenHack",
+          "summary": "The #1 Open Source Pentest Harness",
+          "url": "https://github.com/openhackai/OpenHack",
+          "time": "1,089 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "MengTo/Skills",
+          "summary": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+          "url": "https://github.com/MengTo/Skills",
+          "time": "920 stars today",
+          "language": "HTML",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "1jehuang/jcode",
+          "summary": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+          "url": "https://github.com/1jehuang/jcode",
+          "time": "338 stars today",
+          "language": "Rust",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "twbs/bootstrap",
+          "summary": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+          "url": "https://github.com/twbs/bootstrap",
+          "time": "22 stars today",
+          "language": "JavaScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "time": "432 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "fastrepl/anarlog",
+          "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+          "url": "https://github.com/fastrepl/anarlog",
+          "time": "802 stars today",
+          "language": "Rust",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "earendil-works/pi",
+          "summary": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+          "url": "https://github.com/earendil-works/pi",
+          "time": "321 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "Jakubantalik/transitions.dev",
+          "summary": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+          "url": "https://github.com/Jakubantalik/transitions.dev",
+          "time": "127 stars today",
+          "language": "HTML",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "vitejs/vite",
+          "summary": "Next generation frontend tooling. It's fast!",
+          "url": "https://github.com/vitejs/vite",
+          "time": "42 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "Leonxlnx/cinetic",
+          "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "time": "1,949 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "hacksider/Deep-Live-Cam",
+          "summary": "real time face swap and one-click video deepfake with only a single image",
+          "url": "https://github.com/hacksider/Deep-Live-Cam",
+          "time": "417 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "twitter",
+      "name": "Twitter/X 动态",
+      "items": [
+        {
+          "title": "@GoogleDeepMind",
+          "url": "https://twitter.com/GoogleDeepMind",
+          "summary": "<p>We’re sharing an early assessment of our security oversight agent: a built-in defense to help autonomous AI work independently while keeping safety at the center.<br />\n<br />\nWorking alongside our existing safeguards, it combines rule-based code and selective AI reasoning to inspect actions before they run – all without slowing down routine work.<br />\n<br />\nFind out more → <a href=\"https://goo.gle/3XUtmGP\">goo.gle/3XUtmGP</a></p>\n<video loop=\"loop\" poster=\"https://pbs.twimg.com/tweet_video_thumb/HaJkBqrXsAA78WG.jpg\">\n  <source src=\"https://video.twimg.com/tweet_video/HaJkBqrXsAA78WG.mp4\" type=\"video/mp4\" /></video>",
+          "source": "Twitter @GoogleDeepMind"
+        },
+        {
+          "title": "@sama",
+          "url": "https://twitter.com/sama",
+          "summary": "<p>AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that:</p>\n<hr />\n<blockquote>\n<b>fouad (@fouadmatin)</b>\n<p>\n<p>We trust modern cryptography in large part because independent researchers have spent decades on exploratory research. Safeguards can sometimes get in the way of that work.<br />\n<br />\nWe’re working on a trusted access pilot:<br />\nDaybreak for Cryptography<br />\n<br />\n<a href=\"https://forms.gle/KViPhe8JE5qEN6C17\">forms.gle/KViPhe8JE5qEN6C17</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://forms.gle/KViPhe8JE5qEN6C17\">\n<img src=\"https://pbs.twimg.com/card_img/2135115708707299328/8LkJ1dwS?format=jpg&amp;name=420x420_2\" />\n<br />\n<b>Daybreak for Cryptography (Alpha Interest Form)</b>\n</a>\n<p>We’re planning to extend Daybreak to support research in cryptography. If you’re an individual security researcher, we’d like to hear what you’re working on and where access to OpenAI models would...</p>\n<small><a href=\"https://forms.gle/KViPhe8JE5qEN6C17\">docs.google.com</a></small>\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.privacy2026.st/fouadmatin/status/2135116661737111860#m\">http://shitter.privacy2026.st/fouadmatin/status/2135116661737111860#m</a>\n</footer>\n</blockquote>",
+          "source": "Twitter @sama"
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "科技媒体",
+      "items": [
+        {
+          "source": "The Verge AI",
+          "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+          "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "time": "06:54",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Mathematicians challenge OpenAI to show its receipts",
+          "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+          "time": "03:43",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+          "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources [&#8230;]",
+          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "time": "21:27",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Meta Muses can now talk to each other",
+          "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page [&#8230;]",
+          "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+          "time": "18:41",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "MIT Technology Review - AI",
+          "title": "AI in science: 5 existential questions, answered",
+          "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;",
+          "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+          "time": "18:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+          "time": "05:13",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "AI agents are asking questions about their consciousness",
+          "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+          "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+          "time": "04:43",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+          "time": "00:41",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+          "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+          "time": "23:45",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Are we in the middle of the next crypto war?",
+          "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+          "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+          "time": "23:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+          "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+          "time": "21:33",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "investment",
+      "name": "投资视角",
+      "items": [
+        {
+          "source": "CB Insights - AI",
+          "title": "Fintech 100",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/top-fintech-startups-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Fintech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/fintech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Insurtech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/insurtech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    }
+  ]
+}
