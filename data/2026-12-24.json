@@ -1,0 +1,464 @@
+{
+  "date": "2026-12-24",
+  "timeRange": "2026-12-23 09:00 ~ 2026-12-24 09:00",
+  "sections": [
+    {
+      "id": "products",
+      "name": "新产品发布",
+      "items": [
+        {
+          "source": "Product Hunt",
+          "title": "Snugward",
+          "summary": "Find leaked API keys on your Mac and clear out the junk Discussion | Link",
+          "url": "https://www.producthunt.com/products/snugward",
+          "time": "10:41",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Lelu",
+          "summary": "Guardrails for Claude Code, Codex and AI Agents Discussion | Link",
+          "url": "https://www.producthunt.com/products/lelu-ai",
+          "time": "14:23",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "Product Hunt",
+          "title": "Osaurus for iPhone and iPad",
+          "summary": "Call your agents running locally and have them call you back Discussion | Link",
+          "url": "https://www.producthunt.com/products/osaurus",
+          "time": "11:26",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "github_trending",
+      "name": "GitHub 热榜",
+      "items": [
+        {
+          "source": "GitHub Trending",
+          "title": "mlflow/mlflow",
+          "summary": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+          "url": "https://github.com/mlflow/mlflow",
+          "time": "14 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "pydantic/pydantic",
+          "summary": "Data validation using Python type hints",
+          "url": "https://github.com/pydantic/pydantic",
+          "time": "34 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "apache/kafka",
+          "summary": "Apache Kafka - A distributed event streaming platform",
+          "url": "https://github.com/apache/kafka",
+          "time": "17 stars today",
+          "language": "Java",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "solidjs/solid",
+          "summary": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+          "url": "https://github.com/solidjs/solid",
+          "time": "1 star today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "sveltejs/svelte",
+          "summary": "web development for the rest of us",
+          "url": "https://github.com/sveltejs/svelte",
+          "time": "24 stars today",
+          "language": "JavaScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "golang/go",
+          "summary": "The Go programming language",
+          "url": "https://github.com/golang/go",
+          "time": "45 stars today",
+          "language": "Go",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "dmlc/xgboost",
+          "summary": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+          "url": "https://github.com/dmlc/xgboost",
+          "time": "5 stars today",
+          "language": "C++",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "vllm-project/vllm",
+          "summary": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+          "url": "https://github.com/vllm-project/vllm",
+          "time": "55 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "n8n-io/n8n",
+          "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+          "url": "https://github.com/n8n-io/n8n",
+          "time": "139 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "electron/electron",
+          "summary": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+          "url": "https://github.com/electron/electron",
+          "time": "17 stars today",
+          "language": "C++",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "eslint/eslint",
+          "summary": "Find and fix problems in your JavaScript code.",
+          "url": "https://github.com/eslint/eslint",
+          "time": "4 stars today",
+          "language": "JavaScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "ruvnet/RuView",
+          "summary": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+          "url": "https://github.com/ruvnet/RuView",
+          "time": "649 stars today",
+          "language": "Rust",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "gohugoio/hugo",
+          "summary": "The world’s fastest framework for building websites.",
+          "url": "https://github.com/gohugoio/hugo",
+          "time": "14 stars today",
+          "language": "Go",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "time": "1,249 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "mongodb/mongo",
+          "summary": "The MongoDB Database",
+          "url": "https://github.com/mongodb/mongo",
+          "time": "7 stars today",
+          "language": "C++",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "keycloak/keycloak",
+          "summary": "Open Source Identity and Access Management For Modern Applications and Services",
+          "url": "https://github.com/keycloak/keycloak",
+          "time": "23 stars today",
+          "language": "Java",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "kalil0321/reverse-api-engineer",
+          "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "time": "851 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "NVIDIA/NOCA",
+          "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "time": "2,957 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "earendil-works/pi",
+          "summary": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+          "url": "https://github.com/earendil-works/pi",
+          "time": "526 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "appwrite/appwrite",
+          "summary": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+          "url": "https://github.com/appwrite/appwrite",
+          "time": "34 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "alibaba/open-code-review",
+          "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+          "url": "https://github.com/alibaba/open-code-review",
+          "time": "414 stars today",
+          "language": "Go",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "mrdoob/three.js",
+          "summary": "JavaScript 3D Library.",
+          "url": "https://github.com/mrdoob/three.js",
+          "time": "150 stars today",
+          "language": "JavaScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "evanw/esbuild",
+          "summary": "An extremely fast bundler for the web",
+          "url": "https://github.com/evanw/esbuild",
+          "time": "4 stars today",
+          "language": "Go",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "twitter",
+      "name": "Twitter/X 动态",
+      "items": [
+        {
+          "title": "@OpenAI",
+          "url": "https://twitter.com/OpenAI",
+          "summary": "· <p>There may be a few seconds of your film you’d happily spend a month on. Those few seconds may be why you wanted to make it.<br />\n<br />\nWe want artists to be able to ask for help with the work surrounding those moments and still make every frame by hand if they choose.<br />\n<br />\nAs we continue this research, we want to understand how these capabilities can help individual artists and small teams take on projects that were previously beyond their reach, and give artists more freedom to experiment throughout production.</p>\n<a href=\"http://shitter.privacy2026.st/OpenAI/status/2135793251282260248#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2135793215299293184/img/T6S-UrUJDCnqlXH9.jpg\" />\n</a>\n\n· <p>GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everything from the path a camera takes through a scene to the position of a single point on the mesh.</p>\n<a href=\"http://shitter.privacy2026.st/OpenAI/status/2135793213541896601#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2135793173465268224/img/42lMEK1ICkgtQLV9.jpg\" />\n</a>\n\n· <p>GPT-Ada can use code to simulate how objects move and interact, even as they break apart.<br />\n<br />\nAs this space station tumbles through Jupiter’s clouds, watch the joint flash red. The sail’s motion at the moment it breaks free determines how it spins away.</p>\n<a href=\"http://shitter.privacy2026.st/OpenAI/status/2135793171737215448#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2135793135792041984/img/CaI0TQTNKmtfQdtL.jpg\" />\n</a>\n\n· <p>Reasoning meets sound.<br />\n<br />\nGPT-Ada can match sound effects to the action on screen, down to the timing and physics of each movement.<br />\n<br />\nArtists can use prompts to experiment with different sounds, then fine-tune individual details by hand.</p>\n<a href=\"http://shitter.privacy2026.st/OpenAI/status/2135793133971792120#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2135793098194407424/img/Cu2oSami-LetTpY2.jpg\" />\n</a>\n\n· <p>With GPT-Ada, artists can iterate as a scene takes shape.<br />\n<br />\nIn one of our animations, we asked GPT-Ada to turn a dinosaur into a much shorter Triceratops. From there, an artist could ask GPT-Ada to linger a little longer on the dinosaur’s reflection in the water, try a different camera angle, or take over and animate the final gesture by hand.</p>\n<a href=\"http://shitter.privacy2026.st/OpenAI/status/2135793096214683828#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2135793040484909056/img/YFQv2ntTGaO5QiUj.jpg\" />\n</a>\n\n· <p>There’s a surprising amount of physics behind a single moment—like a scarf blowing in the wind. GPT-Ada had to account for:<br />\n<br />\n• The fabric itself<br />\n• The wind<br />\n• The movement<br />\n• The awning<br />\n• The goat’s horns<br />\n<br />\nThe scarf alone is made up of 7,488 interconnected simulated points.</p>\n<a href=\"http://shitter.privacy2026.st/OpenAI/status/2135793038618436025#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2135793005504454656/img/pmLXL_SCFAob6YC-.jpg\" />\n</a>\n\n· <p>What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.<br />\n<br />\n<a href=\"https://openai.com/index/animating-worlds/\">openai.com/index/animating-w…</a></p>\n<a href=\"http://shitter.privacy2026.st/OpenAI/status/2135793003688288338#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2135792941818134528/img/gFjYsEa3wAd_AzUA.jpg\" />\n</a>",
+          "source": "Twitter @OpenAI"
+        },
+        {
+          "title": "@AnthropicAI",
+          "url": "https://twitter.com/AnthropicAI",
+          "summary": "<p>Mathematician David Jordan has been working with us to formalize his field, quantum topology (which used to be almost entirely unrepresented in Lean).<br />\n<br />\nIn this post, he describes the methods that produced this library of high-quality formal mathematics.<br />\n<br />\n<a href=\"https://www.anthropic.com/research/tools-for-a-golden-library\">anthropic.com/research/tools…</a></p>\n<hr />\n<b>Link</b><br />\n<a href=\"https://www.anthropic.com/research/tools-for-a-golden-library\">\n<img src=\"https://pbs.twimg.com/card_img/2135840136835260418/f38-gkd0?format=jpg&amp;name=800x419\" />\n<br />\n<b>Tools for building a golden library for all of mathematics</b>\n</a>\n<p>Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library...</p>\n<small><a href=\"https://www.anthropic.com/research/tools-for-a-golden-library\">anthropic.com</a></small>",
+          "source": "Twitter @AnthropicAI"
+        },
+        {
+          "title": "@AIatMeta",
+          "url": "https://twitter.com/AIatMeta",
+          "summary": "<p>Check out \"The Goldfish,\" our latest short here at Curious Refuge, made with <a href=\"http://shitter.privacy2026.st/AIatMeta\" title=\"AIatMeta\">@AIatMeta</a>'s new Muse Video 2. This short was so much fun to create, and we are blown away by Meta’s new AI Video Generator.<br />\n<br />\nAmazing work with this model <a href=\"http://shitter.privacy2026.st/Meta\" title=\"Meta\">@Meta</a> 👏👏👏<br />\n<br />\nDirected by Alec Goldberg</p>\n<a href=\"http://shitter.privacy2026.st/CuriousRefuge/status/2135807049388683567#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2135805305053233152/img/v5fkRb_rcf410db8.jpg\" />\n</a>",
+          "source": "Twitter @AIatMeta"
+        },
+        {
+          "title": "@runwayml",
+          "url": "https://twitter.com/runwayml",
+          "summary": "· <p>Today we introduced Runway CLI: create with every model on Runway's API, from anywhere you can run a command. New models are available the day they launch on Runway, with nothing to update.<br />\n<br />\nHere's everything you need to know.</p>\n<a href=\"http://shitter.privacy2026.st/RunwayMLDevs/status/2135838426729418841#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2135838077062983680/img/MtZgYKZlemEVerxc.jpg\" />\n</a>\n\n· <p>Runway CLI is out today, bringing the whole Runway API to the command line.</p>\n<hr />\n<blockquote>\n<b>Runway Developers (@RunwayMLDevs)</b>\n<p>\n<p>Introducing Runway CLI.<br />\n<br />\nGenerate media from your terminal, with every model on Runway’s API one command away. Try an idea in seconds, or let your scripts and agents make everything your project needs.<br />\n<br />\nStart building at the link below.</p>\n<a href=\"http://shitter.privacy2026.st/RunwayMLDevs/status/2135781657693032854#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/amplify_video_thumb/2135781555683336192/img/37_btxp1StHg4CRy.jpg\" />\n</a>\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.privacy2026.st/RunwayMLDevs/status/2135781657693032854#m\">http://shitter.privacy2026.st/RunwayMLDevs/status/2135781657693032854#m</a>\n</footer>\n</blockquote>",
+          "source": "Twitter @runwayml"
+        },
+        {
+          "title": "@Kimi_Moonshot",
+          "url": "https://twitter.com/Kimi_Moonshot",
+          "summary": "· <p>Three days. Zero cost. <br />\n<br />\nKimi-K3.2-Flash is FREE on WorkBuddy from Dec 23 to Dec 26.Explore its capabilities, tackle your next project, and see what you can achieve with Kimi.<br />\n<br />\nGive it a try before the offer ends!</p>\n<img src=\"https://pbs.twimg.com/media/HaPFDqBbsAABLkj.jpg\" />\n\n· <p>⚡</p>\n<hr />\n<blockquote>\n<b>Arena.ai (@arena)</b>\n<p>\n<p>Kimi K3.2 Flash (Max) by <a href=\"http://shitter.privacy2026.st/Kimi_Moonshot\" title=\"Kimi.ai\">@Kimi_Moonshot</a> will be the new #1 open-weight model in the Code Arena: WebDev by +70 pts from the #2. Overall, it is #5! <br />\n<br />\nAt a median cost of $0.30 per task, Kimi K3.2 Flash (Max) reshapes the Pareto frontier. It performs on par with GPT-6.2 Astra (Max) and costs 94.5% less per task, and above Claude Sonnet 5.5 (xHigh) for 90.3% less per task.<br />\n<br />\nKimi K3.2 Flash (Max) is +95 pts and 20 places ahead of previous variant, Kimi K3.1 Pro (Max), which ranks #25 with 1681 pts. It also improved in all categories, with the biggest gains in Simulations and Gaming, where it reaches 1871 pts in each. <br />\n<br />\nAcross the seven domains, from K3.1 Pro to K3.2 Flash:<br />\n- Simulations: #27 → #4 (+147 pts)<br />\n- Gaming: #28 → #5 (+141 pts)<br />\n- 3D: #28 → #8 (+131 pts)<br />\n- Frontend: #25 → #6 (+105 pts)<br />\n- Content Creation Tools: #26 → #7 (+92 pts)<br />\n- Reference-Based Design: #26 → #14 (+87 pts)<br />\n- Consumer Product: #30 → #7 (+61 pts)<br />\n- Brand & Marketing: #20 → #9 (+49 pts)<br />\n- Data & Analytics: #27 → #12 (+34 pts)<br />\n<br />\nCongrats to the team at <a href=\"http://shitter.privacy2026.st/Kimi_Moonshot\" title=\"Kimi.ai\">@Kimi_Moonshot</a> on this release!</p>\n<img src=\"https://pbs.twimg.com/media/HaHfPuoawAAywVv.jpg\" />\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.privacy2026.st/arena/status/2135240297693266172#m\">http://shitter.privacy2026.st/arena/status/2135240297693266172#m</a>\n</footer>\n</blockquote>",
+          "source": "Twitter @Kimi_Moonshot"
+        },
+        {
+          "title": "@sama",
+          "url": "https://twitter.com/sama",
+          "summary": "· <p>Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.</p>\n<hr />\n<blockquote>\n<b>OpenAI Developers (@OpenAIDevs)</b>\n<p>\n<p>We’ve improved sound generation in ChatGPT and Codex.<br />\n<br />\nGenerate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.<br />\n<br />\nHeadphones on 🔊</p>\n<a href=\"http://shitter.privacy2026.st/OpenAIDevs/status/2135893530501685493#m\">\n<br />Video<br />\n  <img src=\"https://pbs.twimg.com/media/HaRL_QOWsAAOuEq.jpg\" />\n</a>\n\n\n</p>\n<footer>\n— <cite><a href=\"http://shitter.privacy2026.st/OpenAIDevs/status/2135893530501685493#m\">http://shitter.privacy2026.st/OpenAIDevs/status/2135893530501685493#m</a>\n</footer>\n</blockquote>\n\n· <p>This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.<br />\n<br />\nTo be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate AI. On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on confidence in their safety cases.<br />\n<br />\nThe American people and our industry as a whole would benefit from clear direction from the federal government as superintelligence comes into the world. In particular, shared safety standards would help guide decision-making and risk management at the frontier and provide greater predictability about how the ecosystem will operate. That is why we are proposing a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits.<br />\n<br />\nHere are our principles:<br />\n<br />\n1. Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm.<br />\n<br />\n2. It should set common capability limits for the most powerful AI systems, with safety case requirements for advancing beyond them (this could include a general measure of model intelligence, a measurement of specific capabilities, confidence in the model’s alignment, and security of data centers). It should be able to inspect development at the companies it regulates, with appropriate safeguards to ensure objectivity, neutrality, and accountability of evaluators.<br />\n<br />\n3. Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases). We believe an agency is best because both the technology and the underlying science are evolving so rapidly that it will be hard to write durable guidelines in fixed legislation, but other legislative approaches could work.<br />\n<br />\n4. We firmly believe that a national framework is better than a state-by-state approach. In the absence of a federal framework to engage with and given the importance of this moment, we will continue to engage with California and other states to develop workable approaches that respect federal authority over key sectors of the U.S. economy and matters of national security.<br />\n<br />\n5. Eventually, this federal agency should lead the development of international standards to promote safety, security, and the broad benefits of superintelligence.</p>",
+          "source": "Twitter @sama"
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "科技媒体",
+      "items": [
+        {
+          "source": "The Verge AI",
+          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+          "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "time": "00:07",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Claude is refusing to do a ton of math now",
+          "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "time": "23:13",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Friend’s AI pendant is now $999 per month",
+          "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+          "time": "22:03",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Meta is glasslighting me on smart glasses privacy",
+          "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before [&#8230;]",
+          "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+          "time": "20:30",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "No human in the loop",
+          "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by [&#8230;]",
+          "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+          "time": "20:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "The Verge AI",
+          "title": "This $99 phone has a vibe-codable OS",
+          "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS [&#8230;]",
+          "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+          "time": "18:39",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "MIT Technology Review - AI",
+          "title": "See the data behind our investigation of deaths at the border",
+          "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We believe this information could be broadly useful to a variety of&#8230;",
+          "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+          "time": "01:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "MIT Technology Review - AI",
+          "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+          "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the&#8230;",
+          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+          "time": "01:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "time": "06:19",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "time": "02:51",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "time": "02:12",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "time": "00:43",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "investment",
+      "name": "投资视角",
+      "items": [
+        {
+          "source": "CB Insights - AI",
+          "title": "Fintech 100",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/top-fintech-startups-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Fintech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/fintech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Insurtech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/insurtech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    }
+  ]
+}
