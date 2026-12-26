@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-26",
+  "timeRange": "2026-12-25 09:00 ~ 2026-12-26 09:00",
+  "sections": [
+    {
+      "id": "products",
+      "name": "新产品发布",
+      "items": [
+        {
+          "source": "Product Hunt",
+          "title": "Neutrino-2",
+          "summary": "Frontier 26B reasoning in 4.8GB Discussion | Link",
+          "url": "https://www.producthunt.com/products/neutrino-2",
+          "time": "11:25",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: B-gres a PostgreSQL client written in blood",
+          "summary": "I could never find a lightweight Postgres client that I could use for local development so we landed up building one with blood. the dmg package is under 2 MB Comments URL: https://news.ycombinator.com/item?id=51055506 Points: 1 # Comments: 0",
+          "url": "https://github.com/areai51/b-gres",
+          "time": "08:15",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: A map/timeline showing people groups alive at the same time",
+          "summary": "I've always found it fascinating to think about timeline of the history of our species, especially as it relates to our movement on the world map, for example which civilizations existed at the same time, while likely being unaware of each other (in most cases). To help illustrate this, I created a free and open source map/timeline where you can pick any year and see who was living where. No ads, no accounts, no tracking, just for education purposes.The Human Timeline Project is a world map of s...",
+          "url": "https://humantimelineproject.pages.dev/",
+          "time": "08:15",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Boardroom – carrom, chess, checkers and backgammon in the browser",
+          "summary": "I've been working on Boardroom, a browser site for playing carrom, chess, checkers and backgammon with friends or the computer. It's free, and you can start without signing up. I'd appreciate feedback on the experience. Comments URL: https://news.ycombinator.com/item?id=51055448 Points: 3 # Comments: 0",
+          "url": "https://boardroomplay.com/",
+          "time": "08:08",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Dex Defense – Pixel-art tactical tower defense for web and Android",
+          "summary": "Article URL: https://gamercity.io/juegos/dex-defense Comments URL: https://news.ycombinator.com/item?id=51055334 Points: 3 # Comments: 0",
+          "url": "https://gamercity.io/juegos/dex-defense",
+          "time": "07:56",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "HN Show",
+          "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
+          "summary": "Article URL: https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/ Comments URL: https://news.ycombinator.com/item?id=51055323 Points: 1 # Comments: 0",
+          "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
+          "time": "07:54",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "github_trending",
+      "name": "GitHub 热榜",
+      "items": [
+        {
+          "source": "GitHub Trending",
+          "title": "ccch1mneyyy/dsh-Go",
+          "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "time": "2,375 stars today",
+          "language": "Dart",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "google-gemini/demolab",
+          "summary": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+          "url": "https://github.com/google-gemini/demolab",
+          "time": "870 stars today",
+          "language": "JavaScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "alibaba/open-code-review",
+          "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+          "url": "https://github.com/alibaba/open-code-review",
+          "time": "469 stars today",
+          "language": "Go",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "mlflow/mlflow",
+          "summary": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+          "url": "https://github.com/mlflow/mlflow",
+          "time": "69 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "time": "1,962 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "kalil0321/reverse-api-engineer",
+          "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "time": "1,504 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "Gamer92000/echo-dot-assist",
+          "summary": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+          "url": "https://github.com/Gamer92000/echo-dot-assist",
+          "time": "281 stars today",
+          "language": "C",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "ccch1mneyyy/dsh-TUI",
+          "summary": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+          "time": "83 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "pydantic/monty",
+          "summary": "A secure Python sandbox, written in Rust, for code written by AI.",
+          "url": "https://github.com/pydantic/monty",
+          "time": "294 stars today",
+          "language": "Rust",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "armanlife/arman-vpn-client",
+          "summary": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+          "url": "https://github.com/armanlife/arman-vpn-client",
+          "time": "340 stars today",
+          "language": "Go",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "thesysdev/openui",
+          "summary": "The Open Standard for Generative UI",
+          "url": "https://github.com/thesysdev/openui",
+          "time": "354 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "BerriAI/litellm",
+          "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+          "url": "https://github.com/BerriAI/litellm",
+          "time": "271 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "0x0funky/agent-sprite-forge",
+          "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "time": "142 stars today",
+          "language": "Python",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "GitHub Trending",
+          "title": "pingdotgg/t3code",
+          "summary": "The best way to control Claude Code, Codex and more from any computer or phone",
+          "url": "https://github.com/pingdotgg/t3code",
+          "time": "1,281 stars today",
+          "language": "TypeScript",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "科技媒体",
+      "items": [
+        {
+          "source": "The Verge AI",
+          "title": "Jensen Huang and the dark side of the founder myth",
+          "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+          "time": "20:00",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "TechCrunch - AI",
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "time": "07:25",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    },
+    {
+      "id": "investment",
+      "name": "投资视角",
+      "items": [
+        {
+          "source": "CB Insights - AI",
+          "title": "Fintech 100",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/top-fintech-startups-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Fintech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/fintech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        },
+        {
+          "source": "CB Insights - AI",
+          "title": "State of Insurtech",
+          "summary": "",
+          "url": "https://www.cbinsights.com/research/report/insurtech-trends-2023/",
+          "time": "",
+          "eventId": null,
+          "relatedDate": null
+        }
+      ]
+    }
+  ]
+}
